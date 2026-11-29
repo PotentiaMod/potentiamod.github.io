@@ -5637,13 +5637,6 @@ const BLOCKS_MAP = {
     customExtensionColors: _blocks_dark__WEBPACK_IMPORTED_MODULE_76__["customExtensionColors"],
     useForStage: false
   },
-  [BLOCKS_COLORFUL]: {
-    blocksMediaFolder: 'blocks-media/default',
-    colors: lodash_defaultsdeep__WEBPACK_IMPORTED_MODULE_0___default()({}, _blocks_colorful__WEBPACK_IMPORTED_MODULE_77__["blockColors"], defaultBlockColors),
-    extensions: _blocks_colorful__WEBPACK_IMPORTED_MODULE_77__["extensions"],
-    customExtensionColors: _blocks_colorful__WEBPACK_IMPORTED_MODULE_77__["customExtensionColors"],
-    useForStage: false
-  },
   [BLOCKS_CUSTOM]: {
     // to be filled by editor-theme3 addon
     blocksMediaFolder: 'blocks-media/default',

@@ -6590,25 +6590,32 @@ const hardRefresh = () => {
   const search = location.search.replace(/[?&]nocache=\d+/, '');
   location.replace("".concat(location.pathname + search + (search ? '&' : '?'), "nocache=").concat(Math.floor(Math.random() * 100000)));
 };
+
+/*
 const eraseData = async () => {
-  if (confirm('Please be aware that this will reset all your local data, including the menu positions, custom default projects, Restore Points and backpack. Are you sure you want to continue?')) {
-    localStorage.clear();
-    indexedDB.deleteDatabase('TW_RestorePoints');
-    indexedDB.deleteDatabase('TW_Backpack');
-    indexedDB.deleteDatabase('p4-local-settings');
-    indexedDB.deleteDatabase('p4-large-assets');
-    indexedDB.deleteDatabase('tw:library-favorites:extensionLibrary');
-    indexedDB.deleteDatabase('tw:theme');
-    indexedDB.deleteDatabase('potentiamod:preferences');
-    indexedDB.deleteDatabase('potentiamod:closedNews');
-    location.reload();
-  }
+    if (confirm('Please be aware that this will reset all your local data, including the menu positions, custom default projects, Restore Points and backpack. Are you sure you want to continue?')) {
+        
+        localStorage.clear();
+        indexedDB.deleteDatabase('TW_RestorePoints');
+        indexedDB.deleteDatabase('TW_Backpack');
+        indexedDB.deleteDatabase('p4-local-settings');
+        indexedDB.deleteDatabase('p4-large-assets');
+        indexedDB.deleteDatabase('tw:library-favorites:extensionLibrary');
+        indexedDB.deleteDatabase('tw:theme');
+        indexedDB.deleteDatabase('potentiamod:preferences');
+        indexedDB.deleteDatabase('potentiamod:closedNews');
+        location.reload();
+    }
 };
+*/
+
 const Footer = () => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("footer", {
   className: _footer_css__WEBPACK_IMPORTED_MODULE_7___default.a.footer
 }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
   className: _footer_css__WEBPACK_IMPORTED_MODULE_7___default.a.footerContent
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("center", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("img", {
+}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("center", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("h3", {
+  className: _footer_css__WEBPACK_IMPORTED_MODULE_7___default.a.info
+}, LiveTests || Local ? 'Development' : "v".concat(_lib_version_js__WEBPACK_IMPORTED_MODULE_6__["APP_VERSION"])), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("img", {
   width: "120px",
   src: _logo_svg__WEBPACK_IMPORTED_MODULE_3___default.a,
   alt: "PotentiaMod"
@@ -6620,26 +6627,27 @@ const Footer = () => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.c
   className: _footer_css__WEBPACK_IMPORTED_MODULE_7___default.a.footerColumns
 }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
   className: _footer_css__WEBPACK_IMPORTED_MODULE_7___default.a.footerSection
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("h2", null, "Websites"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
+}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("h3", null, "Websites"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
   href: "editor.html"
 }, "Editor"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
   href: "?livetest"
 }, "Live Test"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
   href: "https://potentiamod.github.io/home"
 }, "Homepage"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
-  href: "desktop.html"
+  href: "https://potentiamod.github.io//docs"
+}, "Documents"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
+  href: "https://github.com/PotentiaMod"
+}, "Source Code"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
+  href: "https://potentiamod.github.io/desktop.html"
 }, "PotentiaMod Desktop"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
   href: "https://potentiamod.github.io/packager"
 }, "PotentiaMod Packager"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
   href: "https://potentiamod.github.io/pot-extensions"
-}, "PotentiaMod Extension Gallery"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
+}, "PotentiaMod Extension Gallery")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
+  className: _footer_css__WEBPACK_IMPORTED_MODULE_7___default.a.footerSection
+}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("h3", null, "Gaia"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
   href: "https://gaiamod-main.github.io/GaiaMod-Packager"
 }, "GaiaMod Packager"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
-  href: "https://github.com/PotentiaMod",
-  target: "_blank",
-  rel: "noreferrer",
-  className: _footer_css__WEBPACK_IMPORTED_MODULE_7___default.a.iconRow
-}, "GitHub Source Code"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
   href: "https://gaiawindwave90.github.io/GaiaMod"
 }, "GaiaMod"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
   href: "https://gaiamod-main.github.io/"
@@ -6647,17 +6655,21 @@ const Footer = () => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.c
   href: "https://gaiawindwave90.github.io/"
 }, "Gaia Zone")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
   className: _footer_css__WEBPACK_IMPORTED_MODULE_7___default.a.footerSection
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("h2", null, "Comunity"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
+}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("h3", null, "Comunity & Donate"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
   href: "credits.html"
 }, "Credits"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
   href: "privacy.html"
 }, "Privacy Policy"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
+  href: "readme.html"
+}, "Open Readme"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
+  href: "https://www.facebook.com/profile.php?id=61596744569245",
+  target: "_blank",
+  rel: "noreferrer"
+}, "FaceBook Page"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
   href: "https://www.facebook.com/CrystalMae1990/",
   target: "_blank",
   rel: "noreferrer"
-}, "Report a bug")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("div", {
-  className: _footer_css__WEBPACK_IMPORTED_MODULE_7___default.a.footerSection
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("h2", null, "Donate"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
+}, "Report an issue"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
   href: "https://penguinmod.com/donate",
   target: "_blank",
   rel: "noreferrer"
@@ -6710,14 +6722,7 @@ const Footer = () => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.c
 }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("b", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("em", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react_intl__WEBPACK_IMPORTED_MODULE_2__["FormattedMessage"], {
   defaultMessage: "Also, check out my first mod of PenguinMod, GaiaMod!",
   id: "pot.projectrender.gaiamod"
-})))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", {
-  className: _footer_css__WEBPACK_IMPORTED_MODULE_7___default.a.info
-}, LiveTests || Local ? 'Dev.' : "v".concat(_lib_version_js__WEBPACK_IMPORTED_MODULE_6__["APP_VERSION"]), " | ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
-  onClick: eraseData,
-  style: {
-    color: 'red'
-  }
-}, "Erase data")))));
+})))))));
 /* harmony default export */ __webpack_exports__["default"] = (Footer);
 
 /***/ }),
