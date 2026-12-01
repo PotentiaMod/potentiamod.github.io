@@ -57203,6 +57203,15 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "onNewClick", function() { return onNewClick; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "initializeCustomDefaultProject", function() { return initializeCustomDefaultProject; });
 const CUSTOM_DEFAULT_PROJECT_KEY = 'potentiamod:customDefaultProject';
+
+// Christmas-themed December default project.
+const DECEMBER_DEFAULT_PROJECT_ID = '1446255290';
+
+// October default project.
+const OCTOBER_DEFAULT_PROJECT_ID = '1446253779';
+
+// April Fools' Day default project.
+const APRIL_FIRST_DEFAULT_PROJECT_ID = '1446252655';
 const getServer = () => {
   try {
     const server = window.localStorage.getItem('potentiamod:server');
@@ -57303,10 +57312,6 @@ const getCustomDefaultProjectURL = async projectId => {
 
 /*
  * Download the SB3 project as an ArrayBuffer.
- *
- * This is equivalent to the result produced by:
- *
- *     FileReader.readAsArrayBuffer(file)
  */
 const fetchCustomDefaultProject = async () => {
   const projectId = getCustomDefaultProject();
@@ -57354,8 +57359,7 @@ const waitForVM = () => {
       attempts++;
 
       /*
-       * Stop waiting after 10 seconds so a broken
-       * startup cannot leave an interval running forever.
+       * Stop waiting after 10 seconds.
        */
       if (attempts >= 100) {
         clearInterval(interval);
@@ -57366,70 +57370,109 @@ const waitForVM = () => {
 };
 
 /*
- * Load the custom default project.
- *
- * This uses the exact same VM operation as the
- * working DevTools test:
- *
- *     vm.loadProject(reader.result)
+ * Load a project into the Scratch VM.
  */
-const loadCustomDefaultProject = async vm => {
-  const projectId = getCustomDefaultProject();
+const loadCustomDefaultProject = async function loadCustomDefaultProject(vm) {
+  let projectId = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : getCustomDefaultProject();
   if (!projectId) {
     return false;
   }
   if (!vm || typeof vm.loadProject !== 'function') {
     throw new Error('A valid Scratch VM is required');
   }
-  const projectData = await fetchCustomDefaultProject();
-  if (!projectData) {
-    return false;
+  const projectURL = await getCustomDefaultProjectURL(projectId);
+  const response = await fetch(projectURL);
+  if (!response.ok) {
+    throw new Error("Failed to fetch Scratch project: ".concat(response.status));
   }
+  const projectData = await response.arrayBuffer();
 
   /*
-   * Wait a short time immediately before loading
-   * the project into the Scratch VM.
+   * Wait a short time immediately before loading.
    */
   await new Promise(resolve => {
     setTimeout(resolve, 500);
   });
   await vm.loadProject(projectData);
-  console.log("\u2705 Custom default project ".concat(projectId, " loaded"));
+  console.log(" Default project ".concat(projectId, " loaded"));
   return true;
 };
 
 /*
- * Run when the New button is clicked.
+ * Get the seasonal default project ID.
  *
- * This contains the original initialization logic.
+ * Returns null when:
+ * - Running on file://.
+ * - No seasonal date matches.
+ */
+const getSeasonalDefaultProject = () => {
+  if (window.location.protocol === 'file:') {
+    return null;
+  }
+  const date = new Date();
+  const month = date.getMonth();
+  const day = date.getDate();
+
+  // December
+  if (month === 11) {
+    return DECEMBER_DEFAULT_PROJECT_ID;
+  }
+
+  // October
+  if (month === 9) {
+    return OCTOBER_DEFAULT_PROJECT_ID;
+  }
+
+  // April 1st
+  if (month === 3 && day === 1) {
+    return APRIL_FIRST_DEFAULT_PROJECT_ID;
+  }
+  return null;
+};
+
+/*
+ * Get the project that should be loaded.
+ *
+ * Custom default projects always take priority
+ * over seasonal defaults.
+ */
+const getDefaultProjectToLoad = () => {
+  const customProject = getCustomDefaultProject();
+  if (customProject) {
+    return customProject;
+  }
+  return getSeasonalDefaultProject();
+};
+
+/*
+ * Run when the New button is clicked.
  */
 const onNewClick = async () => {
-  const projectId = getCustomDefaultProject();
+  const projectId = getDefaultProjectToLoad();
 
   /*
-   * No custom project configured.
+   * No custom project or seasonal fallback.
    *
-   * Do absolutely nothing and allow the
-   * normal CattyMod default project to load.
+   * Allow the normal CattyMod default project
+   * to load.
    */
   if (!projectId) {
     return false;
   }
   try {
     const vm = await waitForVM();
-    return await loadCustomDefaultProject(vm);
+    return await loadCustomDefaultProject(vm, projectId);
   } catch (e) {
-    console.error('❌ Failed to load custom default project:', e);
+    console.error(' Failed to load default project:', e);
     return false;
   }
 };
 
 /*
- * Automatically load the custom default project.
+ * Automatically load the default project.
  *
- * Do not automatically load it when a real project should
- * be present since that indicates a project/editor
- * URL where the normal project should be preserved.
+ * Do not automatically load when a real project
+ * should be present.
  */
 const initializeCustomDefaultProject = async () => {
   const url = window.location.href;
@@ -57443,14 +57486,16 @@ const initializeCustomDefaultProject = async () => {
    *
    *     ?project_url
    *
-   * then preserve the project specified by the URL
-   * and do not load the custom default project.
-   *
-   * If both are present, this condition is also true.
+   * preserve the project specified by the URL.
    */
   if (url.includes('#') || url.includes('?project_url')) {
     return false;
   }
+
+  /*
+   * Uses the same custom and seasonal default
+   * selection as the New button.
+   */
   return await onNewClick();
 };
 

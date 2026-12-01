@@ -1005,7 +1005,7 @@ exports = module.exports = __webpack_require__(/*! ../../../node_modules/css-loa
 
 
 // module
-exports.push([module.i, "/* overridden by src/lib/themes/guiHelpers.js */\n\n/* make sure to keep these in sync with other constants,\ne.g. STAGE_DIMENSION_DEFAULTS in lib/screen-utils.js */\n\n/* layout contants from `layout-constants.js` */\n\n/*\n    Contains constants for the z-index values of elements that are part of the global stack context.\n    In other words, z-index values that are \"inside\" a component are not added here.\n    This prevents conflicts between identical z-index values in different components.\n*/\n\n/* Toolbox z-index: 40; set in scratch-blocks */\n\n/* tooltips should go over add buttons if they overlap */\n\n/* monitors go over add buttons */\n\n/* \"ask\" block text input goes above monitors */\n\n/* menu-bar should go over monitors, alerts and tutorials */\n\n/* behind menu-bar */\n\n/* Block drag z-index: 1000; default 50 is overriden in blocks.css */\n\n/* so it is draggable into other panes */\n\n/* behind modals */\n\n/* behind modals */\n\n/* in most interfaces, the context menu is always on top */\n\n.header_header_1WRiO {\n    display: flex;\n    flex-direction: row;\n    justify-content: center;\n    flex-wrap: nowrap;\n    gap: 0.5rem;\n\n    /*\n        For most things, we shouldn't explicitly set height, and let the\n        content push the element to whatever fits. Using a fixed height\n        instead, will help us subtract the value we assign from the body,\n        adding up to a perfect 100%. This means we don't need to set\n        overflow: hidden, which makes it hard to debug. border-box\n        simplifies by all of this by removing padding from the equation.\n    */\n    box-sizing: border-box;\n    height: 3rem;\n\n    /*\n        @todo: This adds ~20px in Chrome, when scrolling to the right,\n        but fixes [FFx + Safari] [resize window down + scroll to the right] bug.\n        width: 100%;\n    */\n    font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.75rem;\n    font-weight: bold;\n    background-color: var(--menu-bar-background);\n    background-image: var(--menu-bar-background-image);\n    color: var(--menu-bar-foreground);\n}\n\n.header_header_1WRiO.header_centered_28RFP {\n    justify-content: center;\n}\n\n.header_header_1WRiO.header_centered_28RFP > .header_header-menu_1vG_L {\n    flex-grow: 0;\n}\n\n.header_file-group_Jil2C, .header_main-group_2pU_u {\n    display: flex;\n    flex-direction: row;\n    align-items: center;\n    gap: 0.5rem;\n}\n\n.header_file-group_Jil2C .header_header-item_2MeKO, .header_main-group_2pU_u .header_header-item_2MeKO {\n    padding: 0 0.5rem;\n}\n\n.header_menu_2XqsE {\n    margin-bottom: 8px;\n}\n\n[dir=\"ltr\"] .header_header_1WRiO.header_centered_28RFP > .header_account-info-group_334zT {\n    flex-grow: 0;\n    position: absolute;\n    right: 0;\n}\n\n[dir=\"rtl\"] .header_header_1WRiO.header_centered_28RFP > .header_account-info-group_334zT {\n    flex-grow: 0;\n    position: absolute;\n    left: 0;\n}\n\n.header_inactive_1bKwV {\n    opacity: 0;\n}\n\n.header_scratch-logo_1N4Zf {\n    transition: height 0.3s ease;\n    height: 2.25rem;\n    color: inherit;\n\tfilter: initial;\n}\n\n.header_scratch-logo_1N4Zf img{\n\tfilter: initial;\n}\n\n/*\n.scratch-logo:hover {\n    height: 2.30rem;\n}\n*/\n\n.header_scratch-logo_1N4Zf.header_clickable_JsriS {\n    cursor: pointer;\n}\n\n.header_home-link_2Fmkg {\n    gap: 6px;\n    padding: 0 10px;\n    color: inherit;\n}\n\n.header_home-logo_3JHWy {\n    height: 28px;\n    border-radius: 6px;\n    display: block;\n}\n\n.header_home-wordmark_2KKto {\n\tcolor: var(--menu-bar-foreground);\n    font-weight: 800;\n    font-size: 19px;\n    letter-spacing: -0.02em;\n}\n\n.header_header-item_2MeKO {\n    display: flex;\n    text-decoration: none;\n    -webkit-user-select: none;\n       -moz-user-select: none;\n        -ms-user-select: none;\n            user-select: none;\n    align-self: center;\n    position: relative;\n    align-items: center;\n    white-space: nowrap;\n    height: 3rem;\n}\n\n.header_header-item_2MeKO.header_hoverable_vZyce img {\n    cursor: pointer;\n\tfilter: var(--menu-bar-icon-filter);\n}\n\n.header_header-item_2MeKO.header_active_1bg4l,\n.header_header-item_2MeKO.header_hoverable_vZyce:hover {\n    background-color: var(--ui-black-transparent);\n}\n\n.header_header-item_2MeKO.header_growable_2Pa6t {\n    max-width: 12rem;\n    flex: 1;\n}\n\n.header_title-field-growable_1oTKM {\n    flex-grow: 1;\n    width: 2rem;\n}\n\n.header_file-group_Jil2C {\n    display: flex;\n    flex-direction: row;\n    align-items: center;\n    gap: 0.5rem;\n}\n\n.header_file-group_Jil2C .header_header-item_2MeKO {\n    padding: 0 0.5rem;\n}\n\n.header_header-menu_1vG_L {\n    margin-top: 3rem;\n    z-index: 491;\n}\n\n.header_feedback-link_2LD8m {\n    color: black;\n    text-decoration: none;\n}\n\n.header_feedback-button_1P_d6 {\n    background-color: white;\n    color: inherit;\n    height: 34px;\n}\n\n.header_divider_boaqH {\n    height: 34px;\n}\n\n.header_author-info_3O6B4 {\n    margin-left: .25rem;\n    margin-right: .6875rem;\n}\n\n.header_header-button_3RCtL {\n    height: 2rem;\n}\n\n.header_remix-button_2OC7K {\n    background-color: var(--pen-primary)\n}\n\n.header_remix-button-icon_1z2mu {\n    height: 1.25rem;\n}\n\n.header_coming-soon_22WkC >:not(.header_coming-soon-tooltip_oTnDr) {\n    opacity: 0.5;\n}\n\n.header_account-info-group_334zT {\n    display: flex;\n    flex-direction: row;\n    align-items: center;\n}\n\n.header_account-info-group_334zT .header_header-item_2MeKO {\n    margin: 0 .25rem;\n    padding: 0 0.75rem;\n}\n\n.header_mystuff-icon_1vq7n {\n    margin: 0 .25rem;\n    height: 1rem;\n}\n\n.header_help-icon_30Ypk {\n    margin: 0 .25rem 0 0;\n}\n\n[dir=\"rtl\"] .header_help-icon_30Ypk {\n    margin: 0 0 0 .25rem;\n}\n\n.header_account-nav-menu_2kYsv, .header_mystuff-button_3yOzg {\n    padding: 0 .25rem;\n    display: flex;\n    flex-direction: row;\n    align-items: center;\n}\n\n.header_profile-icon_3-u0a {\n    margin: 0 .25rem;\n    width: 2rem;\n    border-radius: calc(0.5rem / 2);\n}\n\n.header_dropdown-caret-icon_GXsJO {\n    width: 0.5rem;\n    height: 0.5rem;\n\tfilter: var(--menu-bar-icon-filter);\n}\n\n.header_settings-button_3IOCg .header_button-icon_3yD87,\n.header_file-button_35cX5 .header_button-icon_3yD87,\n.header_edit-button_Gv9-3 .header_button-icon_3yD87,\n.header_error-icon_zBFCr,\n.header_menu-bar-item_319sV.header_logo_2PSsN img {\n    filter: var(--menu-bar-icon-filter);\n}\n\n[dir=\"ltr\"] .header_dropdown-caret-icon_GXsJO {\n    margin-left: .5rem;\n}\n\n[dir=\"rtl\"] .header_dropdown-caret-icon_GXsJO {\n    margin-right: .5rem;\n}\n\n.header_disabled_3rFyz {\n    opacity: 0.5;\n}\n\n.header_mystuff_3T9vG > a {\n  background-repeat: no-repeat;\n  background-position: center center;\n  background-size: 45%;\n  padding-right: 10px;\n  padding-left: 10px;\n  width: 30px;\n  overflow: hidden;\n  text-indent: 50px;\n  white-space: nowrap;\n}\n\n.header_mystuff_3T9vG > a:hover {\n  background-size: 50%;\n}\n\n.header_mystuff_3T9vG > a {\n  /* background-image: url(\"/images/mystuff.png\"); */\n}\n\n.header_about-icon_ijcZe {\n    height: 1.25rem;\n    margin: 0.5rem;\n    vertical-align: middle;\n\tfilter: var(--menu-bar-icon-filter);\n}\n\n.header_icon_1C3WR {\n\tfilter: var(--menu-bar-icon-filter);\n}\n\n.header_collapsible-label_1TPP8 {\n    margin: 0 .25rem;\n}\n\n@media only screen and (max-width: 1124px) {\n    .header_tutorials-label_9Q19j, .header_collapsible-label_1TPP8 {\n        display: none;\n    }\n\n    .header_help-icon_30Ypk {\n        margin-right: 0;\n    }\n}\n\n.header_menu-item-link_39hGN {\n    color: inherit;\n    text-decoration: none;\n}\n", ""]);
+exports.push([module.i, "/* overridden by src/lib/themes/guiHelpers.js */\n\n/* make sure to keep these in sync with other constants,\ne.g. STAGE_DIMENSION_DEFAULTS in lib/screen-utils.js */\n\n/* layout contants from `layout-constants.js` */\n\n/*\n    Contains constants for the z-index values of elements that are part of the global stack context.\n    In other words, z-index values that are \"inside\" a component are not added here.\n    This prevents conflicts between identical z-index values in different components.\n*/\n\n/* Toolbox z-index: 40; set in scratch-blocks */\n\n/* tooltips should go over add buttons if they overlap */\n\n/* monitors go over add buttons */\n\n/* \"ask\" block text input goes above monitors */\n\n/* menu-bar should go over monitors, alerts and tutorials */\n\n/* behind menu-bar */\n\n/* Block drag z-index: 1000; default 50 is overriden in blocks.css */\n\n/* so it is draggable into other panes */\n\n/* behind modals */\n\n/* behind modals */\n\n/* in most interfaces, the context menu is always on top */\n\n.header_header_1WRiO {\n    display: flex;\n    flex-direction: row;\n    justify-content: center;\n    flex-wrap: nowrap;\n    gap: 0.5rem;\n\n    /*\n        For most things, we shouldn't explicitly set height, and let the\n        content push the element to whatever fits. Using a fixed height\n        instead, will help us subtract the value we assign from the body,\n        adding up to a perfect 100%. This means we don't need to set\n        overflow: hidden, which makes it hard to debug. border-box\n        simplifies by all of this by removing padding from the equation.\n    */\n    box-sizing: border-box;\n    height: 3rem;\n\n    /*\n        @todo: This adds ~20px in Chrome, when scrolling to the right,\n        but fixes [FFx + Safari] [resize window down + scroll to the right] bug.\n        width: 100%;\n    */\n    font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.75rem;\n    font-weight: bold;\n    background-color: var(--menu-bar-background);\n    background-image: var(--menu-bar-background-image);\n    color: var(--menu-bar-foreground);\n}\n\n.header_header_1WRiO.header_centered_28RFP {\n    justify-content: center;\n}\n\n.header_header_1WRiO.header_centered_28RFP > .header_header-menu_1vG_L {\n    flex-grow: 0;\n}\n\n.header_file-group_Jil2C, .header_main-group_2pU_u {\n    display: flex;\n    flex-direction: row;\n    align-items: center;\n    gap: 0.5rem;\n}\n\n.header_file-group_Jil2C .header_header-item_2MeKO, .header_main-group_2pU_u .header_header-item_2MeKO {\n    padding: 0 0.5rem;\n}\n\n.header_menu_2XqsE {\n    margin-bottom: 8px;\n}\n\n[dir=\"ltr\"] .header_header_1WRiO.header_centered_28RFP > .header_account-info-group_334zT {\n    flex-grow: 0;\n    position: absolute;\n    right: 0;\n}\n\n[dir=\"rtl\"] .header_header_1WRiO.header_centered_28RFP > .header_account-info-group_334zT {\n    flex-grow: 0;\n    position: absolute;\n    left: 0;\n}\n\n.header_inactive_1bKwV {\n    opacity: 0;\n}\n\n.header_scratch-logo_1N4Zf {\n    transition: height 0.3s ease;\n    height: 2.25rem;\n    color: inherit;\n\tfilter: initial;\n}\n\n.header_scratch-logo_1N4Zf img{\n\tfilter: initial;\n}\n\n/*\n.scratch-logo:hover {\n    height: 2.30rem;\n}\n*/\n\n.header_scratch-logo_1N4Zf.header_clickable_JsriS {\n    cursor: pointer;\n}\n\n.header_home-link_2Fmkg {\n    gap: 6px;\n    padding: 0 10px;\n    color: inherit;\n}\n\n.header_home-logo_3JHWy {\n    height: 28px;\n    border-radius: 6px;\n    display: block;\n}\n\n.header_home-wordmark_2KKto {\n\tcolor: var(--menu-bar-foreground);\n    font-weight: 800;\n    font-size: 19px;\n    letter-spacing: -0.02em;\n}\n\n.header_header-item_2MeKO {\n    display: flex;\n    text-decoration: none;\n    -webkit-user-select: none;\n       -moz-user-select: none;\n        -ms-user-select: none;\n            user-select: none;\n    align-self: center;\n    position: relative;\n    align-items: center;\n    white-space: nowrap;\n    height: 3rem;\n}\n\n.header_header-item_2MeKO.header_hoverable_vZyce img {\n    cursor: pointer;\n\tfilter: var(--menu-bar-icon-filter);\n}\n\n.header_header-item_2MeKO.header_active_1bg4l,\n.header_header-item_2MeKO.header_hoverable_vZyce:hover {\n    background-color: var(--ui-black-transparent);\n}\n\n.header_header-item_2MeKO.header_growable_2Pa6t {\n    max-width: 12rem;\n    flex: 1;\n}\n\n.header_title-field-growable_1oTKM {\n    flex-grow: 1;\n    width: 2rem;\n}\n\n.header_file-group_Jil2C {\n    display: flex;\n    flex-direction: row;\n    align-items: center;\n    gap: 0.5rem;\n}\n\n.header_file-group_Jil2C .header_header-item_2MeKO {\n    padding: 0 0.5rem;\n}\n\n.header_header-menu_1vG_L {\n    margin-top: 3rem;\n    z-index: 491;\n}\n\n.header_feedback-link_2LD8m {\n    color: black;\n    text-decoration: none;\n}\n\n.header_feedback-button_1P_d6 {\n    background-color: white;\n    color: inherit;\n    height: 34px;\n}\n\n.header_divider_boaqH {\n    height: 34px;\n}\n\n.header_author-info_3O6B4 {\n    margin-left: .25rem;\n    margin-right: .6875rem;\n}\n\n.header_header-button_3RCtL {\n    height: 2rem;\n}\n\n.header_remix-button_2OC7K {\n    background-color: var(--pen-primary)\n}\n\n.header_remix-button-icon_1z2mu {\n    height: 1.25rem;\n}\n\n.header_coming-soon_22WkC >:not(.header_coming-soon-tooltip_oTnDr) {\n    opacity: 0.5;\n}\n\n.header_account-info-group_334zT {\n    display: flex;\n    flex-direction: row;\n    align-items: center;\n}\n\n.header_account-info-group_334zT .header_header-item_2MeKO {\n    margin: 0 .25rem;\n    padding: 0 0.75rem;\n}\n\n.header_mystuff-icon_1vq7n {\n    margin: 0 .25rem;\n    height: 1rem;\n}\n\n.header_help-icon_30Ypk {\n    margin: 0 .25rem 0 0;\n}\n\n[dir=\"rtl\"] .header_help-icon_30Ypk {\n    margin: 0 0 0 .25rem;\n}\n\n.header_account-nav-menu_2kYsv, .header_mystuff-button_3yOzg {\n    padding: 0 .25rem;\n    display: flex;\n    flex-direction: row;\n    align-items: center;\n}\n\n.header_profile-icon_3-u0a {\n    margin: 0 .25rem;\n    width: 2rem;\n    border-radius: calc(0.5rem / 2);\n}\n\n.header_dropdown-caret-icon_GXsJO {\n    width: 0.5rem;\n    height: 0.5rem;\n\tfilter: var(--menu-bar-icon-filter);\n}\n\n.header_settings-button_3IOCg .header_button-icon_3yD87,\n.header_file-button_35cX5 .header_button-icon_3yD87,\n.header_edit-button_Gv9-3 .header_button-icon_3yD87,\n.header_error-icon_zBFCr,\n.header_menu-bar-item_319sV.header_logo_2PSsN img {\n    filter: var(--menu-bar-icon-filter);\n}\n\n[dir=\"ltr\"] .header_dropdown-caret-icon_GXsJO {\n    margin-left: .5rem;\n}\n\n[dir=\"rtl\"] .header_dropdown-caret-icon_GXsJO {\n    margin-right: .5rem;\n}\n\n.header_disabled_3rFyz {\n    opacity: 0.5;\n}\n\n.header_mystuff_3T9vG > a {\n  background-repeat: no-repeat;\n  background-position: center center;\n  background-size: 45%;\n  padding-right: 10px;\n  padding-left: 10px;\n  width: 30px;\n  overflow: hidden;\n  text-indent: 50px;\n  white-space: nowrap;\n}\n\n.header_mystuff_3T9vG > a:hover {\n  background-size: 50%;\n}\n\n.header_mystuff_3T9vG > a {\n  /* background-image: url(\"/images/mystuff.png\"); */\n}\n\n.header_about-icon_ijcZe {\n    height: 1.25rem;\n    margin: 0.5rem;\n    vertical-align: middle;\n\tfilter: var(--menu-bar-icon-filter);\n}\n\n.header_icon_1C3WR {\n\tfilter: var(--menu-bar-icon-filter);\n}\n\n.header_collapsible-label_1TPP8 {\n    margin: 0 .25rem;\n}\n\n@media only screen and (max-width: 1124px) {\n    .header_tutorials-label_9Q19j, .header_collapsible-label_1TPP8 {\n        display: none;\n    }\n\n    .header_help-icon_30Ypk {\n        margin-right: 0;\n    }\n}\n\n.header_menu-item-link_39hGN {\n    color: inherit;\n    text-decoration: none;\n}\n\na {\n    color: var(--menu-bar-foreground);\n    text-decoration: none;\n}\n", ""]);
 
 // exports
 exports.locals = {
@@ -6842,7 +6842,13 @@ const Header = () => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.c
 }, "Create"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement("a", {
   href: "credits.html",
   className: classnames__WEBPACK_IMPORTED_MODULE_0___default()(_header_css__WEBPACK_IMPORTED_MODULE_9___default.a.headerItem, _header_css__WEBPACK_IMPORTED_MODULE_9___default.a.hoverable)
-}, "Credits"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement("div", {
+}, "Credits"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement("a", {
+  href: "settings/index.html",
+  className: classnames__WEBPACK_IMPORTED_MODULE_0___default()(_header_css__WEBPACK_IMPORTED_MODULE_9___default.a.headerItem, _header_css__WEBPACK_IMPORTED_MODULE_9___default.a.hoverable)
+}, "Settings"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement("a", {
+  href: "https://potentiamod.github.io/home/",
+  className: classnames__WEBPACK_IMPORTED_MODULE_0___default()(_header_css__WEBPACK_IMPORTED_MODULE_9___default.a.headerItem, _header_css__WEBPACK_IMPORTED_MODULE_9___default.a.hoverable)
+}, "Home"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement("div", {
   className: _header_css__WEBPACK_IMPORTED_MODULE_9___default.a.headerItem
 }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement("a", {
   className: _header_css__WEBPACK_IMPORTED_MODULE_9___default.a.feedbackLink,
@@ -8700,6 +8706,15 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "onNewClick", function() { return onNewClick; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "initializeCustomDefaultProject", function() { return initializeCustomDefaultProject; });
 const CUSTOM_DEFAULT_PROJECT_KEY = 'potentiamod:customDefaultProject';
+
+// Christmas-themed December default project.
+const DECEMBER_DEFAULT_PROJECT_ID = '1446255290';
+
+// October default project.
+const OCTOBER_DEFAULT_PROJECT_ID = '1446253779';
+
+// April Fools' Day default project.
+const APRIL_FIRST_DEFAULT_PROJECT_ID = '1446252655';
 const getServer = () => {
   try {
     const server = window.localStorage.getItem('potentiamod:server');
@@ -8800,10 +8815,6 @@ const getCustomDefaultProjectURL = async projectId => {
 
 /*
  * Download the SB3 project as an ArrayBuffer.
- *
- * This is equivalent to the result produced by:
- *
- *     FileReader.readAsArrayBuffer(file)
  */
 const fetchCustomDefaultProject = async () => {
   const projectId = getCustomDefaultProject();
@@ -8851,8 +8862,7 @@ const waitForVM = () => {
       attempts++;
 
       /*
-       * Stop waiting after 10 seconds so a broken
-       * startup cannot leave an interval running forever.
+       * Stop waiting after 10 seconds.
        */
       if (attempts >= 100) {
         clearInterval(interval);
@@ -8863,70 +8873,109 @@ const waitForVM = () => {
 };
 
 /*
- * Load the custom default project.
- *
- * This uses the exact same VM operation as the
- * working DevTools test:
- *
- *     vm.loadProject(reader.result)
+ * Load a project into the Scratch VM.
  */
-const loadCustomDefaultProject = async vm => {
-  const projectId = getCustomDefaultProject();
+const loadCustomDefaultProject = async function loadCustomDefaultProject(vm) {
+  let projectId = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : getCustomDefaultProject();
   if (!projectId) {
     return false;
   }
   if (!vm || typeof vm.loadProject !== 'function') {
     throw new Error('A valid Scratch VM is required');
   }
-  const projectData = await fetchCustomDefaultProject();
-  if (!projectData) {
-    return false;
+  const projectURL = await getCustomDefaultProjectURL(projectId);
+  const response = await fetch(projectURL);
+  if (!response.ok) {
+    throw new Error("Failed to fetch Scratch project: ".concat(response.status));
   }
+  const projectData = await response.arrayBuffer();
 
   /*
-   * Wait a short time immediately before loading
-   * the project into the Scratch VM.
+   * Wait a short time immediately before loading.
    */
   await new Promise(resolve => {
     setTimeout(resolve, 500);
   });
   await vm.loadProject(projectData);
-  console.log("\u2705 Custom default project ".concat(projectId, " loaded"));
+  console.log(" Default project ".concat(projectId, " loaded"));
   return true;
 };
 
 /*
- * Run when the New button is clicked.
+ * Get the seasonal default project ID.
  *
- * This contains the original initialization logic.
+ * Returns null when:
+ * - Running on file://.
+ * - No seasonal date matches.
+ */
+const getSeasonalDefaultProject = () => {
+  if (window.location.protocol === 'file:') {
+    return null;
+  }
+  const date = new Date();
+  const month = date.getMonth();
+  const day = date.getDate();
+
+  // December
+  if (month === 11) {
+    return DECEMBER_DEFAULT_PROJECT_ID;
+  }
+
+  // October
+  if (month === 9) {
+    return OCTOBER_DEFAULT_PROJECT_ID;
+  }
+
+  // April 1st
+  if (month === 3 && day === 1) {
+    return APRIL_FIRST_DEFAULT_PROJECT_ID;
+  }
+  return null;
+};
+
+/*
+ * Get the project that should be loaded.
+ *
+ * Custom default projects always take priority
+ * over seasonal defaults.
+ */
+const getDefaultProjectToLoad = () => {
+  const customProject = getCustomDefaultProject();
+  if (customProject) {
+    return customProject;
+  }
+  return getSeasonalDefaultProject();
+};
+
+/*
+ * Run when the New button is clicked.
  */
 const onNewClick = async () => {
-  const projectId = getCustomDefaultProject();
+  const projectId = getDefaultProjectToLoad();
 
   /*
-   * No custom project configured.
+   * No custom project or seasonal fallback.
    *
-   * Do absolutely nothing and allow the
-   * normal CattyMod default project to load.
+   * Allow the normal CattyMod default project
+   * to load.
    */
   if (!projectId) {
     return false;
   }
   try {
     const vm = await waitForVM();
-    return await loadCustomDefaultProject(vm);
+    return await loadCustomDefaultProject(vm, projectId);
   } catch (e) {
-    console.error('❌ Failed to load custom default project:', e);
+    console.error(' Failed to load default project:', e);
     return false;
   }
 };
 
 /*
- * Automatically load the custom default project.
+ * Automatically load the default project.
  *
- * Do not automatically load it when a real project should
- * be present since that indicates a project/editor
- * URL where the normal project should be preserved.
+ * Do not automatically load when a real project
+ * should be present.
  */
 const initializeCustomDefaultProject = async () => {
   const url = window.location.href;
@@ -8940,14 +8989,16 @@ const initializeCustomDefaultProject = async () => {
    *
    *     ?project_url
    *
-   * then preserve the project specified by the URL
-   * and do not load the custom default project.
-   *
-   * If both are present, this condition is also true.
+   * preserve the project specified by the URL.
    */
   if (url.includes('#') || url.includes('?project_url')) {
     return false;
   }
+
+  /*
+   * Uses the same custom and seasonal default
+   * selection as the New button.
+   */
   return await onNewClick();
 };
 
@@ -13650,12 +13701,36 @@ react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("section", null, /*#_
 }, "TurboWarp"), ", which in turn is based on ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("a", {
   href: "https://scratch.mit.edu/"
 }, "Scratch"), "."), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, _lib_brand__WEBPACK_IMPORTED_MODULE_4__["APP_NAME"], "'s paint editor is forked from ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("a", {
-  href: "https://penguinmod.com/"
-}, "PenguinMod"), "."), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, _lib_brand__WEBPACK_IMPORTED_MODULE_4__["APP_NAME"], "'s extension manager comes from ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("a", {
+  href: "https://studio.penguinmod.com/"
+}, "PenguinMod"), "."), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, _lib_brand__WEBPACK_IMPORTED_MODULE_4__["APP_NAME"], "'s addons such as backgrounds, editor animations, etc. are imported from the following Scratch mods:", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("ul", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("li", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("a", {
+  href: "https://studio.penguinmod.com/"
+}, "PenguinMod")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("li", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("a", {
+  href: "https://remixwarp.pages.dev/"
+}, "RemixWarp")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("li", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("a", {
+  href: "https://mistwarp.org"
+}, "MistWarp")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("li", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("a", {
+  href: "https://ampmod.codeberg.page/"
+}, "AmpMod")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("li", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("a", {
+  href: "https://dinosaurmod.github.io/"
+}, "DinosaurMod")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("li", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("a", {
+  href: "https://editors.astras.top/online/"
+}, "Astra Editor")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("li", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("a", {
+  href: "https://editor.02engine.org/"
+}, "02Engine")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("li", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("a", {
+  href: "https://omniblocks.github.io/"
+}, "OmniBlocks")))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, _lib_brand__WEBPACK_IMPORTED_MODULE_4__["APP_NAME"], "'s extension manager, exporting bitmaps, custom accents and exension pack features comes from ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("a", {
   href: "https://nitrobolt.org/"
 }, "NitroBolt"), "."), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, _lib_brand__WEBPACK_IMPORTED_MODULE_4__["APP_NAME"], "'s text to SVG paint feature comes from ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("a", {
   href: "https://dashblocks.org"
-}, "DashBlocks"), "."), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, "We've also included some codes taken from other open-source Scratch mods inside of ", _lib_brand__WEBPACK_IMPORTED_MODULE_4__["APP_NAME"], " as well. Here's a list of some other Scratch mods you should check out:"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(UserList, {
+}, "DashBlocks"), "."), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, _lib_brand__WEBPACK_IMPORTED_MODULE_4__["APP_NAME"], "'s lucide icons and the \"Scratch Supercharged\" title comes from ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("a", {
+  href: "https://mistwarp.org"
+}, "MistWarp"), "."), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, "Most of the features in ", _lib_brand__WEBPACK_IMPORTED_MODULE_4__["APP_NAME"], " (such as tabs, custom projects, settings, etc.) comes from ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("a", {
+  href: "https://studio.cattymod.app"
+}, "CattyMod"), "."), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, "The colored links in the project description comes from ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("a", {
+  href: "https://dinosaurmod.github.io/"
+}, "DinosaurMod"), "."), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, "The example projects that appear below the description (as well as one part of the description) comes from ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("a", {
+  href: "https://capivaramod.github.io/"
+}, "CapybaraMod"), "."), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, "We've also included some codes taken from other open-source Scratch mods inside of ", _lib_brand__WEBPACK_IMPORTED_MODULE_4__["APP_NAME"], " as well. Here's a list of some other Scratch mods you should check out:"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(UserList, {
   users: _users__WEBPACK_IMPORTED_MODULE_7__["default"].codeUsedFrom
 })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("section", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("h2", null, "Scratch"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, _lib_brand__WEBPACK_IMPORTED_MODULE_4__["APP_NAME"], " is based on the work of the ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("a", {
   href: "https://scratch.mit.edu/credits"
