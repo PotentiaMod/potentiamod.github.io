@@ -17828,8 +17828,8 @@ const messages = Object(react_intl__WEBPACK_IMPORTED_MODULE_0__["defineMessages"
   }
 });
 const CustomAccentModal = props => {
-  if (!localStorage.getItem('pot:custom-accents')) localStorage.setItem('pot:custom-accents', '[]');
-  const _useState = Object(react__WEBPACK_IMPORTED_MODULE_2__["useState"])(JSON.parse(localStorage.getItem('pot:custom-accents'))),
+  if (!localStorage.getItem('potentiamod:custom-accents')) localStorage.setItem('potentiamod:custom-accents', '[]');
+  const _useState = Object(react__WEBPACK_IMPORTED_MODULE_2__["useState"])(JSON.parse(localStorage.getItem('potentiamod:custom-accents'))),
     _useState2 = _slicedToArray(_useState, 2),
     themes = _useState2[0],
     setThemes = _useState2[1];
@@ -18095,10 +18095,10 @@ const CustomAccentModal = props => {
     // eslint-disable-next-line react/jsx-no-bind
     ,
     onClick: () => {
-      let accentsJSON = JSON.parse(localStorage.getItem('pot:custom-accents'));
+      let accentsJSON = JSON.parse(localStorage.getItem('potentiamod:custom-accents'));
       accentsJSON = accentsJSON.filter(v => v.name !== value.name);
-      localStorage.setItem('pot:custom-accents', JSON.stringify(accentsJSON));
-      setThemes(JSON.parse(localStorage.getItem('pot:custom-accents')));
+      localStorage.setItem('potentiamod:custom-accents', JSON.stringify(accentsJSON));
+      setThemes(JSON.parse(localStorage.getItem('potentiamod:custom-accents')));
       try {
         const currentAccentJSON = JSON.parse(localStorage.getItem('tw:theme'));
         if (value.name === currentAccentJSON.accent.name) {
@@ -18113,7 +18113,7 @@ const CustomAccentModal = props => {
     // eslint-disable-next-line react/jsx-no-bind
     ,
     onChange: async files => {
-      let accentsJSON = JSON.parse(localStorage.getItem('pot:custom-accents'));
+      let accentsJSON = JSON.parse(localStorage.getItem('potentiamod:custom-accents'));
       for (const file of files) {
         let isValid = true;
         let data;
@@ -18140,7 +18140,7 @@ const CustomAccentModal = props => {
         accentsJSON = accentsJSON.filter(value => value.name !== data.name);
         accentsJSON.push(data);
       }
-      localStorage.setItem('pot:custom-accents', JSON.stringify(accentsJSON));
+      localStorage.setItem('potentiamod:custom-accents', JSON.stringify(accentsJSON));
       setThemes(accentsJSON);
     }
   }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_box_box_jsx__WEBPACK_IMPORTED_MODULE_5__["default"], {
@@ -18166,7 +18166,7 @@ const CustomAccentModal = props => {
   })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("button", {
     // eslint-disable-next-line react/jsx-no-bind
     onClick: () => {
-      let accentsJSON = JSON.parse(localStorage.getItem('pot:custom-accents'));
+      let accentsJSON = JSON.parse(localStorage.getItem('potentiamod:custom-accents'));
       for (const i in selectedThemes) {
         if (!selectedThemes[i]) continue;
         const value = themes[i];
@@ -18180,7 +18180,7 @@ const CustomAccentModal = props => {
           // ignore
         }
       }
-      localStorage.setItem('pot:custom-accents', JSON.stringify(accentsJSON));
+      localStorage.setItem('potentiamod:custom-accents', JSON.stringify(accentsJSON));
       setThemes(accentsJSON);
       setSelectedThemes(Array(accentsJSON.length).fill(false));
       setBulkSelect(false);
@@ -18192,7 +18192,7 @@ const CustomAccentModal = props => {
   })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("button", {
     // eslint-disable-next-line react/jsx-no-bind
     onClick: () => {
-      const accentsJSON = JSON.parse(localStorage.getItem('pot:custom-accents'));
+      const accentsJSON = JSON.parse(localStorage.getItem('potentiamod:custom-accents'));
       for (const i in selectedThemes) {
         if (!selectedThemes[i]) continue;
         const value = themes[i];
@@ -18208,7 +18208,7 @@ const CustomAccentModal = props => {
         document.body.removeChild(element);
         URL.revokeObjectURL(url);
       }
-      localStorage.setItem('pot:custom-accents', JSON.stringify(accentsJSON));
+      localStorage.setItem('potentiamod:custom-accents', JSON.stringify(accentsJSON));
       setThemes(accentsJSON);
       setSelectedThemes(Array(accentsJSON.length).fill(false));
       setBulkSelect(false);
@@ -39146,7 +39146,7 @@ const EditorSettingsModal = props => {
         window.location.href = '/settings#mods-turbowarp';
       }
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(react_intl__WEBPACK_IMPORTED_MODULE_0__["FormattedMessage"], {
-      id: "nb.editorSettings.openMods",
+      id: "tw.editorSettings.openMods",
       defaultMessage: "Open Mods"
     })))))
   }, {
@@ -39154,11 +39154,11 @@ const EditorSettingsModal = props => {
     content: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_box_box_jsx__WEBPACK_IMPORTED_MODULE_5__["default"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(BooleanSetting, {
       value: !!props.preferences['unrestrict-sandbox'],
       label: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(react_intl__WEBPACK_IMPORTED_MODULE_0__["FormattedMessage"], {
-        id: "nb.editorSettings.unrestrictUnsandboxed",
+        id: "tw.editorSettings.unrestrictUnsandboxed",
         defaultMessage: "Allow all extensions to load unsandboxed"
       }),
       help: /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(react_intl__WEBPACK_IMPORTED_MODULE_0__["FormattedMessage"], {
-        id: "nb.editorSettings.unrestrictUnsandboxedHelp"
+        id: "tw.editorSettings.unrestrictUnsandboxedHelp"
         // eslint-disable-next-line max-len
         ,
         defaultMessage: "Disables extension security prompts and runs all extensions without the sandbox, including extension imports, URL parameter extensions, and project-loaded extensions. This is dangerous and should only be enabled if you fully trust all loaded extensions."
@@ -57186,7 +57186,7 @@ const mapStateToProps = state => ({
 /*!*****************************************!*\
   !*** ./src/lib/customDefaultProject.js ***!
   \*****************************************/
-/*! exports provided: CUSTOM_DEFAULT_PROJECT_KEY, getCustomDefaultProject, setCustomDefaultProject, clearCustomDefaultProject, getCustomDefaultProjectData, getCustomDefaultProjectToken, getCustomDefaultProjectURL, fetchCustomDefaultProject, loadCustomDefaultProject, onNewClick, initializeCustomDefaultProject */
+/*! exports provided: CUSTOM_DEFAULT_PROJECT_KEY, getCustomDefaultProject, setCustomDefaultProject, clearCustomDefaultProject, getCustomDefaultProjectData, getCustomDefaultProjectToken, getCustomDefaultProjectURL, fetchCustomDefaultProject, loadCustomDefaultProject, getSeasonalDefaultProject, getDefaultProjectToLoad, onNewClick, initializeCustomDefaultProject */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -57200,18 +57200,17 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "getCustomDefaultProjectURL", function() { return getCustomDefaultProjectURL; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "fetchCustomDefaultProject", function() { return fetchCustomDefaultProject; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "loadCustomDefaultProject", function() { return loadCustomDefaultProject; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "getSeasonalDefaultProject", function() { return getSeasonalDefaultProject; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "getDefaultProjectToLoad", function() { return getDefaultProjectToLoad; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "onNewClick", function() { return onNewClick; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "initializeCustomDefaultProject", function() { return initializeCustomDefaultProject; });
 const CUSTOM_DEFAULT_PROJECT_KEY = 'potentiamod:customDefaultProject';
 
-// Christmas-themed December default project.
+// Seasonal project IDs.
 const DECEMBER_DEFAULT_PROJECT_ID = '1446255290';
-
-// October default project.
 const OCTOBER_DEFAULT_PROJECT_ID = '1446253779';
-
-// April Fools' Day default project.
 const APRIL_FIRST_DEFAULT_PROJECT_ID = '1446252655';
+const SCRATCH_PROJECTS_API = 'https://projects.scratch.mit.edu/';
 const getServer = () => {
   try {
     const server = window.localStorage.getItem('potentiamod:server');
@@ -57223,40 +57222,32 @@ const getServer = () => {
   }
   return 'https://trampoline.turbowarp.org';
 };
-const SCRATCH_PROJECTS_API = 'https://projects.scratch.mit.edu/';
 
 /*
- * Get the custom default project ID.
+ * Get custom default project ID.
  */
 const getCustomDefaultProject = () => {
   try {
     const value = window.localStorage.getItem(CUSTOM_DEFAULT_PROJECT_KEY);
-    if (!value) {
-      return null;
-    }
+    if (!value) return null;
     const projectId = value.trim();
-    if (!/^\d+$/.test(projectId)) {
-      return null;
-    }
-    return projectId;
+    return /^\d+$/.test(projectId) ? projectId : null;
   } catch (e) {
     return null;
   }
 };
 
 /*
- * Set the custom default project ID.
+ * Set custom default project ID.
  */
 const setCustomDefaultProject = projectId => {
   try {
     const value = String(projectId !== null && projectId !== void 0 ? projectId : '').trim();
     if (!value) {
-      window.localStorage.removeItem(CUSTOM_DEFAULT_PROJECT_KEY);
+      clearCustomDefaultProject();
       return;
     }
-    if (!/^\d+$/.test(value)) {
-      return;
-    }
+    if (!/^\d+$/.test(value)) return;
     window.localStorage.setItem(CUSTOM_DEFAULT_PROJECT_KEY, value);
   } catch (e) {
     // Ignore localStorage errors.
@@ -57264,7 +57255,7 @@ const setCustomDefaultProject = projectId => {
 };
 
 /*
- * Remove the custom default project.
+ * Clear custom default project.
  */
 const clearCustomDefaultProject = () => {
   try {
@@ -57275,7 +57266,7 @@ const clearCustomDefaultProject = () => {
 };
 
 /*
- * Get project metadata from the configured server.
+ * Get project metadata.
  */
 const getCustomDefaultProjectData = async projectId => {
   const id = String(projectId).trim();
@@ -57294,7 +57285,7 @@ const getCustomDefaultProjectData = async projectId => {
 };
 
 /*
- * Get the project token.
+ * Get project token.
  */
 const getCustomDefaultProjectToken = async projectId => {
   const data = await getCustomDefaultProjectData(projectId);
@@ -57302,7 +57293,7 @@ const getCustomDefaultProjectToken = async projectId => {
 };
 
 /*
- * Build the Scratch project URL.
+ * Build Scratch project URL.
  */
 const getCustomDefaultProjectURL = async projectId => {
   const id = String(projectId).trim();
@@ -57311,13 +57302,11 @@ const getCustomDefaultProjectURL = async projectId => {
 };
 
 /*
- * Download the SB3 project as an ArrayBuffer.
+ * Fetch project as ArrayBuffer.
  */
-const fetchCustomDefaultProject = async () => {
-  const projectId = getCustomDefaultProject();
-  if (!projectId) {
-    return null;
-  }
+const fetchCustomDefaultProject = async function fetchCustomDefaultProject() {
+  let projectId = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : getCustomDefaultProject();
+  if (!projectId) return null;
   const projectURL = await getCustomDefaultProjectURL(projectId);
   const response = await fetch(projectURL);
   if (!response.ok) {
@@ -57327,9 +57316,7 @@ const fetchCustomDefaultProject = async () => {
 };
 
 /*
- * Get the actual Scratch VM.
- *
- * CattyMod exposes the VM as window.vm.
+ * Get Scratch VM.
  */
 const getVM = () => {
   if (window.vm && typeof window.vm.loadProject === 'function') {
@@ -57339,7 +57326,7 @@ const getVM = () => {
 };
 
 /*
- * Wait for window.vm to exist.
+ * Wait for Scratch VM.
  */
 const waitForVM = () => {
   return new Promise((resolve, reject) => {
@@ -57357,10 +57344,6 @@ const waitForVM = () => {
         return;
       }
       attempts++;
-
-      /*
-       * Stop waiting after 10 seconds.
-       */
       if (attempts >= 100) {
         clearInterval(interval);
         reject(new Error('Scratch VM was not available'));
@@ -57370,60 +57353,43 @@ const waitForVM = () => {
 };
 
 /*
- * Load a project into the Scratch VM.
+ * Load project into Scratch VM.
  */
 const loadCustomDefaultProject = async function loadCustomDefaultProject(vm) {
   let projectId = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : getCustomDefaultProject();
-  if (!projectId) {
-    return false;
-  }
+  if (!projectId) return false;
   if (!vm || typeof vm.loadProject !== 'function') {
     throw new Error('A valid Scratch VM is required');
   }
-  const projectURL = await getCustomDefaultProjectURL(projectId);
-  const response = await fetch(projectURL);
-  if (!response.ok) {
-    throw new Error("Failed to fetch Scratch project: ".concat(response.status));
-  }
-  const projectData = await response.arrayBuffer();
-
-  /*
-   * Wait a short time immediately before loading.
-   */
-  await new Promise(resolve => {
-    setTimeout(resolve, 500);
-  });
+  const projectData = await fetchCustomDefaultProject(projectId);
+  if (!projectData) return false;
   await vm.loadProject(projectData);
-  console.log(" Default project ".concat(projectId, " loaded"));
+  console.log("[PotentiaMod] Default project ".concat(projectId, " loaded"));
   return true;
 };
 
 /*
- * Get the seasonal default project ID.
- *
- * Returns null when:
- * - Running on file://.
- * - No seasonal date matches.
+ * Get seasonal default project.
  */
 const getSeasonalDefaultProject = () => {
   if (window.location.protocol === 'file:') {
     return null;
   }
-  const date = new Date();
-  const month = date.getMonth();
-  const day = date.getDate();
+  const now = new Date();
+  const month = now.getMonth();
+  const day = now.getDate();
 
-  // December
+  // December.
   if (month === 11) {
     return DECEMBER_DEFAULT_PROJECT_ID;
   }
 
-  // October
+  // October.
   if (month === 9) {
     return OCTOBER_DEFAULT_PROJECT_ID;
   }
 
-  // April 1st
+  // April Fools' Day.
   if (month === 3 && day === 1) {
     return APRIL_FIRST_DEFAULT_PROJECT_ID;
   }
@@ -57431,71 +57397,53 @@ const getSeasonalDefaultProject = () => {
 };
 
 /*
- * Get the project that should be loaded.
+ * Choose default project.
  *
- * Custom default projects always take priority
- * over seasonal defaults.
+ * Custom project always takes priority.
  */
 const getDefaultProjectToLoad = () => {
-  const customProject = getCustomDefaultProject();
-  if (customProject) {
-    return customProject;
-  }
-  return getSeasonalDefaultProject();
+  return getCustomDefaultProject() || getSeasonalDefaultProject();
 };
 
 /*
- * Run when the New button is clicked.
+ * Load default project when New is clicked.
+ *
+ * Returns true if a custom or seasonal project
+ * was successfully loaded.
+ *
+ * Returns false if normal New behavior should run.
  */
+let loadingDefaultProject = false;
 const onNewClick = async () => {
+  if (loadingDefaultProject) {
+    return true;
+  }
   const projectId = getDefaultProjectToLoad();
-
-  /*
-   * No custom project or seasonal fallback.
-   *
-   * Allow the normal CattyMod default project
-   * to load.
-   */
   if (!projectId) {
     return false;
   }
+  loadingDefaultProject = true;
   try {
     const vm = await waitForVM();
     return await loadCustomDefaultProject(vm, projectId);
   } catch (e) {
-    console.error(' Failed to load default project:', e);
+    console.error('[PotentiaMod] Failed to load default project:', e);
     return false;
+  } finally {
+    loadingDefaultProject = false;
   }
 };
 
 /*
- * Automatically load the default project.
+ * Initialize default project.
  *
- * Do not automatically load when a real project
- * should be present.
+ * Preserve projects specified in the URL.
  */
 const initializeCustomDefaultProject = async () => {
-  const url = window.location.href;
-
-  /*
-   * If the URL contains either:
-   *
-   *     #
-   *
-   * or:
-   *
-   *     ?project_url
-   *
-   * preserve the project specified by the URL.
-   */
-  if (url.includes('#') || url.includes('?project_url')) {
+  const url = new URL(window.location.href);
+  if (window.location.protocol === 'file:' || url.hash || url.searchParams.has('project_url')) {
     return false;
   }
-
-  /*
-   * Uses the same custom and seasonal default
-   * selection as the New button.
-   */
   return await onNewClick();
 };
 
@@ -75834,7 +75782,7 @@ const setVariableValue = (vm, targetId, variableId, value) => {
 // Legacy export format because this is used by some build-time scripts stuck in the past.
 // eslint-disable-next-line import/no-commonjs
 module.exports = {
-  APP_VERSION: '1.3.0',
+  APP_VERSION: '1.3.1',
   DESKTOP_VERSION: '1.2.1'
 };
 
