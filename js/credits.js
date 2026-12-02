@@ -2978,22 +2978,15 @@ class MenuBar extends react__WEBPACK_IMPORTED_MODULE_7___default.a.Component {
     window.open('https://www.facebook.com/CrystalMae1990/', '_blank', 'noopener,noreferrer');
   }
   handleClickNew() {
-    // if the project is dirty, and user owns the project, we will autosave.
-    // but if they are not logged in and can't save, user should consider
-    // downloading or logging in first.
-    // Note that if user is logged in and editing someone else's project,
-    // they'll lose their work.
     const readyToReplaceProject = this.props.confirmReadyToReplaceProject(this.props.intl.formatMessage(_lib_shared_messages__WEBPACK_IMPORTED_MODULE_61__["default"].replaceProjectWarning));
     this.props.onRequestCloseFile();
     if (readyToReplaceProject) {
       this.props.onClickNew(this.props.canSave && this.props.canCreateNew);
-    }
-    this.props.onRequestCloseFile();
-    if (Object(_lib_customDefaultProject_js__WEBPACK_IMPORTED_MODULE_36__["getCustomDefaultProject"])()) {
       Object(_lib_customDefaultProject_js__WEBPACK_IMPORTED_MODULE_36__["onNewClick"])().catch(e => {
-        console.error('❌ Failed to load custom default project:', e);
+        console.error(' Failed to load default project:', e);
       });
     }
+    this.props.onRequestCloseFile();
   }
   handleClickNewWindow() {
     this.props.onClickNewWindow();
@@ -8689,7 +8682,7 @@ const collectMetadata = function collectMetadata(vm) {
 /*!*****************************************!*\
   !*** ./src/lib/customDefaultProject.js ***!
   \*****************************************/
-/*! exports provided: CUSTOM_DEFAULT_PROJECT_KEY, getCustomDefaultProject, setCustomDefaultProject, clearCustomDefaultProject, getCustomDefaultProjectData, getCustomDefaultProjectToken, getCustomDefaultProjectURL, fetchCustomDefaultProject, loadCustomDefaultProject, getSeasonalDefaultProject, getDefaultProjectToLoad, onNewClick, initializeCustomDefaultProject */
+/*! exports provided: CUSTOM_DEFAULT_PROJECT_KEY, getCustomDefaultProject, setCustomDefaultProject, clearCustomDefaultProject, getCustomDefaultProjectData, getCustomDefaultProjectToken, getCustomDefaultProjectURL, fetchCustomDefaultProject, loadCustomDefaultProject, getSeasonalDefaultProject, getDefaultProjectToLoad, getNewDefaultProjectToLoad, onNewClick, initializeCustomDefaultProject */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -8705,6 +8698,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "loadCustomDefaultProject", function() { return loadCustomDefaultProject; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "getSeasonalDefaultProject", function() { return getSeasonalDefaultProject; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "getDefaultProjectToLoad", function() { return getDefaultProjectToLoad; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "getNewDefaultProjectToLoad", function() { return getNewDefaultProjectToLoad; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "onNewClick", function() { return onNewClick; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "initializeCustomDefaultProject", function() { return initializeCustomDefaultProject; });
 const CUSTOM_DEFAULT_PROJECT_KEY = 'potentiamod:customDefaultProject';
@@ -8714,6 +8708,13 @@ const DECEMBER_DEFAULT_PROJECT_ID = '1446255290';
 const OCTOBER_DEFAULT_PROJECT_ID = '1446253779';
 const APRIL_FIRST_DEFAULT_PROJECT_ID = '1446252655';
 const SCRATCH_PROJECTS_API = 'https://projects.scratch.mit.edu/';
+const isFileProtocol = () => {
+  try {
+    return window.location.protocol === 'file:';
+  } catch (e) {
+    return false;
+  }
+};
 const getServer = () => {
   try {
     const server = window.localStorage.getItem('potentiamod:server');
@@ -8875,7 +8876,7 @@ const loadCustomDefaultProject = async function loadCustomDefaultProject(vm) {
  * Get seasonal default project.
  */
 const getSeasonalDefaultProject = () => {
-  if (window.location.protocol === 'file:') {
+  if (isFileProtocol()) {
     return null;
   }
   const now = new Date();
@@ -8900,7 +8901,7 @@ const getSeasonalDefaultProject = () => {
 };
 
 /*
- * Choose default project.
+ * Choose default project for startup.
  *
  * Custom project always takes priority.
  */
@@ -8909,32 +8910,57 @@ const getDefaultProjectToLoad = () => {
 };
 
 /*
+ * Choose default project when clicking New.
+ *
+ * Custom project takes priority over seasonal projects.
+ * URL restrictions do not apply here.
+ */
+const getNewDefaultProjectToLoad = () => {
+  if (isFileProtocol()) {
+    return null;
+  }
+  return getCustomDefaultProject() || getSeasonalDefaultProject();
+};
+
+/*
+ * Shared default project loading queue.
+ *
+ * Prevents overlapping loads from being silently discarded.
+ */
+let defaultProjectLoadQueue = Promise.resolve();
+const loadDefaultProject = function loadDefaultProject() {
+  let projectId = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : getDefaultProjectToLoad();
+  if (!projectId) {
+    return Promise.resolve(false);
+  }
+  const load = defaultProjectLoadQueue.catch(() => {}).then(async () => {
+    try {
+      const vm = await waitForVM();
+      return await loadCustomDefaultProject(vm, projectId);
+    } catch (e) {
+      console.error('[PotentiaMod] Failed to load default project:', e);
+      return false;
+    }
+  });
+  defaultProjectLoadQueue = load;
+  return load;
+};
+
+/*
  * Load default project when New is clicked.
  *
- * Returns true if a custom or seasonal project
- * was successfully loaded.
- *
- * Returns false if normal New behavior should run.
+ * Waits 500ms so TurboWarp's original New function
+ * can finish creating its blank project first.
  */
-let loadingDefaultProject = false;
 const onNewClick = async () => {
-  if (loadingDefaultProject) {
-    return true;
-  }
-  const projectId = getDefaultProjectToLoad();
+  const projectId = getNewDefaultProjectToLoad();
   if (!projectId) {
     return false;
   }
-  loadingDefaultProject = true;
-  try {
-    const vm = await waitForVM();
-    return await loadCustomDefaultProject(vm, projectId);
-  } catch (e) {
-    console.error('[PotentiaMod] Failed to load default project:', e);
-    return false;
-  } finally {
-    loadingDefaultProject = false;
-  }
+  await new Promise(resolve => {
+    setTimeout(resolve, 500);
+  });
+  return await loadDefaultProject(projectId);
 };
 
 /*
@@ -8944,10 +8970,10 @@ const onNewClick = async () => {
  */
 const initializeCustomDefaultProject = async () => {
   const url = new URL(window.location.href);
-  if (window.location.protocol === 'file:' || url.hash || url.searchParams.has('project_url')) {
+  if (isFileProtocol() || url.hash || url.searchParams.has('project_url')) {
     return false;
   }
-  return await onNewClick();
+  return await loadDefaultProject(getDefaultProjectToLoad());
 };
 
 /***/ }),
@@ -11237,13 +11263,13 @@ const menuItems = [{
   customInsetColor: '#00c3ff',
   description: 'Blocks for modifying project data and settings from PenguinMod itself.',
   collaborator: 'PenguinMod',
-  tags: ['other', 'preload'],
+  tags: ['pm', 'preload'],
   featured: true,
   incompatibleWithScratch: true
 }, {
   name: 'Prism',
   extensionId: 'jgPrism',
-  tags: ['other', 'preload'],
+  tags: ['pm', 'preload'],
   iconURL: __webpack_require__(/*! ../extensions/penguinmod/extensions/prism.png */ "./src/lib/libraries/extensions/penguinmod/extensions/prism.png"),
   insetIconURL: __webpack_require__(/*! ../extensions/icons/penguinmod.svg */ "./src/lib/libraries/extensions/icons/penguinmod.svg"),
   customInsetColor: '#00c3ff',
@@ -11258,7 +11284,7 @@ const menuItems = [{
   insetIconURL: __webpack_require__(/*! ../extensions/icons/penguinmod.svg */ "./src/lib/libraries/extensions/icons/penguinmod.svg"),
   customInsetColor: '#00c3ff',
   description: 'More small motion blocks for movement or collision.',
-  tags: ['other', 'preload'],
+  tags: ['pm', 'preload'],
   collaborator: 'PenguinMod',
   featured: true,
   incompatibleWithScratch: true
@@ -11269,7 +11295,7 @@ const menuItems = [{
   insetIconURL: __webpack_require__(/*! ../extensions/icons/penguinmod.svg */ "./src/lib/libraries/extensions/icons/penguinmod.svg"),
   customInsetColor: '#00c3ff',
   collaborator: 'PenguinMod',
-  tags: ['other', 'preload'],
+  tags: ['pm', 'preload'],
   description: "Interact with Scratch Authentication to prove the player is a real scratch user.",
   featured: true,
   incompatibleWithScratch: true
@@ -11300,7 +11326,7 @@ const menuItems = [{
   iconURL: __webpack_require__(/*! ../extensions/extension-builders/extforge.svg */ "./src/lib/libraries/extensions/extension-builders/extforge.svg"),
   description: 'Create extensions with a block-based UI.',
   collaborator: 'jwklong',
-  tags: ['other', 'builders'],
+  tags: ['pm', 'builders'],
   featured: true
 }, {
   name: 'TurboBuilder',
@@ -11404,7 +11430,20 @@ const galleryStatusItems = {
     error: createGalleryStatusItem('turbowarp', 'Error loading TurboWarp extension gallery. Visit extensions.turbowarp.org to find more extensions.')
   }
 };
-
+if (IsSecret) {
+  const uliblockCommunityGallery = [{
+    name: 'UliBlock Community Gallery',
+    extensionId: 'uliblock_community_gallery',
+    href: 'https://123asxcqasdc.github.io/turbowarp-extensions/',
+    iconURL: __webpack_require__(/*! ../extensions/other/uliblock-logo.svg */ "./src/lib/libraries/extensions/other/uliblock-logo.svg"),
+    description: '480+ extensions from 12 community galleries, including author and source information, filters, search, and offline disk caching.',
+    tags: ['other'],
+    featured: true
+  }];
+  uliblockCommunityGallery.forEach(ext => {
+    menuItems.push(ext);
+  });
+}
 /*
 ----------------------------------------------
 ### NOTE TO POTENTIAMOD FORKS: ###
@@ -12042,6 +12081,17 @@ module.exports = __webpack_require__.p + "static/assets/129b2211db006c5e33efafee
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "static/assets/2e802244274d46cd70ac5a0d552b6a12.png";
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/other/uliblock-logo.svg":
+/*!**************************************************************!*\
+  !*** ./src/lib/libraries/extensions/other/uliblock-logo.svg ***!
+  \**************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/dce7b2c3b94ef02e77d52edd22cfa301.svg";
 
 /***/ }),
 

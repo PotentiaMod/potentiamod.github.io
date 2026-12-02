@@ -1818,7 +1818,7 @@ exports = module.exports = __webpack_require__(/*! ../../../node_modules/css-loa
 
 
 // module
-exports.push([module.i, "/* overridden by src/lib/themes/guiHelpers.js */\n\n/*\n    Contains constants for the z-index values of elements that are part of the global stack context.\n    In other words, z-index values that are \"inside\" a component are not added here.\n    This prevents conflicts between identical z-index values in different components.\n*/\n\n/* Toolbox z-index: 40; set in scratch-blocks */\n\n/* tooltips should go over add buttons if they overlap */\n\n/* monitors go over add buttons */\n\n/* \"ask\" block text input goes above monitors */\n\n/* menu-bar should go over monitors, alerts and tutorials */\n\n/* behind menu-bar */\n\n/* Block drag z-index: 1000; default 50 is overriden in blocks.css */\n\n/* so it is draggable into other panes */\n\n/* behind modals */\n\n/* behind modals */\n\n/* in most interfaces, the context menu is always on top */\n\n.loader_background_1-Rwn {\n    position: absolute;\n    top: 0;\n    left: 0;\n    width: 100%;\n    height: 100%;\n    z-index: 490;\n    display: flex;\n    justify-content: center;\n    align-items: center;\n    background-color: var(--menu-bar-background);\n    font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    text-align: center;\n  animation-duration: 0.25s;\n  animation-iteration-count: 1;\n  animation-name: loader_BG_SHOW_3I4bZ;\n  animation-fill-mode: forwards;\n  animation-timing-function: ease-out;\n  overflow: hidden;\n}\n\n.loader_fadeOut_8eGRV {\n  animation-name: loader_BG_HIDE_2xVNs;\n  animation-timing-function: ease-in;\n  animation-fill-mode: forwards;\n  pointer-events: none;\n}\n\n@keyframes loader_BG_SHOW_3I4bZ {\n  from{\n    opacity: 0;\n    transform: translateY(-10px);\n  }\n  to{\n    opacity: 1;\n  }\n}\n\n@keyframes loader_BG_HIDE_2xVNs {\n  from{\n    opacity: 1;\n  }\n  to{\n    opacity: 0;\n    transform: translateY(20px);\n  }\n}\n\n.loader_fullscreen_tNbvL {\n    /* Break out of the layout using position: fixed to cover the whole screen */\n    position: fixed;\n    /* Use the fullscreen stage z-index to allow covering full-screen mode */\n    z-index: 500;\n}\n\n.loader_block-animation_2EgCQ {\n    width: 250px;\n    height: 100px;\n    margin: 50px auto 0px;\n}\n\n.loader_block-animation_2EgCQ img {\n    display: block;\n    position: relative;\n    margin-top: -4px;\n    animation-name: loader_beating_24cMp;\n    animation-fill-mode: forwards;\n    animation-iteration-count: infinite;\n    animation-duration: 1s;\n    animation-delay: 0s;\n}\n\n/*floating*/\n\n.loader_logo-float_2tou6 {\n  animation: loader_floating_yUlAt 3s ease-in-out infinite;\n  margin: 50px auto 0px;\n}\n\n@keyframes loader_floating_yUlAt {\n  0% { transform: translateY(0px); }\n  50% { transform: translateY(-20px); } /* Moves up */\n  100% { transform: translateY(0px); } /* Returns home */\n}\n\n/*beating*/\n\n@keyframes loader_beating_24cMp {\n  0% {\n      transform: scale(1);\n      filter: drop-shadow(0 0 15px #fff);\n   }\n   15% {\n      transform: scale(1.22) rotate(-4deg); /* Sudden punch/impact */\n      filter: drop-shadow(0 0 35px #fff);\n   }\n   40% {\n      transform: scale(1.15) rotate(2deg);  /* Slight bounce back */\n   }\n   100% {\n      transform: scale(1);\n     filter: drop-shadow(0 0 15px #fff);\n   }\n  }\n\n/*bouncing*/\n\n@keyframes loader_bouncing_1XwxJ {\n  0% {\n      left: 0;\n      top: 0;\n      transform: rotate(0deg);\n      animation-timing-function: ease-out;\n  }\n  25% {\n      left: 10px;\n      top: -50px;\n      transform: rotate(10deg);\n      animation-timing-function: ease-in;\n  }\n  50% {\n      left: 0;\n      top: 0;\n      transform: rotate(0deg);\n      animation-timing-function: ease-out;\n  }\n  75% {\n      left: -10px;\n      top: -50px;\n      transform: rotate(-10deg);\n      animation-timing-function: ease-in;\n  }\n  100% {\n      left: 0;\n      top: 0;\n      transform: rotate(0deg);\n  }\n}\n\n/*classic block animations*/\n\n.loader_top-block_1-yuR {\n    animation: loader_top-slide-in_3hScI 1.5s ease infinite;\n}\n\n.loader_middle-block_2ma0T {\n    animation: loader_middle-slide-in_3GSy9 1.5s ease infinite;\n}\n\n.loader_bottom-block_ABwSu {\n    animation: loader_bottom-slide-in_8euy_ 1.5s ease infinite;\n}\n\n[dir=\"rtl\"] .loader_top-block_1-yuR {\n    animation: loader_top-slide-in-rtl_1iaUP 1.5s ease infinite;\n}\n\n[dir=\"rtl\"] .loader_middle-block_2ma0T {\n    animation: loader_middle-slide-in-rtl_1Ve0h 1.5s ease infinite;\n}\n\n[dir=\"rtl\"] .loader_bottom-block_ABwSu {\n    animation: loader_bottom-slide-in-rtl_2hnAN 1.5s ease infinite;\n}\n\n@keyframes loader_top-slide-in_3hScI {\n  0% {\n    transform: translateY(50px);\n    opacity: 0;\n  }\n\n  33% {\n    transform: translateY(0px);\n    opacity: 1;\n  }\n}\n\n@keyframes loader_middle-slide-in_3GSy9 {\n  0% {\n    transform: translateY(50px);\n    opacity: 0;\n  }\n\n  33% {\n    transform: translateY(50px);\n    opacity: 0;\n  }\n\n  66% {\n    transform: translateY(0px);\n    opacity: 1;\n  }\n}\n\n@keyframes loader_bottom-slide-in_8euy_ {\n  0% {\n    transform: translateY(50px);\n    opacity: 0;\n  }\n\n  66% {\n    transform: translateY(50px);\n    opacity: 0;\n  }\n\n  100% {\n    transform: translateY(0px);\n    opacity: 1;\n  }\n}\n\n@keyframes loader_top-slide-in-rtl_1iaUP {\n  0% {\n    transform: translateY(50px) scaleX(-1);\n    opacity: 0;\n  }\n\n  33% {\n    transform: translateY(0px) scaleX(-1);\n    opacity: 1;\n  }\n  100% {\n    transform: translateY(0px) scaleX(-1);\n    opacity: 1;\n  }\n}\n\n@keyframes loader_middle-slide-in-rtl_1Ve0h {\n  0% {\n    transform: translateY(50px) scaleX(-1);\n    opacity: 0;\n  }\n\n  33% {\n    transform: translateY(50px) scaleX(-1);\n    opacity: 0;\n  }\n\n  66% {\n    transform: translateY(0px) scaleX(-1);\n    opacity: 1;\n  }\n  100% {\n    transform: translateY(0px) scaleX(-1);\n    opacity: 1;\n  }\n}\n\n@keyframes loader_bottom-slide-in-rtl_2hnAN {\n  0% {\n    transform: translateY(50px) scaleX(-1);\n    opacity: 0;\n  }\n\n  66% {\n    transform: translateY(50px) scaleX(-1);\n    opacity: 0;\n  }\n\n  100% {\n    transform: translateY(0px) scaleX(-1);\n    opacity: 1;\n  }\n}\n\n.loader_title_28GDz {\n    font-size: 2rem;\n    font-weight: bold;\n    margin: 0.75rem 0;\n\tcolor: var(--menu-bar-foreground);\n}\n\n.loader_message_rvm_w {\n    height: 20px;\n    margin: 5px 0;\n\tcolor: var(--menu-bar-foreground);\n}\n\n.loader_bar-outer_3B82p {\n    width: 250px;\n    height: 8px;\n    border-radius: 8px;\n    background-color: var(--progress-bar-outer);\n    overflow: hidden;\n    position: relative;\n    margin: auto;\n}\n\n.loader_bar-inner_GYGdI {\n    position: absolute;\n    top: 0;\n    left: 0;\n    width: 0;\n    height: 100%;\n    background-color: var(--menu-bar-foreground);\n    transition: width 0.15s ease-out;\n    overflow: hidden;\n}\n\n.loader_bar-inner_GYGdI.loader_indeterminate_2V9iE {\n    width: 30% !important;\n    animation: loader_bar-indeterminate_1YAy8 1.2s ease-in-out infinite;\n}\n\n@keyframes loader_bar-indeterminate_1YAy8 {\n    from {\n        transform: translateX(-100%);\n    }\n\n    to {\n        transform: translateX(333%);\n    }\n}\n\n.loader_message-container-outer_oYjTv {\n    height: 30px;\n    overflow: hidden;\n}\n\n.loader_message-container-inner_3ck0d {\n    transition: transform 0.5s;\n}\n\n.loader_github-cta_27fPa {\n    display: inline-flex;\n    align-items: center;\n    gap: 0.3rem;\n    margin-top: 1rem;\n    padding: 0.35rem 0.75rem;\n    color: inherit;\n    font-size: 1rem;\n    text-decoration: none;\n    border-radius: 2rem;\n    border: 2px solid var(--ui-black-transparent);\n}\n\n.loader_github-cta_27fPa:hover {\n    opacity: 1;\n}\n\n.loader_tips_1lHBK {\n  color: var(--menu-bar-foreground);\n  font-style: italic;\n  font-weight: bold;\n  font-size: 0.75rem;\n}", ""]);
+exports.push([module.i, "/* overridden by src/lib/themes/guiHelpers.js */\n\n/*\n    Contains constants for the z-index values of elements that are part of the global stack context.\n    In other words, z-index values that are \"inside\" a component are not added here.\n    This prevents conflicts between identical z-index values in different components.\n*/\n\n/* Toolbox z-index: 40; set in scratch-blocks */\n\n/* tooltips should go over add buttons if they overlap */\n\n/* monitors go over add buttons */\n\n/* \"ask\" block text input goes above monitors */\n\n/* menu-bar should go over monitors, alerts and tutorials */\n\n/* behind menu-bar */\n\n/* Block drag z-index: 1000; default 50 is overriden in blocks.css */\n\n/* so it is draggable into other panes */\n\n/* behind modals */\n\n/* behind modals */\n\n/* in most interfaces, the context menu is always on top */\n\n.loader_background_1-Rwn {\n    position: absolute;\n    top: 0;\n    left: 0;\n    width: 100%;\n    height: 100%;\n    z-index: 490;\n    display: flex;\n    justify-content: center;\n    align-items: center;\n    background-color: var(--menu-bar-background);\n    font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    text-align: center;\n  animation-duration: 0.25s;\n  animation-iteration-count: 1;\n  animation-name: loader_BG_SHOW_3I4bZ;\n  animation-fill-mode: forwards;\n  animation-timing-function: ease-out;\n  overflow: hidden;\n}\n\n.loader_fadeOut_8eGRV {\n  animation-name: loader_BG_HIDE_2xVNs;\n  animation-timing-function: ease-in;\n  animation-fill-mode: forwards;\n  pointer-events: none;\n}\n\n@keyframes loader_BG_SHOW_3I4bZ {\n  from{\n    opacity: 0;\n    transform: translateY(-10px);\n  }\n  to{\n    opacity: 1;\n  }\n}\n\n@keyframes loader_BG_HIDE_2xVNs {\n  from{\n    opacity: 1;\n  }\n  to{\n    opacity: 0;\n    transform: translateY(20px);\n  }\n}\n\n.loader_fullscreen_tNbvL {\n    /* Break out of the layout using position: fixed to cover the whole screen */\n    position: fixed;\n    /* Use the fullscreen stage z-index to allow covering full-screen mode */\n    z-index: 500;\n}\n\n.loader_block-animation_2EgCQ {\n    width: 250px;\n    height: 100px;\n    margin: 50px auto 0px;\n}\n\n.loader_block-animation_2EgCQ img {\n    display: block;\n    position: relative;\n    margin-top: -4px;\n    animation-name: loader_beating_24cMp;\n    animation-fill-mode: forwards;\n    animation-iteration-count: infinite;\n    animation-duration: 1s;\n    animation-delay: 0s;\n}\n\n/*floating*/\n\n.loader_logo-float_2tou6 {\n  animation: loader_floating_yUlAt 3s ease-in-out infinite;\n  margin: 50px auto 0px;\n}\n\n@keyframes loader_floating_yUlAt {\n  0% { transform: translateY(0px); }\n  50% { transform: translateY(-20px); } /* Moves up */\n  100% { transform: translateY(0px); } /* Returns home */\n}\n\n/*beating*/\n\n@keyframes loader_beating_24cMp {\n  0% {\n      transform: scale(1);\n      filter: drop-shadow(0 0 15px #fff);\n   }\n   15% {\n      transform: scale(1.22) rotate(-4deg); /* Sudden punch/impact */\n      filter: drop-shadow(0 0 35px #fff);\n   }\n   40% {\n      transform: scale(1.15) rotate(2deg);  /* Slight bounce back */\n   }\n   100% {\n      transform: scale(1);\n     filter: drop-shadow(0 0 15px #fff);\n   }\n  }\n\n/*bouncing*/\n\n@keyframes loader_bouncing_1XwxJ {\n  0% {\n      left: 0;\n      top: 0;\n      transform: rotate(0deg);\n      animation-timing-function: ease-out;\n  }\n  25% {\n      left: 10px;\n      top: -50px;\n      transform: rotate(10deg);\n      animation-timing-function: ease-in;\n  }\n  50% {\n      left: 0;\n      top: 0;\n      transform: rotate(0deg);\n      animation-timing-function: ease-out;\n  }\n  75% {\n      left: -10px;\n      top: -50px;\n      transform: rotate(-10deg);\n      animation-timing-function: ease-in;\n  }\n  100% {\n      left: 0;\n      top: 0;\n      transform: rotate(0deg);\n  }\n}\n\n/*classic block animations*/\n\n.loader_top-block_1-yuR {\n    animation: loader_top-slide-in_3hScI 1.5s ease infinite;\n}\n\n.loader_middle-block_2ma0T {\n    animation: loader_middle-slide-in_3GSy9 1.5s ease infinite;\n}\n\n.loader_bottom-block_ABwSu {\n    animation: loader_bottom-slide-in_8euy_ 1.5s ease infinite;\n}\n\n[dir=\"rtl\"] .loader_top-block_1-yuR {\n    animation: loader_top-slide-in-rtl_1iaUP 1.5s ease infinite;\n}\n\n[dir=\"rtl\"] .loader_middle-block_2ma0T {\n    animation: loader_middle-slide-in-rtl_1Ve0h 1.5s ease infinite;\n}\n\n[dir=\"rtl\"] .loader_bottom-block_ABwSu {\n    animation: loader_bottom-slide-in-rtl_2hnAN 1.5s ease infinite;\n}\n\n@keyframes loader_top-slide-in_3hScI {\n  0% {\n    transform: translateY(50px);\n    opacity: 0;\n  }\n\n  33% {\n    transform: translateY(0px);\n    opacity: 1;\n  }\n}\n\n@keyframes loader_middle-slide-in_3GSy9 {\n  0% {\n    transform: translateY(50px);\n    opacity: 0;\n  }\n\n  33% {\n    transform: translateY(50px);\n    opacity: 0;\n  }\n\n  66% {\n    transform: translateY(0px);\n    opacity: 1;\n  }\n}\n\n@keyframes loader_bottom-slide-in_8euy_ {\n  0% {\n    transform: translateY(50px);\n    opacity: 0;\n  }\n\n  66% {\n    transform: translateY(50px);\n    opacity: 0;\n  }\n\n  100% {\n    transform: translateY(0px);\n    opacity: 1;\n  }\n}\n\n@keyframes loader_top-slide-in-rtl_1iaUP {\n  0% {\n    transform: translateY(50px) scaleX(-1);\n    opacity: 0;\n  }\n\n  33% {\n    transform: translateY(0px) scaleX(-1);\n    opacity: 1;\n  }\n  100% {\n    transform: translateY(0px) scaleX(-1);\n    opacity: 1;\n  }\n}\n\n@keyframes loader_middle-slide-in-rtl_1Ve0h {\n  0% {\n    transform: translateY(50px) scaleX(-1);\n    opacity: 0;\n  }\n\n  33% {\n    transform: translateY(50px) scaleX(-1);\n    opacity: 0;\n  }\n\n  66% {\n    transform: translateY(0px) scaleX(-1);\n    opacity: 1;\n  }\n  100% {\n    transform: translateY(0px) scaleX(-1);\n    opacity: 1;\n  }\n}\n\n@keyframes loader_bottom-slide-in-rtl_2hnAN {\n  0% {\n    transform: translateY(50px) scaleX(-1);\n    opacity: 0;\n  }\n\n  66% {\n    transform: translateY(50px) scaleX(-1);\n    opacity: 0;\n  }\n\n  100% {\n    transform: translateY(0px) scaleX(-1);\n    opacity: 1;\n  }\n}\n\n.loader_title_28GDz {\n    font-size: 2rem;\n    font-weight: bold;\n    margin: 0.75rem 0;\n\tcolor: var(--menu-bar-foreground);\n}\n\n.loader_message_rvm_w {\n    height: 20px;\n    margin: 5px 0;\n\tcolor: var(--menu-bar-foreground);\n}\n\n.loader_emblem-wrapper_3dbyy {\n    position: relative;\n    width: 132px;\n    height: 132px;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    margin-bottom: 0.75rem;\n}\n\n.loader_ring-outer_2m1xz {\n    position: absolute;\n    inset: 0;\n    border-radius: 50%;\n    border: 3px solid transparent;\n    border-top-color: #7ee787;\n    border-right-color: #22a630;\n    animation: loader_uliblock-spin_pAC4c 1.6s cubic-bezier(0.55, 0.25, 0.45, 0.85) infinite;\n}\n\n.loader_ring-inner_4xFjK {\n    position: absolute;\n    inset: 10px;\n    border-radius: 50%;\n    border: 2px dashed rgba(216, 240, 181, 0.55);\n    animation: loader_uliblock-spin-reverse_19CcW 3.2s linear infinite;\n}\n\n.loader_logo_2DGqw {\n    width: 82px;\n    height: 82px;\n    object-fit: contain;\n    filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.45));\n    animation: loader_uliblock-float_pH9tN 1.8s ease-in-out infinite;\n}\n\n.loader_brand-badge_1q3mH {\n    font-size: 0.85rem;\n    font-weight: 800;\n    letter-spacing: 2px;\n    text-transform: uppercase;\n    color: #b9e6a8;\n    margin-bottom: 0.2rem;\n}\n\n.loader_bar-outer_3B82p {\n    width: 250px;\n    height: 8px;\n    border-radius: 8px;\n    background-color: var(--progress-bar-outer);\n    overflow: hidden;\n    position: relative;\n    margin: auto;\n}\n\n.loader_bar-inner_GYGdI {\n    position: absolute;\n    top: 0;\n    left: 0;\n    width: 0;\n    height: 100%;\n    background-color: var(--menu-bar-foreground);\n    transition: width 0.15s ease-out;\n    overflow: hidden;\n}\n\n.loader_bar-inner_GYGdI.loader_indeterminate_2V9iE {\n    width: 30% !important;\n    animation: loader_bar-indeterminate_1YAy8 1.2s ease-in-out infinite;\n}\n\n@keyframes loader_bar-indeterminate_1YAy8 {\n    from {\n        transform: translateX(-100%);\n    }\n\n    to {\n        transform: translateX(333%);\n    }\n}\n\n.loader_message-container-outer_oYjTv {\n    height: 30px;\n    overflow: hidden;\n}\n\n.loader_message-container-inner_3ck0d {\n    transition: transform 0.5s;\n}\n\n.loader_github-cta_27fPa {\n    display: inline-flex;\n    align-items: center;\n    gap: 0.3rem;\n    margin-top: 1rem;\n    padding: 0.35rem 0.75rem;\n    color: inherit;\n    font-size: 1rem;\n    text-decoration: none;\n    border-radius: 2rem;\n    border: 2px solid var(--ui-black-transparent);\n}\n\n.loader_github-cta_27fPa:hover {\n    opacity: 1;\n}\n\n.loader_tips_1lHBK {\n  color: var(--menu-bar-foreground);\n  font-style: italic;\n  font-weight: bold;\n  font-size: 0.75rem;\n}", ""]);
 
 // exports
 exports.locals = {
@@ -1855,6 +1855,21 @@ exports.locals = {
 	"bottomSlideInRtl": "loader_bottom-slide-in-rtl_2hnAN",
 	"title": "loader_title_28GDz",
 	"message": "loader_message_rvm_w",
+	"emblem-wrapper": "loader_emblem-wrapper_3dbyy",
+	"emblemWrapper": "loader_emblem-wrapper_3dbyy",
+	"ring-outer": "loader_ring-outer_2m1xz",
+	"ringOuter": "loader_ring-outer_2m1xz",
+	"uliblock-spin": "loader_uliblock-spin_pAC4c",
+	"uliblockSpin": "loader_uliblock-spin_pAC4c",
+	"ring-inner": "loader_ring-inner_4xFjK",
+	"ringInner": "loader_ring-inner_4xFjK",
+	"uliblock-spin-reverse": "loader_uliblock-spin-reverse_19CcW",
+	"uliblockSpinReverse": "loader_uliblock-spin-reverse_19CcW",
+	"logo": "loader_logo_2DGqw",
+	"uliblock-float": "loader_uliblock-float_pH9tN",
+	"uliblockFloat": "loader_uliblock-float_pH9tN",
+	"brand-badge": "loader_brand-badge_1q3mH",
+	"brandBadge": "loader_brand-badge_1q3mH",
 	"bar-outer": "loader_bar-outer_3B82p",
 	"barOuter": "loader_bar-outer_3B82p",
 	"bar-inner": "loader_bar-inner_GYGdI",
@@ -23287,22 +23302,15 @@ class MenuBar extends react__WEBPACK_IMPORTED_MODULE_7___default.a.Component {
     window.open('https://www.facebook.com/CrystalMae1990/', '_blank', 'noopener,noreferrer');
   }
   handleClickNew() {
-    // if the project is dirty, and user owns the project, we will autosave.
-    // but if they are not logged in and can't save, user should consider
-    // downloading or logging in first.
-    // Note that if user is logged in and editing someone else's project,
-    // they'll lose their work.
     const readyToReplaceProject = this.props.confirmReadyToReplaceProject(this.props.intl.formatMessage(_lib_shared_messages__WEBPACK_IMPORTED_MODULE_61__["default"].replaceProjectWarning));
     this.props.onRequestCloseFile();
     if (readyToReplaceProject) {
       this.props.onClickNew(this.props.canSave && this.props.canCreateNew);
-    }
-    this.props.onRequestCloseFile();
-    if (Object(_lib_customDefaultProject_js__WEBPACK_IMPORTED_MODULE_36__["getCustomDefaultProject"])()) {
       Object(_lib_customDefaultProject_js__WEBPACK_IMPORTED_MODULE_36__["onNewClick"])().catch(e => {
-        console.error('❌ Failed to load custom default project:', e);
+        console.error(' Failed to load default project:', e);
       });
     }
+    this.props.onRequestCloseFile();
   }
   handleClickNewWindow() {
     this.props.onClickNewWindow();
@@ -57186,7 +57194,7 @@ const mapStateToProps = state => ({
 /*!*****************************************!*\
   !*** ./src/lib/customDefaultProject.js ***!
   \*****************************************/
-/*! exports provided: CUSTOM_DEFAULT_PROJECT_KEY, getCustomDefaultProject, setCustomDefaultProject, clearCustomDefaultProject, getCustomDefaultProjectData, getCustomDefaultProjectToken, getCustomDefaultProjectURL, fetchCustomDefaultProject, loadCustomDefaultProject, getSeasonalDefaultProject, getDefaultProjectToLoad, onNewClick, initializeCustomDefaultProject */
+/*! exports provided: CUSTOM_DEFAULT_PROJECT_KEY, getCustomDefaultProject, setCustomDefaultProject, clearCustomDefaultProject, getCustomDefaultProjectData, getCustomDefaultProjectToken, getCustomDefaultProjectURL, fetchCustomDefaultProject, loadCustomDefaultProject, getSeasonalDefaultProject, getDefaultProjectToLoad, getNewDefaultProjectToLoad, onNewClick, initializeCustomDefaultProject */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -57202,6 +57210,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "loadCustomDefaultProject", function() { return loadCustomDefaultProject; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "getSeasonalDefaultProject", function() { return getSeasonalDefaultProject; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "getDefaultProjectToLoad", function() { return getDefaultProjectToLoad; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "getNewDefaultProjectToLoad", function() { return getNewDefaultProjectToLoad; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "onNewClick", function() { return onNewClick; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "initializeCustomDefaultProject", function() { return initializeCustomDefaultProject; });
 const CUSTOM_DEFAULT_PROJECT_KEY = 'potentiamod:customDefaultProject';
@@ -57211,6 +57220,13 @@ const DECEMBER_DEFAULT_PROJECT_ID = '1446255290';
 const OCTOBER_DEFAULT_PROJECT_ID = '1446253779';
 const APRIL_FIRST_DEFAULT_PROJECT_ID = '1446252655';
 const SCRATCH_PROJECTS_API = 'https://projects.scratch.mit.edu/';
+const isFileProtocol = () => {
+  try {
+    return window.location.protocol === 'file:';
+  } catch (e) {
+    return false;
+  }
+};
 const getServer = () => {
   try {
     const server = window.localStorage.getItem('potentiamod:server');
@@ -57372,7 +57388,7 @@ const loadCustomDefaultProject = async function loadCustomDefaultProject(vm) {
  * Get seasonal default project.
  */
 const getSeasonalDefaultProject = () => {
-  if (window.location.protocol === 'file:') {
+  if (isFileProtocol()) {
     return null;
   }
   const now = new Date();
@@ -57397,7 +57413,7 @@ const getSeasonalDefaultProject = () => {
 };
 
 /*
- * Choose default project.
+ * Choose default project for startup.
  *
  * Custom project always takes priority.
  */
@@ -57406,32 +57422,57 @@ const getDefaultProjectToLoad = () => {
 };
 
 /*
+ * Choose default project when clicking New.
+ *
+ * Custom project takes priority over seasonal projects.
+ * URL restrictions do not apply here.
+ */
+const getNewDefaultProjectToLoad = () => {
+  if (isFileProtocol()) {
+    return null;
+  }
+  return getCustomDefaultProject() || getSeasonalDefaultProject();
+};
+
+/*
+ * Shared default project loading queue.
+ *
+ * Prevents overlapping loads from being silently discarded.
+ */
+let defaultProjectLoadQueue = Promise.resolve();
+const loadDefaultProject = function loadDefaultProject() {
+  let projectId = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : getDefaultProjectToLoad();
+  if (!projectId) {
+    return Promise.resolve(false);
+  }
+  const load = defaultProjectLoadQueue.catch(() => {}).then(async () => {
+    try {
+      const vm = await waitForVM();
+      return await loadCustomDefaultProject(vm, projectId);
+    } catch (e) {
+      console.error('[PotentiaMod] Failed to load default project:', e);
+      return false;
+    }
+  });
+  defaultProjectLoadQueue = load;
+  return load;
+};
+
+/*
  * Load default project when New is clicked.
  *
- * Returns true if a custom or seasonal project
- * was successfully loaded.
- *
- * Returns false if normal New behavior should run.
+ * Waits 500ms so TurboWarp's original New function
+ * can finish creating its blank project first.
  */
-let loadingDefaultProject = false;
 const onNewClick = async () => {
-  if (loadingDefaultProject) {
-    return true;
-  }
-  const projectId = getDefaultProjectToLoad();
+  const projectId = getNewDefaultProjectToLoad();
   if (!projectId) {
     return false;
   }
-  loadingDefaultProject = true;
-  try {
-    const vm = await waitForVM();
-    return await loadCustomDefaultProject(vm, projectId);
-  } catch (e) {
-    console.error('[PotentiaMod] Failed to load default project:', e);
-    return false;
-  } finally {
-    loadingDefaultProject = false;
-  }
+  await new Promise(resolve => {
+    setTimeout(resolve, 500);
+  });
+  return await loadDefaultProject(projectId);
 };
 
 /*
@@ -57441,10 +57482,10 @@ const onNewClick = async () => {
  */
 const initializeCustomDefaultProject = async () => {
   const url = new URL(window.location.href);
-  if (window.location.protocol === 'file:' || url.hash || url.searchParams.has('project_url')) {
+  if (isFileProtocol() || url.hash || url.searchParams.has('project_url')) {
     return false;
   }
-  return await onNewClick();
+  return await loadDefaultProject(getDefaultProjectToLoad());
 };
 
 /***/ }),
@@ -61548,13 +61589,13 @@ const menuItems = [{
   customInsetColor: '#00c3ff',
   description: 'Blocks for modifying project data and settings from PenguinMod itself.',
   collaborator: 'PenguinMod',
-  tags: ['other', 'preload'],
+  tags: ['pm', 'preload'],
   featured: true,
   incompatibleWithScratch: true
 }, {
   name: 'Prism',
   extensionId: 'jgPrism',
-  tags: ['other', 'preload'],
+  tags: ['pm', 'preload'],
   iconURL: __webpack_require__(/*! ../extensions/penguinmod/extensions/prism.png */ "./src/lib/libraries/extensions/penguinmod/extensions/prism.png"),
   insetIconURL: __webpack_require__(/*! ../extensions/icons/penguinmod.svg */ "./src/lib/libraries/extensions/icons/penguinmod.svg"),
   customInsetColor: '#00c3ff',
@@ -61569,7 +61610,7 @@ const menuItems = [{
   insetIconURL: __webpack_require__(/*! ../extensions/icons/penguinmod.svg */ "./src/lib/libraries/extensions/icons/penguinmod.svg"),
   customInsetColor: '#00c3ff',
   description: 'More small motion blocks for movement or collision.',
-  tags: ['other', 'preload'],
+  tags: ['pm', 'preload'],
   collaborator: 'PenguinMod',
   featured: true,
   incompatibleWithScratch: true
@@ -61580,7 +61621,7 @@ const menuItems = [{
   insetIconURL: __webpack_require__(/*! ../extensions/icons/penguinmod.svg */ "./src/lib/libraries/extensions/icons/penguinmod.svg"),
   customInsetColor: '#00c3ff',
   collaborator: 'PenguinMod',
-  tags: ['other', 'preload'],
+  tags: ['pm', 'preload'],
   description: "Interact with Scratch Authentication to prove the player is a real scratch user.",
   featured: true,
   incompatibleWithScratch: true
@@ -61611,7 +61652,7 @@ const menuItems = [{
   iconURL: __webpack_require__(/*! ../extensions/extension-builders/extforge.svg */ "./src/lib/libraries/extensions/extension-builders/extforge.svg"),
   description: 'Create extensions with a block-based UI.',
   collaborator: 'jwklong',
-  tags: ['other', 'builders'],
+  tags: ['pm', 'builders'],
   featured: true
 }, {
   name: 'TurboBuilder',
@@ -61715,7 +61756,20 @@ const galleryStatusItems = {
     error: createGalleryStatusItem('turbowarp', 'Error loading TurboWarp extension gallery. Visit extensions.turbowarp.org to find more extensions.')
   }
 };
-
+if (IsSecret) {
+  const uliblockCommunityGallery = [{
+    name: 'UliBlock Community Gallery',
+    extensionId: 'uliblock_community_gallery',
+    href: 'https://123asxcqasdc.github.io/turbowarp-extensions/',
+    iconURL: __webpack_require__(/*! ../extensions/other/uliblock-logo.svg */ "./src/lib/libraries/extensions/other/uliblock-logo.svg"),
+    description: '480+ extensions from 12 community galleries, including author and source information, filters, search, and offline disk caching.',
+    tags: ['other'],
+    featured: true
+  }];
+  uliblockCommunityGallery.forEach(ext => {
+    menuItems.push(ext);
+  });
+}
 /*
 ----------------------------------------------
 ### NOTE TO POTENTIAMOD FORKS: ###
@@ -62353,6 +62407,17 @@ module.exports = __webpack_require__.p + "static/assets/129b2211db006c5e33efafee
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "static/assets/2e802244274d46cd70ac5a0d552b6a12.png";
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/other/uliblock-logo.svg":
+/*!**************************************************************!*\
+  !*** ./src/lib/libraries/extensions/other/uliblock-logo.svg ***!
+  \**************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/dce7b2c3b94ef02e77d52edd22cfa301.svg";
 
 /***/ }),
 
