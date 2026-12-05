@@ -9878,6 +9878,17 @@ module.exports = __webpack_require__.p + "static/assets/be75af85f41e520a62d0b716
 
 /***/ }),
 
+/***/ "./src/lib/libraries/extensions/gaiamod/GaiaBuilder.png":
+/*!**************************************************************!*\
+  !*** ./src/lib/libraries/extensions/gaiamod/GaiaBuilder.png ***!
+  \**************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/c1fa08e742b76dd82a1d8484086a4921.png";
+
+/***/ }),
+
 /***/ "./src/lib/libraries/extensions/gaiamod/WonderBlocks.png":
 /*!***************************************************************!*\
   !*** ./src/lib/libraries/extensions/gaiamod/WonderBlocks.png ***!
@@ -9886,6 +9897,116 @@ module.exports = __webpack_require__.p + "static/assets/be75af85f41e520a62d0b716
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "static/assets/851851e78b3155f3e92a4c6bbd377160.png";
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/gallery/ScratchMegaRepo.png":
+/*!******************************************************************!*\
+  !*** ./src/lib/libraries/extensions/gallery/ScratchMegaRepo.png ***!
+  \******************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/0fc54afb182719c0ebbb43a1e264e25a.png";
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/gallery/ampmod.svg":
+/*!*********************************************************!*\
+  !*** ./src/lib/libraries/extensions/gallery/ampmod.svg ***!
+  \*********************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/0fc88aa28e0a269c2de73a47de8e711f.svg";
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/gallery/arkide.svg":
+/*!*********************************************************!*\
+  !*** ./src/lib/libraries/extensions/gallery/arkide.svg ***!
+  \*********************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/134c9d5e86903dbdc9fac598bb62afa6.svg";
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/gallery/astraeditor.png":
+/*!**************************************************************!*\
+  !*** ./src/lib/libraries/extensions/gallery/astraeditor.png ***!
+  \**************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/cb3df62e2918eb7e01459b3efacff619.png";
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/gallery/bilup.svg":
+/*!********************************************************!*\
+  !*** ./src/lib/libraries/extensions/gallery/bilup.svg ***!
+  \********************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/5b5e7dd645a0e3891de6e5d937cca6a6.svg";
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/gallery/capivaramod.png":
+/*!**************************************************************!*\
+  !*** ./src/lib/libraries/extensions/gallery/capivaramod.png ***!
+  \**************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/88f0c8669643d27eb047370f4760eadf.png";
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/gallery/cattymod.svg":
+/*!***********************************************************!*\
+  !*** ./src/lib/libraries/extensions/gallery/cattymod.svg ***!
+  \***********************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/d4fe2265158baee7cb3ca6ca06663354.svg";
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/gallery/dash.svg":
+/*!*******************************************************!*\
+  !*** ./src/lib/libraries/extensions/gallery/dash.svg ***!
+  \*******************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/16c364516f24ec3735be710a8e3836ae.svg";
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/gallery/dinosaurmod.svg":
+/*!**************************************************************!*\
+  !*** ./src/lib/libraries/extensions/gallery/dinosaurmod.svg ***!
+  \**************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/042fce8d9dceab23a192c817fc46c8e9.svg";
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/gallery/electramod.svg":
+/*!*************************************************************!*\
+  !*** ./src/lib/libraries/extensions/gallery/electramod.svg ***!
+  \*************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/0377fa5f33807c3b9039e7182d0821f3.svg";
 
 /***/ }),
 
@@ -9900,6 +10021,50 @@ module.exports = __webpack_require__.p + "static/assets/7222f6f9480e8114d9eee909
 
 /***/ }),
 
+/***/ "./src/lib/libraries/extensions/gallery/mistwarp.svg":
+/*!***********************************************************!*\
+  !*** ./src/lib/libraries/extensions/gallery/mistwarp.svg ***!
+  \***********************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/4476b00accb45e5134fd32cb374ccc0b.svg";
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/gallery/nitrobolt.svg":
+/*!************************************************************!*\
+  !*** ./src/lib/libraries/extensions/gallery/nitrobolt.svg ***!
+  \************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/1ec2dff03200388da739e10e0d3e9421.svg";
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/gallery/omniblocks.svg":
+/*!*************************************************************!*\
+  !*** ./src/lib/libraries/extensions/gallery/omniblocks.svg ***!
+  \*************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/7da969413fc7d114872875e39abd9a77.svg";
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/gallery/penguinmod.svg":
+/*!*************************************************************!*\
+  !*** ./src/lib/libraries/extensions/gallery/penguinmod.svg ***!
+  \*************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/5b9fc46c62a3ae9612195e05c5425bef.svg";
+
+/***/ }),
+
 /***/ "./src/lib/libraries/extensions/gallery/potentiamod.svg":
 /*!**************************************************************!*\
   !*** ./src/lib/libraries/extensions/gallery/potentiamod.svg ***!
@@ -9907,7 +10072,40 @@ module.exports = __webpack_require__.p + "static/assets/7222f6f9480e8114d9eee909
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__.p + "static/assets/160e7ca1ae1002eae8b787664d92e5b0.svg";
+module.exports = __webpack_require__.p + "static/assets/c522ac535003993123609d2501d555e0.svg";
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/gallery/ruby.png":
+/*!*******************************************************!*\
+  !*** ./src/lib/libraries/extensions/gallery/ruby.png ***!
+  \*******************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/9c000eedc5e9cc0ed40cbfa3deab9f54.png";
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/gallery/sharkpool.svg":
+/*!************************************************************!*\
+  !*** ./src/lib/libraries/extensions/gallery/sharkpool.svg ***!
+  \************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/8a78c045d0aa3484d7e1028cd4a617f1.svg";
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/gallery/snailide.png":
+/*!***********************************************************!*\
+  !*** ./src/lib/libraries/extensions/gallery/snailide.png ***!
+  \***********************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/900ea16c1b3648e85b49aeee39f3e39e.png";
 
 /***/ }),
 
@@ -11302,12 +11500,28 @@ const menuItems = [{
 },
 //Builders
 {
+  name: 'PotentiaBuilder',
+  href: 'https://potentiamod.github.io/PotentiaBuilder/',
+  extensionId: 'special_PotentiaBuilder',
+  iconURL: __webpack_require__(/*! ../extensions/potentiamod/PotentiaBuilder.svg */ "./src/lib/libraries/extensions/potentiamod/PotentiaBuilder.svg"),
+  description: 'Make your own extensions with a block-based UI.',
+  tags: ['potentia', 'builders'],
+  featured: true
+}, {
   name: 'KittenBot Extension Maker',
   href: 'https://kittenbot.github.io/scratch3-extension/',
   extensionId: 'kittenBotExtensionMaker',
   iconURL: __webpack_require__(/*! ../extensions/extension-builders/KittenBot.png */ "./src/lib/libraries/extensions/extension-builders/KittenBot.png"),
   description: 'Create extensions with KittenBot!',
   tags: ['other', 'builders'],
+  featured: true
+}, {
+  name: 'GaiaBuilder',
+  href: 'https://gaiawindwave90.github.io/GaiaBuilder/',
+  extensionId: 'special_GaiaBuilder',
+  iconURL: __webpack_require__(/*! ../extensions/gaiamod/GaiaBuilder.png */ "./src/lib/libraries/extensions/gaiamod/GaiaBuilder.png"),
+  description: 'Make your own extensions with ease! Based on CapivaraMod Builder.',
+  tags: ['gaia', 'builders'],
   featured: true
 }, {
   name: 'GaiaMod Extension Editor',
@@ -11380,6 +11594,155 @@ const menuItems = [{
   tags: ['potentia'],
   featured: true,
   incompatibleWithScratch: true
+},
+//Gallery
+
+{
+  name: 'PenguinMod Extra Extensions',
+  href: 'https://extensions.penguinmod.com',
+  extensionId: 'special_penguinmodExtensionLibrary',
+  iconURL: __webpack_require__(/*! ../extensions/gallery/penguinmod.svg */ "./src/lib/libraries/extensions/gallery/penguinmod.svg"),
+  description: 'See some user-submitted extensions. Opens in a new tab.',
+  tags: ['pm', 'library'],
+  featured: true
+}, {
+  name: 'SharkPool\'s Extension Collection',
+  href: 'https://sharkpool-sp.github.io/SharkPools-Extensions/?originPM=true',
+  extensionId: 'special_sharkpoolExtensionLibrary',
+  iconURL: __webpack_require__(/*! ../extensions/gallery/sharkpool.svg */ "./src/lib/libraries/extensions/gallery/sharkpool.svg"),
+  description: 'Tons of extensions created by SharkPool.',
+  collaborator: 'Listed in the site',
+  tags: ['sharkpool', 'library'],
+  featured: true
+}, {
+  name: 'ArkIDE Extra Extensions',
+  href: 'https://gaiawindwave90.github.io/arkide-extensions/',
+  extensionId: 'special_arkideExtensionLibrary',
+  iconURL: __webpack_require__(/*! ../extensions/gallery/arkide.svg */ "./src/lib/libraries/extensions/gallery/arkide.svg"),
+  description: 'See some Ark IDE External extensions, even user-submitted. Opens in a new tab.',
+  tags: ['arkide', 'library'],
+  featured: true
+}, {
+  name: 'ElectraMod Extra Extensions',
+  href: 'https://electramod-extensions-gallery.vercel.app',
+  extensionId: 'special_electramodExtensionLibrary',
+  iconURL: __webpack_require__(/*! ../extensions/gallery/electramod.svg */ "./src/lib/libraries/extensions/gallery/electramod.svg"),
+  description: 'See some user-submitted, ElectraMod External extensions. Opens in a new tab.',
+  tags: ['em', 'library'],
+  featured: true
+}, {
+  name: 'DinosaurMod Extra Extensions',
+  href: 'https://dinosaurmod.github.io/extensions/',
+  extensionId: 'special_dinosaurmodExtensionLibrary',
+  iconURL: __webpack_require__(/*! ../extensions/gallery/dinosaurmod.svg */ "./src/lib/libraries/extensions/gallery/dinosaurmod.svg"),
+  description: 'See some Dinosaurmod and user-submitted extensions. Opens in a new tab.',
+  tags: ['dm', 'library'],
+  featured: true
+}, {
+  name: 'Snail-IDE Extra Extensions',
+  href: 'https://snail-ide-extensions-gallery.vercel.app/',
+  extensionId: 'special_snailideExtensionLibrary',
+  iconURL: __webpack_require__(/*! ../extensions/gallery/snailide.png */ "./src/lib/libraries/extensions/gallery/snailide.png"),
+  description: 'See some Snail-IDE and user-submitted extensions. Opens in a new tab.',
+  tags: ['snailide', 'library'],
+  featured: true
+}, {
+  name: 'Dash Extra Extensions',
+  href: 'https://dashblocks.org/extensions/',
+  extensionId: 'special_dashExtensionLibrary',
+  iconURL: __webpack_require__(/*! ../extensions/gallery/dash.svg */ "./src/lib/libraries/extensions/gallery/dash.svg"),
+  description: 'See some Dash External extensions. Opens in a new tab.',
+  tags: ['dash', 'library'],
+  featured: true
+}, {
+  name: 'NitroBolt Extra Extensions',
+  href: 'https://extensions.nitrobolt.org',
+  extensionId: 'special_nbExtensionLibrary',
+  iconURL: __webpack_require__(/*! ../extensions/gallery/nitrobolt.svg */ "./src/lib/libraries/extensions/gallery/nitrobolt.svg"),
+  description: 'See some NitroBolt External extensions. Opens in a new tab.',
+  tags: ['nb', 'library'],
+  featured: true
+}, {
+  name: 'AstraEditor Extra Extensions',
+  href: 'https://editors.astras.top/extensions/',
+  extensionId: 'special_aeExtensionLibrary',
+  iconURL: __webpack_require__(/*! ../extensions/gallery/astraeditor.png */ "./src/lib/libraries/extensions/gallery/astraeditor.png"),
+  description: 'See some AstraEditor External extensions. Opens in a new tab.',
+  tags: ['ae', 'library'],
+  featured: true
+}, {
+  name: 'Bilup Extra Extensions',
+  href: 'https://extensions.bilup.org/',
+  extensionId: 'special_bilupExtensionLibrary',
+  iconURL: __webpack_require__(/*! ../extensions/gallery/bilup.svg */ "./src/lib/libraries/extensions/gallery/bilup.svg"),
+  description: 'See some Bilup External extensions. Opens in a new tab.',
+  tags: ['bilup', 'library'],
+  featured: true
+}, {
+  name: 'AmpMod Extra Extensions',
+  href: 'https://ampmod.codeberg.page/extensions/',
+  extensionId: 'special_ampmodExtensionLibrary',
+  iconURL: __webpack_require__(/*! ../extensions/gallery/ampmod.svg */ "./src/lib/libraries/extensions/gallery/ampmod.svg"),
+  description: 'See some AmpMod External extensions. Opens in a new tab.',
+  tags: ['other', 'library'],
+  featured: true
+}, {
+  name: 'OmniBlocks Extra Extensions',
+  href: 'https://omniblocks.github.io/extensions/',
+  extensionId: 'special_omniblocksExtensionLibrary',
+  iconURL: __webpack_require__(/*! ../extensions/gallery/omniblocks.svg */ "./src/lib/libraries/extensions/gallery/omniblocks.svg"),
+  description: 'See some OmniBlocks External extensions. Opens in a new tab.',
+  tags: ['ob', 'library'],
+  featured: true
+}, {
+  name: 'CattyMod Extension Gallery',
+  href: 'https://cattymod.app/extensions/',
+  extensionId: 'special_cattymodExtensions',
+  iconURL: __webpack_require__(/*! ../extensions/gallery/cattymod.svg */ "./src/lib/libraries/extensions/gallery/cattymod.svg"),
+  description: 'Browse and load extensions made for CattyMod.',
+  tags: ['cattymod', 'library'],
+  featured: true
+}, {
+  name: 'CapivaraMod Extension Gallery',
+  href: 'https://capivaramod.github.io/extensions/',
+  extensionId: 'CapivaramodExtensionLibrary',
+  iconURL: __webpack_require__(/*! ../extensions/gallery/capivaramod.png */ "./src/lib/libraries/extensions/gallery/capivaramod.png"),
+  description: 'Learn more about extensions at capivaramod.github.io/extensions/.',
+  tags: ['capivaramod', 'library'],
+  featured: true
+}, {
+  name: 'Mistium\'s Extensions Gallery',
+  href: 'https://extensions.mistium.com/',
+  extensionId: 'special_mistiumExtensionLibrary',
+  iconURL: __webpack_require__(/*! ../extensions/gallery/mistwarp.svg */ "./src/lib/libraries/extensions/gallery/mistwarp.svg"),
+  description: 'Extensions made by Mistium',
+  tags: ['mw', 'library'],
+  featured: true
+}, {
+  name: 'ElmoBear\'s Extension Gallery',
+  href: 'https://kylekart.github.io/ScratchExtensions/',
+  extensionId: 'special_elmobearExtensionLibrary',
+  iconURL: __webpack_require__(/*! ../extensions/potentiamod/placeholder.png */ "./src/lib/libraries/extensions/potentiamod/placeholder.png"),
+  description: 'Extensions made by ElmoBear',
+  tags: ['elmobear', 'library'],
+  featured: true
+}, {
+  name: 'Scratch Repo Mega Extension Gallery',
+  href: 'https://scratchmegarepo.pages.dev/extensions',
+  extensionId: 'special_scratchmegaExtensionLibrary',
+  iconURL: __webpack_require__(/*! ../extensions/gallery/ScratchMegaRepo.png */ "./src/lib/libraries/extensions/gallery/ScratchMegaRepo.png"),
+  description: 'A mega gallery for most of the extensions',
+  tags: ['other', 'library'],
+  featured: true
+}, {
+  name: 'Ruby Extension Gallery',
+  href: 'https://ruby-devs.vercel.app/gallery',
+  extensionId: 'rubyextension',
+  iconURL: __webpack_require__(/*! ../extensions/gallery/ruby.png */ "./src/lib/libraries/extensions/gallery/ruby.png"),
+  description: 'View the Useful Ruby Team Extensions!',
+  collaborator: 'Ruby Team',
+  tags: ['ruby', 'library'],
+  featured: true
 }];
 const gallerySourceDisplay = {
   potentiamod: {
@@ -11409,7 +11772,7 @@ const createGalleryStatusItem = (sourceId, description) => {
     extensionId: "gallery_".concat(sourceId),
     iconURL: source.iconURL,
     description,
-    tags: [source.tag],
+    tags: [source.tag, 'library'],
     featured: true
   };
 };
@@ -12246,6 +12609,17 @@ module.exports = __webpack_require__.p + "static/assets/0be8e8b354aabf54d1219b86
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "static/assets/ac835879063d69ed48f21b8fa132a014.png";
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/potentiamod/PotentiaBuilder.svg":
+/*!**********************************************************************!*\
+  !*** ./src/lib/libraries/extensions/potentiamod/PotentiaBuilder.svg ***!
+  \**********************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/2d4497a7f871bdefe6e585e8999a41ed.svg";
 
 /***/ }),
 

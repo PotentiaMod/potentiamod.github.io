@@ -124326,6 +124326,54 @@ module.exports = "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGlu
 
 /***/ }),
 
+/***/ "./node_modules/scratch-paint/src/components/bit-pan-mode/bit-pan-mode.jsx":
+/*!*********************************************************************************!*\
+  !*** ./node_modules/scratch-paint/src/components/bit-pan-mode/bit-pan-mode.jsx ***!
+  \*********************************************************************************/
+/*! exports provided: default */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/scratch-paint/node_modules/react/index.js");
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! prop-types */ "./node_modules/scratch-paint/node_modules/prop-types/index.js");
+/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */ var _lib_messages_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../lib/messages.js */ "./node_modules/scratch-paint/src/lib/messages.js");
+/* harmony import */ var _tool_select_base_tool_select_base_jsx__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../tool-select-base/tool-select-base.jsx */ "./node_modules/scratch-paint/src/components/tool-select-base/tool-select-base.jsx");
+/* harmony import */ var _pan_svg__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./pan.svg */ "./node_modules/scratch-paint/src/components/bit-pan-mode/pan.svg");
+/* harmony import */ var _pan_svg__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_pan_svg__WEBPACK_IMPORTED_MODULE_4__);
+// https://github.com/PenguinMod-Port/scratch-paint
+
+
+
+
+
+const BitPanComponent = props => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_tool_select_base_tool_select_base_jsx__WEBPACK_IMPORTED_MODULE_3__["default"], {
+  imgDescriptor: _lib_messages_js__WEBPACK_IMPORTED_MODULE_2__["default"].pan,
+  imgSrc: _pan_svg__WEBPACK_IMPORTED_MODULE_4___default.a,
+  isSelected: props.isSelected,
+  onMouseDown: props.onMouseDown
+});
+BitPanComponent.propTypes = {
+  isSelected: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.bool.isRequired,
+  onMouseDown: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.func.isRequired
+};
+/* harmony default export */ __webpack_exports__["default"] = (BitPanComponent);
+
+/***/ }),
+
+/***/ "./node_modules/scratch-paint/src/components/bit-pan-mode/pan.svg":
+/*!************************************************************************!*\
+  !*** ./node_modules/scratch-paint/src/components/bit-pan-mode/pan.svg ***!
+  \************************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports) {
+
+module.exports = "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB3aWR0aD0iMjBweCIgaGVpZ2h0PSIyMHB4IiB2aWV3Qm94PSIwIDAgMjAgMjAiIHZlcnNpb249IjEuMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayI+CiAgPHBhdGggc3R5bGU9InN0cm9rZS1saW5lY2FwOiByb3VuZDsgc3Ryb2tlLXdpZHRoOiAxLjY2Njsgc3Ryb2tlLWxpbmVqb2luOiByb3VuZDsgZmlsbDogcmdiKDg3LCA5NCwgMTE3KTsiIGQ9Ik0xMSAxOEg4VjE3SDZWMTZINVYxNUg0VjE0SDNWMTFINXYxSDZ2MUg3VjExSDZWM0g4VjlIOVYyaDFWM2gxVjloMVYzaDFWNGgxdjZoMVY0aDFWNWgxVjE2SDE2djFIMTV2MVoiPjwvcGF0aD4KPC9zdmc+"
+
+/***/ }),
+
 /***/ "./node_modules/scratch-paint/src/components/bit-rect-mode/bit-rect-mode.jsx":
 /*!***********************************************************************************!*\
   !*** ./node_modules/scratch-paint/src/components/bit-rect-mode/bit-rect-mode.jsx ***!
@@ -128653,19 +128701,21 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _containers_stroke_color_indicator_jsx__WEBPACK_IMPORTED_MODULE_38__ = __webpack_require__(/*! ../../containers/stroke-color-indicator.jsx */ "./node_modules/scratch-paint/src/containers/stroke-color-indicator.jsx");
 /* harmony import */ var _containers_stroke_width_indicator_jsx__WEBPACK_IMPORTED_MODULE_39__ = __webpack_require__(/*! ../../containers/stroke-width-indicator.jsx */ "./node_modules/scratch-paint/src/containers/stroke-width-indicator.jsx");
 /* harmony import */ var _containers_text_mode_jsx__WEBPACK_IMPORTED_MODULE_40__ = __webpack_require__(/*! ../../containers/text-mode.jsx */ "./node_modules/scratch-paint/src/containers/text-mode.jsx");
-/* harmony import */ var _lib_format__WEBPACK_IMPORTED_MODULE_41__ = __webpack_require__(/*! ../../lib/format */ "./node_modules/scratch-paint/src/lib/format.js");
-/* harmony import */ var _paint_editor_css__WEBPACK_IMPORTED_MODULE_42__ = __webpack_require__(/*! ./paint-editor.css */ "./node_modules/scratch-paint/src/components/paint-editor/paint-editor.css");
-/* harmony import */ var _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default = /*#__PURE__*/__webpack_require__.n(_paint_editor_css__WEBPACK_IMPORTED_MODULE_42__);
-/* harmony import */ var _icons_bitmap_svg__WEBPACK_IMPORTED_MODULE_43__ = __webpack_require__(/*! ./icons/bitmap.svg */ "./node_modules/scratch-paint/src/components/paint-editor/icons/bitmap.svg");
-/* harmony import */ var _icons_bitmap_svg__WEBPACK_IMPORTED_MODULE_43___default = /*#__PURE__*/__webpack_require__.n(_icons_bitmap_svg__WEBPACK_IMPORTED_MODULE_43__);
-/* harmony import */ var _icons_zoom_in_svg__WEBPACK_IMPORTED_MODULE_44__ = __webpack_require__(/*! ./icons/zoom-in.svg */ "./node_modules/scratch-paint/src/components/paint-editor/icons/zoom-in.svg");
-/* harmony import */ var _icons_zoom_in_svg__WEBPACK_IMPORTED_MODULE_44___default = /*#__PURE__*/__webpack_require__.n(_icons_zoom_in_svg__WEBPACK_IMPORTED_MODULE_44__);
-/* harmony import */ var _icons_zoom_out_svg__WEBPACK_IMPORTED_MODULE_45__ = __webpack_require__(/*! ./icons/zoom-out.svg */ "./node_modules/scratch-paint/src/components/paint-editor/icons/zoom-out.svg");
-/* harmony import */ var _icons_zoom_out_svg__WEBPACK_IMPORTED_MODULE_45___default = /*#__PURE__*/__webpack_require__.n(_icons_zoom_out_svg__WEBPACK_IMPORTED_MODULE_45__);
-/* harmony import */ var _icons_zoom_reset_svg__WEBPACK_IMPORTED_MODULE_46__ = __webpack_require__(/*! ./icons/zoom-reset.svg */ "./node_modules/scratch-paint/src/components/paint-editor/icons/zoom-reset.svg");
-/* harmony import */ var _icons_zoom_reset_svg__WEBPACK_IMPORTED_MODULE_46___default = /*#__PURE__*/__webpack_require__.n(_icons_zoom_reset_svg__WEBPACK_IMPORTED_MODULE_46__);
-/* harmony import */ var _icons_theme_svg__WEBPACK_IMPORTED_MODULE_47__ = __webpack_require__(/*! ./icons/theme.svg */ "./node_modules/scratch-paint/src/components/paint-editor/icons/theme.svg");
-/* harmony import */ var _icons_theme_svg__WEBPACK_IMPORTED_MODULE_47___default = /*#__PURE__*/__webpack_require__.n(_icons_theme_svg__WEBPACK_IMPORTED_MODULE_47__);
+/* harmony import */ var _containers_pan_mode_jsx__WEBPACK_IMPORTED_MODULE_41__ = __webpack_require__(/*! ../../containers/pan-mode.jsx */ "./node_modules/scratch-paint/src/containers/pan-mode.jsx");
+/* harmony import */ var _containers_bit_pan_mode_jsx__WEBPACK_IMPORTED_MODULE_42__ = __webpack_require__(/*! ../../containers/bit-pan-mode.jsx */ "./node_modules/scratch-paint/src/containers/bit-pan-mode.jsx");
+/* harmony import */ var _lib_format__WEBPACK_IMPORTED_MODULE_43__ = __webpack_require__(/*! ../../lib/format */ "./node_modules/scratch-paint/src/lib/format.js");
+/* harmony import */ var _paint_editor_css__WEBPACK_IMPORTED_MODULE_44__ = __webpack_require__(/*! ./paint-editor.css */ "./node_modules/scratch-paint/src/components/paint-editor/paint-editor.css");
+/* harmony import */ var _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default = /*#__PURE__*/__webpack_require__.n(_paint_editor_css__WEBPACK_IMPORTED_MODULE_44__);
+/* harmony import */ var _icons_bitmap_svg__WEBPACK_IMPORTED_MODULE_45__ = __webpack_require__(/*! ./icons/bitmap.svg */ "./node_modules/scratch-paint/src/components/paint-editor/icons/bitmap.svg");
+/* harmony import */ var _icons_bitmap_svg__WEBPACK_IMPORTED_MODULE_45___default = /*#__PURE__*/__webpack_require__.n(_icons_bitmap_svg__WEBPACK_IMPORTED_MODULE_45__);
+/* harmony import */ var _icons_zoom_in_svg__WEBPACK_IMPORTED_MODULE_46__ = __webpack_require__(/*! ./icons/zoom-in.svg */ "./node_modules/scratch-paint/src/components/paint-editor/icons/zoom-in.svg");
+/* harmony import */ var _icons_zoom_in_svg__WEBPACK_IMPORTED_MODULE_46___default = /*#__PURE__*/__webpack_require__.n(_icons_zoom_in_svg__WEBPACK_IMPORTED_MODULE_46__);
+/* harmony import */ var _icons_zoom_out_svg__WEBPACK_IMPORTED_MODULE_47__ = __webpack_require__(/*! ./icons/zoom-out.svg */ "./node_modules/scratch-paint/src/components/paint-editor/icons/zoom-out.svg");
+/* harmony import */ var _icons_zoom_out_svg__WEBPACK_IMPORTED_MODULE_47___default = /*#__PURE__*/__webpack_require__.n(_icons_zoom_out_svg__WEBPACK_IMPORTED_MODULE_47__);
+/* harmony import */ var _icons_zoom_reset_svg__WEBPACK_IMPORTED_MODULE_48__ = __webpack_require__(/*! ./icons/zoom-reset.svg */ "./node_modules/scratch-paint/src/components/paint-editor/icons/zoom-reset.svg");
+/* harmony import */ var _icons_zoom_reset_svg__WEBPACK_IMPORTED_MODULE_48___default = /*#__PURE__*/__webpack_require__.n(_icons_zoom_reset_svg__WEBPACK_IMPORTED_MODULE_48__);
+/* harmony import */ var _icons_theme_svg__WEBPACK_IMPORTED_MODULE_49__ = __webpack_require__(/*! ./icons/theme.svg */ "./node_modules/scratch-paint/src/components/paint-editor/icons/theme.svg");
+/* harmony import */ var _icons_theme_svg__WEBPACK_IMPORTED_MODULE_49___default = /*#__PURE__*/__webpack_require__.n(_icons_theme_svg__WEBPACK_IMPORTED_MODULE_49__);
 
 
 
@@ -128714,6 +128764,8 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
+
+
 const messages = Object(react_intl__WEBPACK_IMPORTED_MODULE_3__["defineMessages"])({
   bitmap: {
     "id": "paint.paintEditor.bitmap",
@@ -128725,16 +128777,16 @@ const messages = Object(react_intl__WEBPACK_IMPORTED_MODULE_3__["defineMessages"
   }
 });
 const PaintEditorComponent = props => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("div", {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.editorContainer,
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.editorContainer,
   dir: props.rtl ? 'rtl' : 'ltr',
   "data-paint-theme": props.theme
 }, props.canvas !== null ?
 /*#__PURE__*/
 // eslint-disable-line no-negated-condition
 react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("div", {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.editorContainerTop
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.editorContainerTop
 }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("div", {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.row
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.row
 }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_containers_fixed_tools_jsx__WEBPACK_IMPORTED_MODULE_25__["default"], {
   canRedo: props.canRedo,
   canUndo: props.canUndo,
@@ -128744,48 +128796,50 @@ react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("div", {
   onUpdateImage: props.onUpdateImage,
   onUpdateName: props.onUpdateName,
   width: props.width
-})), Object(_lib_format__WEBPACK_IMPORTED_MODULE_41__["isVector"])(props.format) ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("div", {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.row
+})), Object(_lib_format__WEBPACK_IMPORTED_MODULE_43__["isVector"])(props.format) ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("div", {
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.row
 }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_input_group_input_group_jsx__WEBPACK_IMPORTED_MODULE_22__["default"], {
-  className: classnames__WEBPACK_IMPORTED_MODULE_1___default()(_paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.row, _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.modDashedBorder, _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.modLabeledIconHeight)
+  className: classnames__WEBPACK_IMPORTED_MODULE_1___default()(_paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.row, _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.modDashedBorder, _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.modLabeledIconHeight)
 }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_containers_fill_color_indicator_jsx__WEBPACK_IMPORTED_MODULE_20__["default"], {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.modMarginAfter,
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.modMarginAfter,
   onUpdateImage: props.onUpdateImage
 }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_containers_stroke_color_indicator_jsx__WEBPACK_IMPORTED_MODULE_38__["default"], {
   onUpdateImage: props.onUpdateImage
 }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_containers_stroke_width_indicator_jsx__WEBPACK_IMPORTED_MODULE_39__["default"], {
   onUpdateImage: props.onUpdateImage
 })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_input_group_input_group_jsx__WEBPACK_IMPORTED_MODULE_22__["default"], {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.modModeTools
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.modModeTools
 }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_containers_mode_tools_jsx__WEBPACK_IMPORTED_MODULE_28__["default"], {
   onUpdateImage: props.onUpdateImage,
   width: props.width,
   height: props.height,
   onManageFonts: props.onManageFonts
-}))) : Object(_lib_format__WEBPACK_IMPORTED_MODULE_41__["isBitmap"])(props.format) ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("div", {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.row
+}))) : Object(_lib_format__WEBPACK_IMPORTED_MODULE_43__["isBitmap"])(props.format) ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("div", {
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.row
 }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_input_group_input_group_jsx__WEBPACK_IMPORTED_MODULE_22__["default"], {
-  className: classnames__WEBPACK_IMPORTED_MODULE_1___default()(_paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.row, _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.modDashedBorder, _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.modLabeledIconHeight)
+  className: classnames__WEBPACK_IMPORTED_MODULE_1___default()(_paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.row, _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.modDashedBorder, _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.modLabeledIconHeight)
 }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_containers_fill_color_indicator_jsx__WEBPACK_IMPORTED_MODULE_20__["default"], {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.modMarginAfter,
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.modMarginAfter,
   onUpdateImage: props.onUpdateImage
 })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_input_group_input_group_jsx__WEBPACK_IMPORTED_MODULE_22__["default"], {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.modModeTools
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.modModeTools
 }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_containers_mode_tools_jsx__WEBPACK_IMPORTED_MODULE_28__["default"], {
   onUpdateImage: props.onUpdateImage,
   width: props.width,
   height: props.height,
   onManageFonts: props.onManageFonts
 }))) : null) : null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("div", {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.topAlignRow
-}, props.canvas !== null && Object(_lib_format__WEBPACK_IMPORTED_MODULE_41__["isVector"])(props.format) ?
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.topAlignRow
+}, props.canvas !== null && Object(_lib_format__WEBPACK_IMPORTED_MODULE_43__["isVector"])(props.format) ?
 /*#__PURE__*/
 // eslint-disable-line no-negated-condition
 react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("div", {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.modeSelector
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.modeSelector
 }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_containers_select_mode_jsx__WEBPACK_IMPORTED_MODULE_37__["default"], {
   onUpdateImage: props.onUpdateImage
 }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_containers_reshape_mode_jsx__WEBPACK_IMPORTED_MODULE_36__["default"], {
+  onUpdateImage: props.onUpdateImage
+}), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_containers_pan_mode_jsx__WEBPACK_IMPORTED_MODULE_41__["default"], {
   onUpdateImage: props.onUpdateImage
 }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_containers_brush_mode_jsx__WEBPACK_IMPORTED_MODULE_18__["default"], {
   onUpdateImage: props.onUpdateImage
@@ -128814,12 +128868,14 @@ react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("div", {
   onUpdateImage: props.onUpdateImage
 }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_containers_icon_picker_panel_jsx__WEBPACK_IMPORTED_MODULE_27__["default"], null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_containers_arrow_mode_jsx__WEBPACK_IMPORTED_MODULE_35__["default"], {
   onUpdateImage: props.onUpdateImage
-})) : null, props.canvas !== null && Object(_lib_format__WEBPACK_IMPORTED_MODULE_41__["isBitmap"])(props.format) ?
+})) : null, props.canvas !== null && Object(_lib_format__WEBPACK_IMPORTED_MODULE_43__["isBitmap"])(props.format) ?
 /*#__PURE__*/
 // eslint-disable-line no-negated-condition
 react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("div", {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.modeSelector
-}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_containers_bit_brush_mode_jsx__WEBPACK_IMPORTED_MODULE_8__["default"], {
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.modeSelector
+}, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_containers_bit_pan_mode_jsx__WEBPACK_IMPORTED_MODULE_42__["default"], {
+  onUpdateImage: props.onUpdateImage
+}), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_containers_bit_brush_mode_jsx__WEBPACK_IMPORTED_MODULE_8__["default"], {
   onUpdateImage: props.onUpdateImage
 }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_containers_bit_line_mode_jsx__WEBPACK_IMPORTED_MODULE_9__["default"], {
   onUpdateImage: props.onUpdateImage
@@ -128838,11 +128894,11 @@ react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("div", {
 }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_containers_bit_select_mode_jsx__WEBPACK_IMPORTED_MODULE_14__["default"], {
   onUpdateImage: props.onUpdateImage
 })) : null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("div", {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.controlsContainer
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.controlsContainer
 }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_containers_scrollable_canvas_jsx__WEBPACK_IMPORTED_MODULE_7__["default"], {
   canvas: props.canvas,
   hideScrollbars: props.isEyeDropping,
-  style: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.canvasContainer
+  style: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.canvasContainer
 }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_containers_paper_canvas_jsx__WEBPACK_IMPORTED_MODULE_6__["default"], {
   canvasRef: props.setCanvas,
   image: props.image,
@@ -128854,76 +128910,76 @@ react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("div", {
   zoomLevelId: props.zoomLevelId,
   onUpdateImage: props.onUpdateImage
 }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("textarea", {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.textArea,
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.textArea,
   ref: props.setTextArea,
   spellCheck: false
 }), props.isEyeDropping && props.colorInfo !== null && !props.colorInfo.hideLoupe ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_box_box_jsx__WEBPACK_IMPORTED_MODULE_15__["default"], {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.colorPickerWrapper
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.colorPickerWrapper
 }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_loupe_loupe_jsx__WEBPACK_IMPORTED_MODULE_24__["default"], {
   colorInfo: props.colorInfo,
   pixelRatio: _turbowarp_paper__WEBPACK_IMPORTED_MODULE_0___default.a.project.view.pixelRatio,
   theme: props.theme
 })) : null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("div", {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.canvasControls
-}, Object(_lib_format__WEBPACK_IMPORTED_MODULE_41__["isVector"])(props.format) ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_button_button_jsx__WEBPACK_IMPORTED_MODULE_16__["default"], {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.bitmapButton,
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.canvasControls
+}, Object(_lib_format__WEBPACK_IMPORTED_MODULE_43__["isVector"])(props.format) ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_button_button_jsx__WEBPACK_IMPORTED_MODULE_16__["default"], {
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.bitmapButton,
   onClick: props.onSwitchToBitmap
 }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("img", {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.bitmapButtonIcon,
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.bitmapButtonIcon,
   draggable: false,
-  src: _icons_bitmap_svg__WEBPACK_IMPORTED_MODULE_43___default.a
+  src: _icons_bitmap_svg__WEBPACK_IMPORTED_MODULE_45___default.a
 }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("span", {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.buttonText
-}, props.intl.formatMessage(messages.bitmap))) : Object(_lib_format__WEBPACK_IMPORTED_MODULE_41__["isBitmap"])(props.format) ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_button_button_jsx__WEBPACK_IMPORTED_MODULE_16__["default"], {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.bitmapButton,
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.buttonText
+}, props.intl.formatMessage(messages.bitmap))) : Object(_lib_format__WEBPACK_IMPORTED_MODULE_43__["isBitmap"])(props.format) ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_button_button_jsx__WEBPACK_IMPORTED_MODULE_16__["default"], {
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.bitmapButton,
   onClick: props.onSwitchToVector
 }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("img", {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.bitmapButtonIcon,
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.bitmapButtonIcon,
   draggable: false,
-  src: _icons_bitmap_svg__WEBPACK_IMPORTED_MODULE_43___default.a
+  src: _icons_bitmap_svg__WEBPACK_IMPORTED_MODULE_45___default.a
 }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("span", {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.buttonText
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.buttonText
 }, props.intl.formatMessage(messages.vector))) : null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_input_group_input_group_jsx__WEBPACK_IMPORTED_MODULE_22__["default"], {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.zoomControls
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.zoomControls
 }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_button_group_button_group_jsx__WEBPACK_IMPORTED_MODULE_17__["default"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_button_button_jsx__WEBPACK_IMPORTED_MODULE_16__["default"], {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.buttonGroupButton,
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.buttonGroupButton,
   onClick: props.onZoomOut
 }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("img", {
   alt: "Zoom Out",
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.buttonGroupButtonIcon,
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.buttonGroupButtonIcon,
   draggable: false,
-  src: _icons_zoom_out_svg__WEBPACK_IMPORTED_MODULE_45___default.a
+  src: _icons_zoom_out_svg__WEBPACK_IMPORTED_MODULE_47___default.a
 })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_button_button_jsx__WEBPACK_IMPORTED_MODULE_16__["default"], {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.buttonGroupButton,
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.buttonGroupButton,
   onClick: props.onZoomReset
 }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("img", {
   alt: "Zoom Reset",
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.buttonGroupButtonIcon,
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.buttonGroupButtonIcon,
   draggable: false,
-  src: _icons_zoom_reset_svg__WEBPACK_IMPORTED_MODULE_46___default.a
+  src: _icons_zoom_reset_svg__WEBPACK_IMPORTED_MODULE_48___default.a
 })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_button_button_jsx__WEBPACK_IMPORTED_MODULE_16__["default"], {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.buttonGroupButton,
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.buttonGroupButton,
   onClick: props.onZoomIn
 }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("img", {
   alt: "Zoom In",
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.buttonGroupButtonIcon,
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.buttonGroupButtonIcon,
   draggable: false,
-  src: _icons_zoom_in_svg__WEBPACK_IMPORTED_MODULE_44___default.a
+  src: _icons_zoom_in_svg__WEBPACK_IMPORTED_MODULE_46___default.a
 }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_button_group_button_group_jsx__WEBPACK_IMPORTED_MODULE_17__["default"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement(_button_button_jsx__WEBPACK_IMPORTED_MODULE_16__["default"], {
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.buttonGroupButton,
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.buttonGroupButton,
   onClick: props.onChangeTheme
 }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_4___default.a.createElement("img", {
   alt: "Change theme",
-  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_42___default.a.buttonGroupButtonIcon,
+  className: _paint_editor_css__WEBPACK_IMPORTED_MODULE_44___default.a.buttonGroupButtonIcon,
   draggable: false,
-  src: _icons_theme_svg__WEBPACK_IMPORTED_MODULE_47___default.a
+  src: _icons_theme_svg__WEBPACK_IMPORTED_MODULE_49___default.a
 }))))))));
 PaintEditorComponent.propTypes = {
   canRedo: prop_types__WEBPACK_IMPORTED_MODULE_5___default.a.func.isRequired,
   canUndo: prop_types__WEBPACK_IMPORTED_MODULE_5___default.a.func.isRequired,
   canvas: prop_types__WEBPACK_IMPORTED_MODULE_5___default.a.instanceOf(Element),
   colorInfo: _loupe_loupe_jsx__WEBPACK_IMPORTED_MODULE_24__["default"].propTypes.colorInfo,
-  format: prop_types__WEBPACK_IMPORTED_MODULE_5___default.a.oneOf(Object.keys(_lib_format__WEBPACK_IMPORTED_MODULE_41__["default"])),
+  format: prop_types__WEBPACK_IMPORTED_MODULE_5___default.a.oneOf(Object.keys(_lib_format__WEBPACK_IMPORTED_MODULE_43__["default"])),
   image: prop_types__WEBPACK_IMPORTED_MODULE_5___default.a.oneOfType([prop_types__WEBPACK_IMPORTED_MODULE_5___default.a.string, prop_types__WEBPACK_IMPORTED_MODULE_5___default.a.instanceOf(HTMLImageElement)]),
   imageFormat: prop_types__WEBPACK_IMPORTED_MODULE_5___default.a.string,
   imageId: prop_types__WEBPACK_IMPORTED_MODULE_5___default.a.string,
@@ -128957,6 +129013,54 @@ const mapStateToProps = state => ({
   showRoundedRectMode: state.scratchPaint.addonUtil.showRoundedRectMode
 });
 /* harmony default export */ __webpack_exports__["default"] = (Object(react_redux__WEBPACK_IMPORTED_MODULE_2__["connect"])(mapStateToProps)(Object(react_intl__WEBPACK_IMPORTED_MODULE_3__["injectIntl"])(PaintEditorComponent)));
+
+/***/ }),
+
+/***/ "./node_modules/scratch-paint/src/components/pan-mode/pan-mode.jsx":
+/*!*************************************************************************!*\
+  !*** ./node_modules/scratch-paint/src/components/pan-mode/pan-mode.jsx ***!
+  \*************************************************************************/
+/*! exports provided: default */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/scratch-paint/node_modules/react/index.js");
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! prop-types */ "./node_modules/scratch-paint/node_modules/prop-types/index.js");
+/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */ var _lib_messages_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../lib/messages.js */ "./node_modules/scratch-paint/src/lib/messages.js");
+/* harmony import */ var _tool_select_base_tool_select_base_jsx__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../tool-select-base/tool-select-base.jsx */ "./node_modules/scratch-paint/src/components/tool-select-base/tool-select-base.jsx");
+/* harmony import */ var _pan_svg__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./pan.svg */ "./node_modules/scratch-paint/src/components/pan-mode/pan.svg");
+/* harmony import */ var _pan_svg__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_pan_svg__WEBPACK_IMPORTED_MODULE_4__);
+// https://github.com/PenguinMod-Port/scratch-paint
+
+
+
+
+
+const PanModeComponent = props => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(_tool_select_base_tool_select_base_jsx__WEBPACK_IMPORTED_MODULE_3__["default"], {
+  imgDescriptor: _lib_messages_js__WEBPACK_IMPORTED_MODULE_2__["default"].pan,
+  imgSrc: _pan_svg__WEBPACK_IMPORTED_MODULE_4___default.a,
+  isSelected: props.isSelected,
+  onMouseDown: props.onMouseDown
+});
+PanModeComponent.propTypes = {
+  isSelected: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.bool.isRequired,
+  onMouseDown: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.func.isRequired
+};
+/* harmony default export */ __webpack_exports__["default"] = (PanModeComponent);
+
+/***/ }),
+
+/***/ "./node_modules/scratch-paint/src/components/pan-mode/pan.svg":
+/*!********************************************************************!*\
+  !*** ./node_modules/scratch-paint/src/components/pan-mode/pan.svg ***!
+  \********************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports) {
+
+module.exports = "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM1NzVlNzUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1oYW5kIHByZXZpZXctaWNvbiI+PHBhdGggZD0iTTE4IDExVjZhMiAyIDAgMCAwLTItMiAyIDIgMCAwIDAtMiAyIi8+PHBhdGggZD0iTTE0IDEwVjRhMiAyIDAgMCAwLTItMiAyIDIgMCAwIDAtMiAydjIiLz48cGF0aCBkPSJNMTAgMTAuNVY2YTIgMiAwIDAgMC0yLTIgMiAyIDAgMCAwLTIgMnY4Ii8+PHBhdGggZD0iTTE4IDhhMiAyIDAgMSAxIDQgMHY2YTggOCAwIDAgMS04IDhoLTJjLTIuOCAwLTQuNS0uODYtNS45OS0yLjM0bC0zLjYtMy42YTIgMiAwIDAgMSAyLjgzLTIuODJMNyAxNSIvPjwvc3ZnPg=="
 
 /***/ }),
 
@@ -130510,6 +130614,103 @@ const mapDispatchToProps = dispatch => ({
   }
 });
 /* harmony default export */ __webpack_exports__["default"] = (Object(react_redux__WEBPACK_IMPORTED_MODULE_3__["connect"])(mapStateToProps, mapDispatchToProps)(BitOvalMode));
+
+/***/ }),
+
+/***/ "./node_modules/scratch-paint/src/containers/bit-pan-mode.jsx":
+/*!********************************************************************!*\
+  !*** ./node_modules/scratch-paint/src/containers/bit-pan-mode.jsx ***!
+  \********************************************************************/
+/*! exports provided: default */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _turbowarp_paper__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @turbowarp/paper */ "./node_modules/scratch-paint/node_modules/@turbowarp/paper/dist/paper-full.js");
+/* harmony import */ var _turbowarp_paper__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_turbowarp_paper__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! prop-types */ "./node_modules/scratch-paint/node_modules/prop-types/index.js");
+/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! react */ "./node_modules/scratch-paint/node_modules/react/index.js");
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */ var react_redux__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! react-redux */ "./node_modules/scratch-paint/node_modules/react-redux/es/index.js");
+/* harmony import */ var lodash_bindall__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! lodash.bindall */ "./node_modules/scratch-paint/node_modules/lodash.bindall/index.js");
+/* harmony import */ var lodash_bindall__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(lodash_bindall__WEBPACK_IMPORTED_MODULE_4__);
+/* harmony import */ var _lib_modes_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../lib/modes.js */ "./node_modules/scratch-paint/src/lib/modes.js");
+/* harmony import */ var _reducers_modes_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../reducers/modes.js */ "./node_modules/scratch-paint/src/reducers/modes.js");
+/* harmony import */ var _reducers_cursor_js__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../reducers/cursor.js */ "./node_modules/scratch-paint/src/reducers/cursor.js");
+/* harmony import */ var _helper_selection_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../helper/selection.js */ "./node_modules/scratch-paint/src/helper/selection.js");
+/* harmony import */ var _helper_tools_pan_tool_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../helper/tools/pan-tool.js */ "./node_modules/scratch-paint/src/helper/tools/pan-tool.js");
+/* harmony import */ var _components_bit_pan_mode_bit_pan_mode_jsx__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../components/bit-pan-mode/bit-pan-mode.jsx */ "./node_modules/scratch-paint/src/components/bit-pan-mode/bit-pan-mode.jsx");
+// https://github.com/PenguinMod-Port/scratch-paint
+
+
+
+
+
+
+
+
+
+
+
+class BitPanMode extends react__WEBPACK_IMPORTED_MODULE_2___default.a.Component {
+  constructor(props) {
+    super(props);
+    lodash_bindall__WEBPACK_IMPORTED_MODULE_4___default()(this, ['activateTool', 'deactivateTool']);
+  }
+  componentDidMount() {
+    if (this.props.isSelectModeActive) {
+      this.activateTool(this.props);
+    }
+  }
+  componentWillReceiveProps(nextProps) {
+    if (nextProps.isSelectModeActive && !this.props.isSelectModeActive) {
+      this.activateTool();
+    } else if (!nextProps.isSelectModeActive && this.props.isSelectModeActive) {
+      this.deactivateTool();
+    }
+  }
+  shouldComponentUpdate(nextProps) {
+    return nextProps.isSelectModeActive !== this.props.isSelectModeActive;
+  }
+  componentWillUnmount() {
+    if (this.tool) {
+      this.deactivateTool();
+    }
+  }
+  activateTool() {
+    this.tool = new _helper_tools_pan_tool_js__WEBPACK_IMPORTED_MODULE_9__["default"](this.props.setCursor);
+    this.tool.activate();
+  }
+  deactivateTool() {
+    this.tool.deactivateTool();
+    this.tool.remove();
+    this.tool = null;
+  }
+  render() {
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_components_bit_pan_mode_bit_pan_mode_jsx__WEBPACK_IMPORTED_MODULE_10__["default"], {
+      isSelected: this.props.isSelectModeActive,
+      onMouseDown: this.props.handleMouseDown
+    });
+  }
+}
+BitPanMode.propTypes = {
+  handleMouseDown: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.func.isRequired,
+  isSelectModeActive: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.bool.isRequired,
+  setCursor: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.func.isRequired
+};
+const mapStateToProps = state => ({
+  isSelectModeActive: state.scratchPaint.mode === _lib_modes_js__WEBPACK_IMPORTED_MODULE_5__["default"].BIT_PAN
+});
+const mapDispatchToProps = dispatch => ({
+  setCursor: cursorString => {
+    dispatch(Object(_reducers_cursor_js__WEBPACK_IMPORTED_MODULE_7__["setCursor"])(cursorString));
+  },
+  handleMouseDown: () => {
+    dispatch(Object(_reducers_modes_js__WEBPACK_IMPORTED_MODULE_6__["changeMode"])(_lib_modes_js__WEBPACK_IMPORTED_MODULE_5__["default"].BIT_PAN));
+  }
+});
+/* harmony default export */ __webpack_exports__["default"] = (Object(react_redux__WEBPACK_IMPORTED_MODULE_3__["connect"])(mapStateToProps, mapDispatchToProps)(BitPanMode));
 
 /***/ }),
 
@@ -133858,6 +134059,9 @@ class PaintEditor extends react__WEBPACK_IMPORTED_MODULE_3___default.a.Component
         case _lib_modes__WEBPACK_IMPORTED_MODULE_23__["default"].BIT_SELECT:
           this.props.changeMode(_lib_modes__WEBPACK_IMPORTED_MODULE_23__["default"].SELECT);
           break;
+        case _lib_modes__WEBPACK_IMPORTED_MODULE_23__["default"].BIT_PAN:
+          this.props.changeMode(_lib_modes__WEBPACK_IMPORTED_MODULE_23__["default"].PAN);
+          break;
         default:
           _log_log__WEBPACK_IMPORTED_MODULE_2__["default"].error("Mode not handled: ".concat(this.props.mode));
           this.props.changeMode(_lib_modes__WEBPACK_IMPORTED_MODULE_23__["default"].BRUSH);
@@ -133882,6 +134086,9 @@ class PaintEditor extends react__WEBPACK_IMPORTED_MODULE_3___default.a.Component
         case _lib_modes__WEBPACK_IMPORTED_MODULE_23__["default"].ICON:
           // There is no bitmap equivalent of the icon tool.
           this.props.changeMode(_lib_modes__WEBPACK_IMPORTED_MODULE_23__["default"].BIT_SELECT);
+          break;
+        case _lib_modes__WEBPACK_IMPORTED_MODULE_23__["default"].PAN:
+          this.props.changeMode(_lib_modes__WEBPACK_IMPORTED_MODULE_23__["default"].BIT_PAN);
           break;
         case _lib_modes__WEBPACK_IMPORTED_MODULE_23__["default"].RECT:
           this.props.changeMode(_lib_modes__WEBPACK_IMPORTED_MODULE_23__["default"].BIT_RECT);
@@ -134133,6 +134340,103 @@ const mapDispatchToProps = dispatch => ({
   }
 });
 /* harmony default export */ __webpack_exports__["default"] = (Object(_hocs_update_image_hoc_jsx__WEBPACK_IMPORTED_MODULE_9__["default"])(Object(_hocs_selection_hoc_jsx__WEBPACK_IMPORTED_MODULE_7__["default"])(Object(_hocs_undo_hoc_jsx__WEBPACK_IMPORTED_MODULE_8__["default"])(Object(_hocs_keyboard_shortcuts_hoc_jsx__WEBPACK_IMPORTED_MODULE_6__["default"])(Object(react_redux__WEBPACK_IMPORTED_MODULE_4__["connect"])(mapStateToProps, mapDispatchToProps)(PaintEditor))))));
+
+/***/ }),
+
+/***/ "./node_modules/scratch-paint/src/containers/pan-mode.jsx":
+/*!****************************************************************!*\
+  !*** ./node_modules/scratch-paint/src/containers/pan-mode.jsx ***!
+  \****************************************************************/
+/*! exports provided: default */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _turbowarp_paper__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @turbowarp/paper */ "./node_modules/scratch-paint/node_modules/@turbowarp/paper/dist/paper-full.js");
+/* harmony import */ var _turbowarp_paper__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_turbowarp_paper__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! prop-types */ "./node_modules/scratch-paint/node_modules/prop-types/index.js");
+/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! react */ "./node_modules/scratch-paint/node_modules/react/index.js");
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */ var react_redux__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! react-redux */ "./node_modules/scratch-paint/node_modules/react-redux/es/index.js");
+/* harmony import */ var lodash_bindall__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! lodash.bindall */ "./node_modules/scratch-paint/node_modules/lodash.bindall/index.js");
+/* harmony import */ var lodash_bindall__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(lodash_bindall__WEBPACK_IMPORTED_MODULE_4__);
+/* harmony import */ var _lib_modes__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../lib/modes */ "./node_modules/scratch-paint/src/lib/modes.js");
+/* harmony import */ var _reducers_modes__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../reducers/modes */ "./node_modules/scratch-paint/src/reducers/modes.js");
+/* harmony import */ var _reducers_cursor__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../reducers/cursor */ "./node_modules/scratch-paint/src/reducers/cursor.js");
+/* harmony import */ var _helper_selection__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../helper/selection */ "./node_modules/scratch-paint/src/helper/selection.js");
+/* harmony import */ var _helper_tools_pan_tool__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../helper/tools/pan-tool */ "./node_modules/scratch-paint/src/helper/tools/pan-tool.js");
+/* harmony import */ var _components_pan_mode_pan_mode_jsx__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../components/pan-mode/pan-mode.jsx */ "./node_modules/scratch-paint/src/components/pan-mode/pan-mode.jsx");
+// https://github.com/PenguinMod-Port/scratch-paint
+
+
+
+
+
+
+
+
+
+
+
+class PanMode extends react__WEBPACK_IMPORTED_MODULE_2___default.a.Component {
+  constructor(props) {
+    super(props);
+    lodash_bindall__WEBPACK_IMPORTED_MODULE_4___default()(this, ['activateTool', 'deactivateTool']);
+  }
+  componentDidMount() {
+    if (this.props.isSelectModeActive) {
+      this.activateTool(this.props);
+    }
+  }
+  componentWillReceiveProps(nextProps) {
+    if (nextProps.isSelectModeActive && !this.props.isSelectModeActive) {
+      this.activateTool();
+    } else if (!nextProps.isSelectModeActive && this.props.isSelectModeActive) {
+      this.deactivateTool();
+    }
+  }
+  shouldComponentUpdate(nextProps) {
+    return nextProps.isSelectModeActive !== this.props.isSelectModeActive;
+  }
+  componentWillUnmount() {
+    if (this.tool) {
+      this.deactivateTool();
+    }
+  }
+  activateTool() {
+    this.tool = new _helper_tools_pan_tool__WEBPACK_IMPORTED_MODULE_9__["default"](this.props.setCursor);
+    this.tool.activate();
+  }
+  deactivateTool() {
+    this.tool.deactivateTool();
+    this.tool.remove();
+    this.tool = null;
+  }
+  render() {
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_components_pan_mode_pan_mode_jsx__WEBPACK_IMPORTED_MODULE_10__["default"], {
+      isSelected: this.props.isSelectModeActive,
+      onMouseDown: this.props.handleMouseDown
+    });
+  }
+}
+PanMode.propTypes = {
+  handleMouseDown: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.func.isRequired,
+  isSelectModeActive: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.bool.isRequired,
+  setCursor: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.func.isRequired
+};
+const mapStateToProps = state => ({
+  isSelectModeActive: state.scratchPaint.mode === _lib_modes__WEBPACK_IMPORTED_MODULE_5__["default"].PAN
+});
+const mapDispatchToProps = dispatch => ({
+  setCursor: cursorString => {
+    dispatch(Object(_reducers_cursor__WEBPACK_IMPORTED_MODULE_7__["setCursor"])(cursorString));
+  },
+  handleMouseDown: () => {
+    dispatch(Object(_reducers_modes__WEBPACK_IMPORTED_MODULE_6__["changeMode"])(_lib_modes__WEBPACK_IMPORTED_MODULE_5__["default"].PAN));
+  }
+});
+/* harmony default export */ __webpack_exports__["default"] = (Object(react_redux__WEBPACK_IMPORTED_MODULE_3__["connect"])(mapStateToProps, mapDispatchToProps)(PanMode));
 
 /***/ }),
 
@@ -145138,6 +145442,82 @@ class OvalTool extends _turbowarp_paper__WEBPACK_IMPORTED_MODULE_0___default.a.T
 
 /***/ }),
 
+/***/ "./node_modules/scratch-paint/src/helper/tools/pan-tool.js":
+/*!*****************************************************************!*\
+  !*** ./node_modules/scratch-paint/src/helper/tools/pan-tool.js ***!
+  \*****************************************************************/
+/*! exports provided: default */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _turbowarp_paper__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @turbowarp/paper */ "./node_modules/scratch-paint/node_modules/@turbowarp/paper/dist/paper-full.js");
+/* harmony import */ var _turbowarp_paper__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_turbowarp_paper__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _log_log__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../../log/log */ "./node_modules/scratch-paint/src/log/log.js");
+/* harmony import */ var _lib_cursors__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../lib/cursors */ "./node_modules/scratch-paint/src/lib/cursors.js");
+// https://github.com/PenguinMod-Port/scratch-paint
+
+
+
+
+/**
+ * Tool for dragging the canvas around
+ */
+class PanTool extends _turbowarp_paper__WEBPACK_IMPORTED_MODULE_0___default.a.Tool {
+  constructor(setCursor) {
+    super();
+    this.setCursor = setCursor;
+    this.setCursor(_lib_cursors__WEBPACK_IMPORTED_MODULE_2__["default"].GRAB);
+    this.onMouseDown = this.handleMouseDown;
+    this.onMouseDrag = this.handleMouseDrag;
+    this.onMouseUp = this.handleMouseUp;
+    this.isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+    this.startPoint = null;
+    this.active = false;
+  }
+  handleMouseDown(event) {
+    if (this.isMobile) {
+      if (!event.event.changedTouches[0]) return;
+      this.startPoint = event.point;
+      this.active = true;
+    } else {
+      if (event.event.button > 0) return; // only first mouse button
+      this.setCursor(_lib_cursors__WEBPACK_IMPORTED_MODULE_2__["default"].GRABBING);
+      this.active = true;
+    }
+  }
+  handleMouseDrag(event) {
+    if (this.isMobile) {
+      if (!this.active) return;
+      const delta = event.point.subtract(this.startPoint);
+      _turbowarp_paper__WEBPACK_IMPORTED_MODULE_0___default.a.view.translate(delta);
+    } else {
+      if (event.event.button > 0 || !this.active) return; // only first mouse button
+
+      _turbowarp_paper__WEBPACK_IMPORTED_MODULE_0___default.a.view.translate(new _turbowarp_paper__WEBPACK_IMPORTED_MODULE_0___default.a.Point(event.event.movementX, event.event.movementY).divide(_turbowarp_paper__WEBPACK_IMPORTED_MODULE_0___default.a.view.zoom));
+    }
+  }
+  handleMouseUp(event) {
+    if (this.isMobile) {
+      // Deactivate once no fingers remain on the screen
+      if (!event.event.changedTouches[0]) {
+        this.active = false;
+        this.startPoint = null;
+      }
+    } else {
+      if (event.event.button > 0) return; // only first mouse button
+      this.setCursor(_lib_cursors__WEBPACK_IMPORTED_MODULE_2__["default"].GRAB);
+      this.active = false;
+    }
+  }
+  deactivateTool() {
+    this.setCursor(_lib_cursors__WEBPACK_IMPORTED_MODULE_2__["default"].DEFAULT);
+  }
+}
+/* harmony default export */ __webpack_exports__["default"] = (PanTool);
+
+/***/ }),
+
 /***/ "./node_modules/scratch-paint/src/helper/tools/pen-tool.js":
 /*!*****************************************************************!*\
   !*** ./node_modules/scratch-paint/src/helper/tools/pen-tool.js ***!
@@ -147989,6 +148369,10 @@ const messages = Object(react_intl__WEBPACK_IMPORTED_MODULE_0__["defineMessages"
   arrow: {
     "id": "paint.arrowMode.arrow",
     "defaultMessage": "Arrow"
+  },
+  pan: {
+    "id": "pm.paint.panMode.pan",
+    "defaultMessage": "Pan"
   }
 });
 /* harmony default export */ __webpack_exports__["default"] = (messages);
@@ -148022,6 +148406,7 @@ const vectorModesObj = {
   LINE: null,
   FILL: null,
   SELECT: null,
+  PAN: null,
   RESHAPE: null,
   PEN: null,
   OVAL: null,
@@ -148042,7 +148427,8 @@ const bitmapModesObj = {
   BIT_ICON: null,
   BIT_FILL: null,
   BIT_ERASER: null,
-  BIT_SELECT: null
+  BIT_SELECT: null,
+  BIT_PAN: null
 };
 const VectorModes = keymirror__WEBPACK_IMPORTED_MODULE_0___default()(vectorModesObj);
 const BitmapModes = keymirror__WEBPACK_IMPORTED_MODULE_0___default()(bitmapModesObj);
