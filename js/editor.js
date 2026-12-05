@@ -51271,10 +51271,10 @@ class CustomExtensionModal extends react__WEBPACK_IMPORTED_MODULE_1___default.a.
     if (this.state.type === 'url') {
       return Object(_tw_security_manager_jsx__WEBPACK_IMPORTED_MODULE_7__["isTrustedExtension"])(this.state.url) || this.props.preferences['unrestrict-sandbox'];
     }
-    return this.state.unsandboxed;
+    return this.state.unsandboxed || this.state.type === 'url' && Object(_tw_security_manager_jsx__WEBPACK_IMPORTED_MODULE_7__["isTrustedExtension"])(this.state.url);
   }
   canChangeUnsandboxed() {
-    return this.state.type !== 'url';
+    return this.state.type !== 'url' || !Object(_tw_security_manager_jsx__WEBPACK_IMPORTED_MODULE_7__["isTrustedExtension"])(this.state.url);
   }
   handleChangeUnsandboxed(e) {
     this.setState({
