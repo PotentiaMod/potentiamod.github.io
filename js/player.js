@@ -17621,15 +17621,8 @@ const CrashMessage = props => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___de
   defaultMessage: "Oops! Something went wrong.",
   id: "gui.crashMessage.label"
 })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react_intl__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
-  defaultMessage: 'We are so sorry, but it looks like the page has crashed.' + ' Please refresh your page to try' + ' again. You might get more luck on <link>PotentiaMod Lite</link>.',
-  id: "tw.gui.crashMessage.description",
-  values: {
-    link: chunks => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("a", {
-      href: "https://potentiamod.github.io/Lite/",
-      target: "_blank",
-      rel: "noopener noreferrer"
-    }, chunks)
-  }
+  defaultMessage: 'We are so sorry, but it looks like the page has crashed.' + ' Please refresh your page to try' + ' again. You might get more luck on PotentiaMod Lite.',
+  id: "tw.gui.crashMessage.description"
 })), props.errorMessage && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", {
   className: _crash_message_css__WEBPACK_IMPORTED_MODULE_4___default.a.errorMessage
 }, props.errorMessage), props.eventId && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement("p", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(react_intl__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {

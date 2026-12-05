@@ -14102,7 +14102,9 @@ react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("section", null, /*#_
   href: "https://studio.cattymod.app"
 }, "CattyMod"), "."), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, "The colored links in the project description comes from ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("a", {
   href: "https://dinosaurmod.github.io/"
-}, "DinosaurMod"), "."), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, "The example projects that appear below the description (as well as one part of the description) comes from ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("a", {
+}, "DinosaurMod"), "."), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, "The Unsandboxed style is based on ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("a", {
+  href: "https://alpha.unsandboxed.org/"
+}, "Unsandboxed"), "."), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, "The example projects that appear below the description (as well as one part of the description) comes from ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("a", {
   href: "https://capivaramod.github.io/"
 }, "CapybaraMod"), "."), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", null, "We've also included some codes taken from other open-source Scratch mods inside of ", _lib_brand__WEBPACK_IMPORTED_MODULE_4__["APP_NAME"], " as well. Here's a list of some other Scratch mods you should check out:"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(UserList, {
   users: _users__WEBPACK_IMPORTED_MODULE_7__["default"].codeUsedFrom
