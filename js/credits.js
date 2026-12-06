@@ -9713,6 +9713,17 @@ module.exports = __webpack_require__.p + "static/assets/d6a94ff2162f81eaa5a72606
 
 /***/ }),
 
+/***/ "./src/lib/libraries/extensions/dinosaurmod/dinobuilder.png":
+/*!******************************************************************!*\
+  !*** ./src/lib/libraries/extensions/dinosaurmod/dinobuilder.png ***!
+  \******************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/60d2f97149d40a37fd004d342932c267.png";
+
+/***/ }),
+
 /***/ "./src/lib/libraries/extensions/eim/illustration.jpg":
 /*!***********************************************************!*\
   !*** ./src/lib/libraries/extensions/eim/illustration.jpg ***!
@@ -9732,6 +9743,28 @@ module.exports = __webpack_require__.p + "static/assets/a17f2230aad2fa1ee95f861e
 /***/ (function(module, exports) {
 
 module.exports = "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDI0LjAuMCwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IuWbvuWxgl8xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4PSIwcHgiIHk9IjBweCIKCSB2aWV3Qm94PSIwIDAgNDAgNDAiIHN0eWxlPSJlbmFibGUtYmFja2dyb3VuZDpuZXcgMCAwIDQwIDQwOyIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSI+CjxzdHlsZSB0eXBlPSJ0ZXh0L2NzcyI+Cgkuc3Qwe2ZpbGw6IzBGQkQ4Qzt9Cgkuc3Qxe2ZpbGw6I0ZGRkZGQzt9Cjwvc3R5bGU+Cjx0aXRsZT7mianlsZXmj5Lku7bphY3lm77orr7orqE8L3RpdGxlPgo8ZyBpZD0iXzIuX0VJTSI+Cgk8Zz4KCQk8cmVjdCBjbGFzcz0ic3QwIiB3aWR0aD0iNDAiIGhlaWdodD0iNDAiLz4KCTwvZz4KCTxnPgoJCTxwYXRoIGNsYXNzPSJzdDEiIGQ9Ik0yOS42LDEzLjN2OS45YzAsMC4zLTAuMSwwLjYtMC40LDAuOGMtMC4yLDAuMi0wLjUsMC40LTAuOSwwLjRoLTdjLTAuMywwLTAuNSwwLjEtMC43LDAuMmwwLDBsMCwwTDE3LDI3LjEKCQkJdi0xLjJjMC0wLjgtMC42LTEuNS0xLjQtMS41aC00Yy0wLjMsMC0wLjYtMC4xLTAuOS0wLjRjLTAuMi0wLjItMC4zLTAuNS0wLjQtMC44di05LjljMC0wLjMsMC4xLTAuNiwwLjQtMC44CgkJCWMwLjItMC4yLDAuNS0wLjQsMC45LTAuNGgxNi44YzAuMywwLDAuNiwwLjEsMC45LDAuNEMyOS40LDEyLjcsMjkuNiwxMywyOS42LDEzLjN6Ii8+Cgk8L2c+Cgk8Zz4KCQk8cGF0aCBjbGFzcz0ic3QxIiBkPSJNMzEuNiw3LjNIOC42QzYuNiw3LjMsNSw4LjksNSwxMC45djEzLjZjMCwxLjksMS42LDMuNiwzLjYsMy42aDUuNWMwLDAsMC4xLDAsMC4xLDAuMWwwLDB2My43CgkJCWMwLDAuNSwwLjQsMC44LDAuOCwwLjhjMC4xLDAsMC4zLDAsMC40LTAuMWw2LjQtNC41aDkuNmMxLjksMCwzLjYtMS41LDMuNi0zLjZWMTAuN0MzNS4xLDguOCwzMy42LDcuMywzMS42LDcuM0wzMS42LDcuM3oiLz4KCTwvZz4KCTxnPgoJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0xOC4yLDE4LjFjMCwxLjEsMC44LDEuOSwxLjcsMS45YzAuOSwwLDEuOS0wLjgsMS45LTEuN2MwLTEuMS0wLjgtMS45LTEuNy0xLjlsMCwwCgkJCUMxOS4xLDE2LjMsMTguMiwxNy4xLDE4LjIsMTguMXogTTExLjMsMTguMWMwLDEuMSwwLjgsMS45LDEuNywxLjlzMS45LTAuOCwxLjktMS43YzAtMS4xLTAuOC0xLjktMS43LTEuOWwwLDAKCQkJQzEyLjIsMTYuMywxMS40LDE3LjEsMTEuMywxOC4xTDExLjMsMTguMXogTTI1LDE4LjFjMCwxLjEsMC44LDEuOSwxLjcsMS45czEuOS0wLjgsMS45LTEuN2MwLTEuMS0wLjgtMS45LTEuNy0xLjlsMCwwCgkJCUMyNiwxNi4zLDI1LDE3LjEsMjUsMTguMUwyNSwxOC4xeiIvPgoJPC9nPgo8L2c+Cjwvc3ZnPgo="
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/electramod/electrabuilder.png":
+/*!********************************************************************!*\
+  !*** ./src/lib/libraries/extensions/electramod/electrabuilder.png ***!
+  \********************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/498f26c08f439e0be4e60db5226df886.png";
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/electramod/electrabuilder.svg":
+/*!********************************************************************!*\
+  !*** ./src/lib/libraries/extensions/electramod/electrabuilder.svg ***!
+  \********************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/1a1697220df28a94cc6589fd83b9f70d.svg";
 
 /***/ }),
 
@@ -9765,6 +9798,28 @@ module.exports = __webpack_require__.p + "static/assets/40167d33efb7d0929a3bcbc5
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "static/assets/76024aad6524bdf0e8d438f4d024e581.png";
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/ext-create/inset.svg":
+/*!***********************************************************!*\
+  !*** ./src/lib/libraries/extensions/ext-create/inset.svg ***!
+  \***********************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/c0dccc9f67a39bd75a3c86d4a01d2d78.svg";
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/ext-create/logo.svg":
+/*!**********************************************************!*\
+  !*** ./src/lib/libraries/extensions/ext-create/logo.svg ***!
+  \**********************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/d3a2e81cbecf14d7fc8a08a1b0ee44ae.svg";
 
 /***/ }),
 
@@ -11505,6 +11560,7 @@ const menuItems = [{
   extensionId: 'special_PotentiaBuilder',
   iconURL: __webpack_require__(/*! ../extensions/potentiamod/PotentiaBuilder.svg */ "./src/lib/libraries/extensions/potentiamod/PotentiaBuilder.svg"),
   description: 'Make your own extensions with a block-based UI.',
+  collaborator: 'Started by JeremyGamer13, continued by jwklong, modified by GaiaWindWave90',
   tags: ['potentia', 'builders'],
   featured: true
 }, {
@@ -11521,6 +11577,7 @@ const menuItems = [{
   extensionId: 'special_GaiaBuilder',
   iconURL: __webpack_require__(/*! ../extensions/gaiamod/GaiaBuilder.png */ "./src/lib/libraries/extensions/gaiamod/GaiaBuilder.png"),
   description: 'Make your own extensions with ease! Based on CapivaraMod Builder.',
+  collaborator: 'Started by JeremyGamer13, continued by jwklong, modified by Ovelhart, later modified by GaiaWindWave90',
   tags: ['gaia', 'builders'],
   featured: true
 }, {
@@ -11543,6 +11600,27 @@ const menuItems = [{
   tags: ['pm', 'builders'],
   featured: true
 }, {
+  name: 'PenguinBuilder',
+  href: 'https://penguinbuilder.github.io/editor/',
+  extensionId: 'special_PenguinBuilder',
+  iconURL: __webpack_require__(/*! ../extensions/penguinmod/penguinbuilder.png */ "./src/lib/libraries/extensions/penguinmod/penguinbuilder.png"),
+  description: 'Create your own extensions using Blockly.',
+  collaborator: 'chickencuber',
+  tags: ['pm', 'builders'],
+  featured: true
+}, {
+  name: 'ExtCreate',
+  href: 'https://extcreate.snail-ide.com/',
+  extensionId: 'special_ExtCreate',
+  iconURL: __webpack_require__(/*! ../extensions/ext-create/logo.svg */ "./src/lib/libraries/extensions/ext-create/logo.svg"),
+  insetIconURL: __webpack_require__(/*! ../extensions/ext-create/inset.svg */ "./src/lib/libraries/extensions/ext-create/inset.svg"),
+  customInsetColor: '#FFF',
+  description: 'Snail IDE version of TurboBuilder. Disabled due to the link not working.',
+  collaborator: 'Started by JeremyGamer13, continued by jwklong, modified by nmsderp.',
+  tags: ['snailide', 'builders', 'disabled'],
+  disabled: true,
+  featured: true
+}, {
   name: 'TurboBuilder',
   href: 'https://turbobuilder.vercel.app/',
   extensionId: 'turboBuilder',
@@ -11550,6 +11628,34 @@ const menuItems = [{
   description: 'Create your own amazing extensions using a scratch-based UI!',
   collaborator: 'Started by JeremyGamer13, continued by jwklong',
   tags: ['tw', 'builders'],
+  featured: true
+}, {
+  name: 'DinoBuilder',
+  href: 'https://dinobuilder.vercel.app',
+  extensionId: 'special_dinoBuilder',
+  iconURL: __webpack_require__(/*! ../extensions/dinosaurmod/dinobuilder.png */ "./src/lib/libraries/extensions/dinosaurmod/dinobuilder.png"),
+  description: 'Create your own amazing extensions using a TurboBuilder Mod scratch-based UI!',
+  collaborator: 'MrIncredibleMaker',
+  tags: ['dm', 'builders'],
+  featured: true
+}, {
+  name: 'ElectraBuilder',
+  href: 'https://electrabuilder.vercel.app/',
+  extensionId: 'special_electraBuilder',
+  iconURL: __webpack_require__(/*! ../extensions/electramod/electrabuilder.svg */ "./src/lib/libraries/extensions/electramod/electrabuilder.svg"),
+  insetIconURL: __webpack_require__(/*! ../extensions/electramod/electrabuilder.png */ "./src/lib/libraries/extensions/electramod/electrabuilder.png"),
+  description: 'ElectraMod version of TurboBuilder',
+  collaborator: 'Started by JeremyGamer13, continued by jwklong, modified by Aness6040',
+  tags: ['em', 'builders'],
+  featured: true
+}, {
+  name: 'CapivaraBuilder',
+  href: 'https://capivaramod.github.io/capivaramodbuilder/',
+  extensionId: 'special_capivaraBuilder',
+  description: 'CapivaraMod version of TurboBuilder',
+  iconURL: __webpack_require__(/*! ../extensions/potentiamod/placeholder.png */ "./src/lib/libraries/extensions/potentiamod/placeholder.png"),
+  collaborator: 'Started by JeremyGamer13, continued by jwklong, modified by Ovelhart',
+  tags: ['capivaramod', 'builders'],
   featured: true
 },
 //More Ext Galleries besides ones
@@ -11560,7 +11666,7 @@ const menuItems = [{
   iconURL: __webpack_require__(/*! ../extensions/potentiamod/vm_library.svg */ "./src/lib/libraries/extensions/potentiamod/vm_library.svg"),
   description: 'Tons of extensions converted from built-ins.\n\nClick on an extension to add it to your project.',
   collaborator: 'Listed in the site',
-  tags: ['potentia'],
+  tags: ['potentia', 'library'],
   featured: true
 },
 //Turbo
@@ -11584,7 +11690,7 @@ const menuItems = [{
   featured: true,
   incompatibleWithScratch: true
 }, {
-  name: 'PotentiaMod Blocks',
+  name: 'PotentiaMod Extra Blocks',
   extensionId: 'potentia',
   iconURL: __webpack_require__(/*! ../extensions/potentiamod/pot.svg */ "./src/lib/libraries/extensions/potentiamod/pot.svg"),
   insetIconURL: __webpack_require__(/*! ../extensions/icons/potentiamod.svg */ "./src/lib/libraries/extensions/icons/potentiamod.svg"),
@@ -12521,6 +12627,17 @@ module.exports = __webpack_require__.p + "static/assets/50d9f9d7f92866432cbc9ea4
 /***/ (function(module, exports) {
 
 module.exports = "data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHdpZHRoPSI2MTYiIGhlaWdodD0iMzg0IiB2aWV3Qm94PSIwLDAsNjE2LDM4NCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTIsNS41KSI+PGcgZGF0YS1wYXBlci1kYXRhPSJ7JnF1b3Q7aXNQYWludGluZ0xheWVyJnF1b3Q7OnRydWV9IiBmaWxsLXJ1bGU9Im5vbnplcm8iIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iMTAiIHN0cm9rZS1kYXNoYXJyYXk9IiIgc3Ryb2tlLWRhc2hvZmZzZXQ9IjAiIHN0eWxlPSJtaXgtYmxlbmQtbW9kZTogbm9ybWFsIj48cGF0aCBkPSJNLTEyLDM3OC41di0zODRoNjE2djM4NHoiIGZpbGw9IiNmZmEwMWMiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIwIi8+PHBhdGggZD0iTTQwNy43NTE3OCwxOTkuODk3MDhjMCw0OC43MzkxMyAtMzkuMjQxMzIsODguMjUgLTEwNy43NSw4OC4yNWMtNjguMDA4NjgsMCAtMTA3Ljc1LC0zOS41MTA4NyAtMTA3Ljc1LC04OC4yNWMwLC05LjE5MDg0IC0wLjIzMTIyLC0xOS4xOTU3NiAzLjAzODI3LC0yNy43NTgwN2M1LjIwNzY0LC0xMy42Mzc5OSA4LjkxMjAzLC03NC42MDAwOCAyMC40NjE3OCwtODYuNTA3OWM4Ljg2Mzg3LC05LjEzODY2IDI5Ljc5MTQsMzAuNjM4MTggNDMuOTQ5NzcsMjUuNTc0NzRjMTIuNjU3NTUsLTQuNTI2NyAyNS40NDQ2NiwtNC41NTg3NiAzOS44MDAxNywtNC41NTg3NmMxMy4wODE0OSwwIDI2LjU0NjAzLDIuMTAyNTggMzguMDMyNzIsNS45MDEwN2MxMC41MDM3OSwzLjQ3MzQ2IDM4LjkwMjM3LC0zMy43MjE1IDQ0LjI4MjQyLC0yOC4xMzYyN2MxNC42MDcxNSwxNS4xNjQyMSAxNi42NDA2LDY5LjQxMTk3IDIyLjUyNTM5LDg4Ljc4MzY1YzIuMjI3NDQsNy4zMzIzMyAzLjQwOTQ3LDE4Ljk1MDg0IDMuNDA5NDcsMjYuNzAxNTZ6IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMjUiLz48L2c+PC9nPjwvc3ZnPjwhLS1yb3RhdGlvbkNlbnRlcjozMTI6MTkxLjUwMDAwMDAwMDAwMDAzLS0+"
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/penguinmod/penguinbuilder.png":
+/*!********************************************************************!*\
+  !*** ./src/lib/libraries/extensions/penguinmod/penguinbuilder.png ***!
+  \********************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/e92c0aa0301d6d0cb10243b17e625a71.png";
 
 /***/ }),
 
