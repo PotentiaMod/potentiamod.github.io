@@ -20023,8 +20023,14 @@ class LibraryComponent extends react__WEBPACK_IMPORTED_MODULE_3___default.a.Comp
     }
   }
   handleSelect(id) {
-    const bulkEnabled = localStorage.getItem('potentiamod:bulkCostumes') !== 'false';
-    this.props.onItemSelected(this.getFilteredData()[id]);
+    const bulkEnabled = localStorage.getItem('cattymod:bulkCostumes') !== 'false';
+    const selectedItem = this.getFilteredData()[id];
+    this.props.onItemSelected(selectedItem);
+
+    // Never show "Added!" for custom_extension
+    if (selectedItem.extensionId === 'custom_extension') {
+      return;
+    }
     if (!bulkEnabled) {
       this.handleClose();
       return;
