@@ -463567,6 +463567,7 @@ class PotetentiaModExtraBlocks {
     if (theme.includes('purple')) return 'Purple';
     if (theme.includes('blue')) return 'Blue';
     if (theme.includes('thunderblocks')) return 'Electric Blue';
+    if (theme.includes('mistwarp')) return 'Orchid';
     if (theme.includes('cyan')) return 'Cyan';
     if (theme.includes('lime')) return 'Lime';
     if (theme.includes('fuchsia')) return 'Fuchsia';
