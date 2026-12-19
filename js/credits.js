@@ -4196,6 +4196,7 @@ const SettingsMenu = _ref => {
     // eslint-disable-next-line react/jsx-no-bind
     ,
     onClick: () => {
+      window.onbeforeunload = null;
       window.location.href = '/settings';
       onRequestClose();
     }
@@ -8707,6 +8708,7 @@ const CUSTOM_DEFAULT_PROJECT_KEY = 'potentiamod:customDefaultProject';
 const DECEMBER_DEFAULT_PROJECT_ID = '1446255290';
 const OCTOBER_DEFAULT_PROJECT_ID = '1446253779';
 const APRIL_FIRST_DEFAULT_PROJECT_ID = '1446252655';
+const EASTER_DEFAULT_PROJECT_ID = '1453039998';
 const SCRATCH_PROJECTS_API = 'https://projects.scratch.mit.edu/';
 const isFileProtocol = () => {
   try {
@@ -8724,7 +8726,7 @@ const getServer = () => {
   } catch (e) {
     // Ignore localStorage errors.
   }
-  return 'https://trampoline.turbowarp.org';
+  return 'https://reflect.cattymod.app';
 };
 
 /*
@@ -8873,6 +8875,42 @@ const loadCustomDefaultProject = async function loadCustomDefaultProject(vm) {
 };
 
 /*
+ * Calculate Western Easter Sunday for a given year.
+ */
+const getEasterSunday = year => {
+  const a = year % 19;
+  const b = Math.floor(year / 100);
+  const c = year % 100;
+  const d = Math.floor(b / 4);
+  const e = b % 4;
+  const f = Math.floor((b + 8) / 25);
+  const g = Math.floor((b - f + 1) / 3);
+  const h = (19 * a + b - d - g + 15) % 30;
+  const i = Math.floor(c / 4);
+  const k = c % 4;
+  const l = (32 + 2 * e + 2 * i - h - k) % 7;
+  const m = Math.floor((a + 11 * h + 22 * l) / 451);
+  const month = Math.floor((h + l - 7 * m + 114) / 31);
+  const day = (h + l - 7 * m + 114) % 31 + 1;
+  return new Date(year, month - 1, day);
+};
+
+/*
+ * Check if a date falls within the Easter window (Good Friday to Easter Monday).
+ */
+const isEasterWeekend = date => {
+  const today = new Date(date.getFullYear(), date.getMonth(), date.getDate());
+  const easter = getEasterSunday(today.getFullYear());
+  const start = new Date(easter);
+  start.setDate(easter.getDate() - 2); // Good Friday
+
+  const end = new Date(easter);
+  end.setDate(easter.getDate() + 1); // Easter Monday
+
+  return today >= start && today <= end;
+};
+
+/*
  * Get seasonal default project.
  */
 const getSeasonalDefaultProject = () => {
@@ -8896,6 +8934,11 @@ const getSeasonalDefaultProject = () => {
   // April Fools' Day.
   if (month === 3 && day === 1) {
     return APRIL_FIRST_DEFAULT_PROJECT_ID;
+  }
+
+  // Easter weekend (Good Friday through Easter Monday).
+  if (isEasterWeekend(now)) {
+    return EASTER_DEFAULT_PROJECT_ID;
   }
   return null;
 };
@@ -11902,7 +11945,7 @@ const galleryStatusItems = {
   }
 };
 if (IsSecret) {
-  const uliblockCommunityGallery = [{
+  const hiddenSecrets = [{
     name: 'UliBlock Community Gallery',
     extensionId: 'uliblock_community_gallery',
     href: 'https://123asxcqasdc.github.io/turbowarp-extensions/',
@@ -11910,8 +11953,16 @@ if (IsSecret) {
     description: '480+ extensions from 12 community galleries, including author and source information, filters, search, and offline disk caching.',
     tags: ['other'],
     featured: true
+  }, {
+    name: 'Kylomask',
+    extensionId: 'jwKylomask',
+    iconURL: __webpack_require__(/*! ../extensions/penguinmod/jwKylomask.svg */ "./src/lib/libraries/extensions/penguinmod/jwKylomask.svg"),
+    tags: ['pm'],
+    description: 'Cool blocks that should be used in every project!',
+    collaborator: 'KylomaskGamer',
+    featured: true
   }];
-  uliblockCommunityGallery.forEach(ext => {
+  hiddenSecrets.forEach(ext => {
     menuItems.push(ext);
   });
 }
@@ -12629,6 +12680,17 @@ module.exports = __webpack_require__.p + "static/assets/50d9f9d7f92866432cbc9ea4
 /***/ (function(module, exports) {
 
 module.exports = "data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHdpZHRoPSI2MTYiIGhlaWdodD0iMzg0IiB2aWV3Qm94PSIwLDAsNjE2LDM4NCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTIsNS41KSI+PGcgZGF0YS1wYXBlci1kYXRhPSJ7JnF1b3Q7aXNQYWludGluZ0xheWVyJnF1b3Q7OnRydWV9IiBmaWxsLXJ1bGU9Im5vbnplcm8iIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iMTAiIHN0cm9rZS1kYXNoYXJyYXk9IiIgc3Ryb2tlLWRhc2hvZmZzZXQ9IjAiIHN0eWxlPSJtaXgtYmxlbmQtbW9kZTogbm9ybWFsIj48cGF0aCBkPSJNLTEyLDM3OC41di0zODRoNjE2djM4NHoiIGZpbGw9IiNmZmEwMWMiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIwIi8+PHBhdGggZD0iTTQwNy43NTE3OCwxOTkuODk3MDhjMCw0OC43MzkxMyAtMzkuMjQxMzIsODguMjUgLTEwNy43NSw4OC4yNWMtNjguMDA4NjgsMCAtMTA3Ljc1LC0zOS41MTA4NyAtMTA3Ljc1LC04OC4yNWMwLC05LjE5MDg0IC0wLjIzMTIyLC0xOS4xOTU3NiAzLjAzODI3LC0yNy43NTgwN2M1LjIwNzY0LC0xMy42Mzc5OSA4LjkxMjAzLC03NC42MDAwOCAyMC40NjE3OCwtODYuNTA3OWM4Ljg2Mzg3LC05LjEzODY2IDI5Ljc5MTQsMzAuNjM4MTggNDMuOTQ5NzcsMjUuNTc0NzRjMTIuNjU3NTUsLTQuNTI2NyAyNS40NDQ2NiwtNC41NTg3NiAzOS44MDAxNywtNC41NTg3NmMxMy4wODE0OSwwIDI2LjU0NjAzLDIuMTAyNTggMzguMDMyNzIsNS45MDEwN2MxMC41MDM3OSwzLjQ3MzQ2IDM4LjkwMjM3LC0zMy43MjE1IDQ0LjI4MjQyLC0yOC4xMzYyN2MxNC42MDcxNSwxNS4xNjQyMSAxNi42NDA2LDY5LjQxMTk3IDIyLjUyNTM5LDg4Ljc4MzY1YzIuMjI3NDQsNy4zMzIzMyAzLjQwOTQ3LDE4Ljk1MDg0IDMuNDA5NDcsMjYuNzAxNTZ6IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMjUiLz48L2c+PC9nPjwvc3ZnPjwhLS1yb3RhdGlvbkNlbnRlcjozMTI6MTkxLjUwMDAwMDAwMDAwMDAzLS0+"
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/penguinmod/jwKylomask.svg":
+/*!****************************************************************!*\
+  !*** ./src/lib/libraries/extensions/penguinmod/jwKylomask.svg ***!
+  \****************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/d025ac4ee7b4c6d81085fd2f454845ea.svg";
 
 /***/ }),
 
@@ -14267,7 +14329,7 @@ const getServer = () => {
   if (server) {
     return server.replace(/\/+$/, '');
   }
-  return window.location.hostname === 'turbowarp.org' || window.location.hostname.endsWith('.turbowarp.org') || window.location.hostname === 'turbowarp.xyz' || window.location.hostname.endsWith('.turbowarp.xyz') ? "https://".concat(window.location.hostname) : 'https://trampoline.turbowarp.org';
+  return window.location.hostname === 'turbowarp.org' || window.location.hostname.endsWith('.turbowarp.org') || window.location.hostname === 'turbowarp.xyz' || window.location.hostname.endsWith('.turbowarp.xyz') ? "https://".concat(window.location.hostname) : 'https://reflect.cattymod.app';
 };
 const fromHardcoded = _ref => {
   let _ref$userID = _ref.userID,

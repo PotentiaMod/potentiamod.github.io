@@ -24483,6 +24483,7 @@ const SettingsMenu = _ref => {
     // eslint-disable-next-line react/jsx-no-bind
     ,
     onClick: () => {
+      window.onbeforeunload = null;
       window.location.href = '/settings';
       onRequestClose();
     }
@@ -39393,7 +39394,7 @@ const getServer = () => {
   } catch (e) {
     // Ignore localStorage errors.
   }
-  return 'https://trampoline.turbowarp.org';
+  return 'https://reflect.cattymod.app';
 };
 
 /**
@@ -57205,6 +57206,7 @@ const CUSTOM_DEFAULT_PROJECT_KEY = 'potentiamod:customDefaultProject';
 const DECEMBER_DEFAULT_PROJECT_ID = '1446255290';
 const OCTOBER_DEFAULT_PROJECT_ID = '1446253779';
 const APRIL_FIRST_DEFAULT_PROJECT_ID = '1446252655';
+const EASTER_DEFAULT_PROJECT_ID = '1453039998';
 const SCRATCH_PROJECTS_API = 'https://projects.scratch.mit.edu/';
 const isFileProtocol = () => {
   try {
@@ -57222,7 +57224,7 @@ const getServer = () => {
   } catch (e) {
     // Ignore localStorage errors.
   }
-  return 'https://trampoline.turbowarp.org';
+  return 'https://reflect.cattymod.app';
 };
 
 /*
@@ -57371,6 +57373,42 @@ const loadCustomDefaultProject = async function loadCustomDefaultProject(vm) {
 };
 
 /*
+ * Calculate Western Easter Sunday for a given year.
+ */
+const getEasterSunday = year => {
+  const a = year % 19;
+  const b = Math.floor(year / 100);
+  const c = year % 100;
+  const d = Math.floor(b / 4);
+  const e = b % 4;
+  const f = Math.floor((b + 8) / 25);
+  const g = Math.floor((b - f + 1) / 3);
+  const h = (19 * a + b - d - g + 15) % 30;
+  const i = Math.floor(c / 4);
+  const k = c % 4;
+  const l = (32 + 2 * e + 2 * i - h - k) % 7;
+  const m = Math.floor((a + 11 * h + 22 * l) / 451);
+  const month = Math.floor((h + l - 7 * m + 114) / 31);
+  const day = (h + l - 7 * m + 114) % 31 + 1;
+  return new Date(year, month - 1, day);
+};
+
+/*
+ * Check if a date falls within the Easter window (Good Friday to Easter Monday).
+ */
+const isEasterWeekend = date => {
+  const today = new Date(date.getFullYear(), date.getMonth(), date.getDate());
+  const easter = getEasterSunday(today.getFullYear());
+  const start = new Date(easter);
+  start.setDate(easter.getDate() - 2); // Good Friday
+
+  const end = new Date(easter);
+  end.setDate(easter.getDate() + 1); // Easter Monday
+
+  return today >= start && today <= end;
+};
+
+/*
  * Get seasonal default project.
  */
 const getSeasonalDefaultProject = () => {
@@ -57394,6 +57432,11 @@ const getSeasonalDefaultProject = () => {
   // April Fools' Day.
   if (month === 3 && day === 1) {
     return APRIL_FIRST_DEFAULT_PROJECT_ID;
+  }
+
+  // Easter weekend (Good Friday through Easter Monday).
+  if (isEasterWeekend(now)) {
+    return EASTER_DEFAULT_PROJECT_ID;
   }
   return null;
 };
@@ -57472,6 +57515,64 @@ const initializeCustomDefaultProject = async () => {
     return false;
   }
   return await loadDefaultProject(getDefaultProjectToLoad());
+};
+
+/***/ }),
+
+/***/ "./src/lib/customName.js":
+/*!*******************************!*\
+  !*** ./src/lib/customName.js ***!
+  \*******************************/
+/*! exports provided: startCustomName */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "startCustomName", function() { return startCustomName; });
+let observer = null;
+const skip = ['input', 'textarea', 'select', '[contenteditable=true]', '.blocklyEditableText', '.stage_stage-wrapper_eRRuk', '.scratch-modal-overlay', 'script', 'style', '[class^="sprite-selector-item_sprite-name"]', '[class*=" sprite-selector-item_sprite-name"]', '[class^="description_description_"]', '[class*=" description_description_"]'].join(',');
+const startCustomName = () => {
+  const customName = localStorage.getItem('potentiamod:customName');
+
+  // Don't run if no custom name is configured.
+  if (!customName) return () => {};
+  const replace = root => {
+    if (root.nodeType === 3) {
+      const parent = root.parentElement;
+      if (!parent || parent.closest(skip) || parent.closest('svg')) return;
+      root.nodeValue = root.nodeValue.replace(/PotentiaMod/gi, customName);
+      return;
+    }
+    if (root.nodeType !== 1 && root.nodeType !== 9) return;
+    if (root.nodeType === 1 && root.matches(skip)) return;
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    while (walker.nextNode()) {
+      nodes.push(walker.currentNode);
+    }
+    for (const node of nodes) {
+      const parent = node.parentElement;
+      if (parent && !parent.closest(skip) && !parent.closest('svg')) {
+        node.nodeValue = node.nodeValue.replace(/PotentiaMod/gi, customName);
+      }
+    }
+  };
+  replace(document.body);
+  observer = new MutationObserver(mutations => {
+    mutations.forEach(mutation => {
+      mutation.addedNodes.forEach(replace);
+    });
+  });
+  observer.observe(document.body, {
+    childList: true,
+    subtree: true
+  });
+  return () => {
+    if (observer) {
+      observer.disconnect();
+      observer = null;
+    }
+  };
 };
 
 /***/ }),
@@ -62220,7 +62321,7 @@ const galleryStatusItems = {
   }
 };
 if (IsSecret) {
-  const uliblockCommunityGallery = [{
+  const hiddenSecrets = [{
     name: 'UliBlock Community Gallery',
     extensionId: 'uliblock_community_gallery',
     href: 'https://123asxcqasdc.github.io/turbowarp-extensions/',
@@ -62228,8 +62329,16 @@ if (IsSecret) {
     description: '480+ extensions from 12 community galleries, including author and source information, filters, search, and offline disk caching.',
     tags: ['other'],
     featured: true
+  }, {
+    name: 'Kylomask',
+    extensionId: 'jwKylomask',
+    iconURL: __webpack_require__(/*! ../extensions/penguinmod/jwKylomask.svg */ "./src/lib/libraries/extensions/penguinmod/jwKylomask.svg"),
+    tags: ['pm'],
+    description: 'Cool blocks that should be used in every project!',
+    collaborator: 'KylomaskGamer',
+    featured: true
   }];
-  uliblockCommunityGallery.forEach(ext => {
+  hiddenSecrets.forEach(ext => {
     menuItems.push(ext);
   });
 }
@@ -62947,6 +63056,17 @@ module.exports = __webpack_require__.p + "static/assets/50d9f9d7f92866432cbc9ea4
 /***/ (function(module, exports) {
 
 module.exports = "data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHdpZHRoPSI2MTYiIGhlaWdodD0iMzg0IiB2aWV3Qm94PSIwLDAsNjE2LDM4NCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTIsNS41KSI+PGcgZGF0YS1wYXBlci1kYXRhPSJ7JnF1b3Q7aXNQYWludGluZ0xheWVyJnF1b3Q7OnRydWV9IiBmaWxsLXJ1bGU9Im5vbnplcm8iIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iMTAiIHN0cm9rZS1kYXNoYXJyYXk9IiIgc3Ryb2tlLWRhc2hvZmZzZXQ9IjAiIHN0eWxlPSJtaXgtYmxlbmQtbW9kZTogbm9ybWFsIj48cGF0aCBkPSJNLTEyLDM3OC41di0zODRoNjE2djM4NHoiIGZpbGw9IiNmZmEwMWMiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIwIi8+PHBhdGggZD0iTTQwNy43NTE3OCwxOTkuODk3MDhjMCw0OC43MzkxMyAtMzkuMjQxMzIsODguMjUgLTEwNy43NSw4OC4yNWMtNjguMDA4NjgsMCAtMTA3Ljc1LC0zOS41MTA4NyAtMTA3Ljc1LC04OC4yNWMwLC05LjE5MDg0IC0wLjIzMTIyLC0xOS4xOTU3NiAzLjAzODI3LC0yNy43NTgwN2M1LjIwNzY0LC0xMy42Mzc5OSA4LjkxMjAzLC03NC42MDAwOCAyMC40NjE3OCwtODYuNTA3OWM4Ljg2Mzg3LC05LjEzODY2IDI5Ljc5MTQsMzAuNjM4MTggNDMuOTQ5NzcsMjUuNTc0NzRjMTIuNjU3NTUsLTQuNTI2NyAyNS40NDQ2NiwtNC41NTg3NiAzOS44MDAxNywtNC41NTg3NmMxMy4wODE0OSwwIDI2LjU0NjAzLDIuMTAyNTggMzguMDMyNzIsNS45MDEwN2MxMC41MDM3OSwzLjQ3MzQ2IDM4LjkwMjM3LC0zMy43MjE1IDQ0LjI4MjQyLC0yOC4xMzYyN2MxNC42MDcxNSwxNS4xNjQyMSAxNi42NDA2LDY5LjQxMTk3IDIyLjUyNTM5LDg4Ljc4MzY1YzIuMjI3NDQsNy4zMzIzMyAzLjQwOTQ3LDE4Ljk1MDg0IDMuNDA5NDcsMjYuNzAxNTZ6IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMjUiLz48L2c+PC9nPjwvc3ZnPjwhLS1yb3RhdGlvbkNlbnRlcjozMTI6MTkxLjUwMDAwMDAwMDAwMDAzLS0+"
+
+/***/ }),
+
+/***/ "./src/lib/libraries/extensions/penguinmod/jwKylomask.svg":
+/*!****************************************************************!*\
+  !*** ./src/lib/libraries/extensions/penguinmod/jwKylomask.svg ***!
+  \****************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/d025ac4ee7b4c6d81085fd2f454845ea.svg";
 
 /***/ }),
 
@@ -77397,8 +77517,31 @@ __webpack_require__.r(__webpack_exports__);
 
 
 const PlayerOnlyInterface = props => {
+  const hasRestoredUrl = Object(react__WEBPACK_IMPORTED_MODULE_1__["useRef"])(false);
   Object(react__WEBPACK_IMPORTED_MODULE_1__["useEffect"])(() => {
     Object(_lib_customDefaultProject__WEBPACK_IMPORTED_MODULE_4__["initializeCustomDefaultProject"])();
+
+    // Restore the previous non-fullscreen URL only once per page load.
+    const previousUrl = sessionStorage.getItem('scratch-previous-mode-url') || '/';
+    const handleFullscreenChange = () => {
+      if (hasRestoredUrl.current) return;
+      const store = window.ReduxStore;
+      if (!store) return;
+      const mode = store.getState().scratchGui.mode;
+      if (!mode || mode.isFullScreen) return;
+      const targetUrl = previousUrl === '/editor' ? '/editor' : '/';
+      if (window.location.pathname !== targetUrl) {
+        window.history.replaceState(window.history.state, '', targetUrl);
+      }
+
+      // Mark as done, so this never runs again during this page load.
+      hasRestoredUrl.current = true;
+    };
+    const store = window.ReduxStore;
+    const unsubscribe = store ? store.subscribe(handleFullscreenChange) : null;
+    return () => {
+      if (unsubscribe) unsubscribe();
+    };
   }, []);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_1___default.a.createElement(_render_interface_jsx__WEBPACK_IMPORTED_MODULE_2__["default"], props);
 };
@@ -77575,11 +77718,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _lib_removeScratch_js__WEBPACK_IMPORTED_MODULE_30__ = __webpack_require__(/*! ../lib/removeScratch.js */ "./src/lib/removeScratch.js");
 /* harmony import */ var _lib_modRuntime_js__WEBPACK_IMPORTED_MODULE_31__ = __webpack_require__(/*! ../lib/modRuntime.js */ "./src/lib/modRuntime.js");
 /* harmony import */ var _components_tw_example_projects_example_projects_jsx__WEBPACK_IMPORTED_MODULE_32__ = __webpack_require__(/*! ../components/tw-example-projects/example-projects.jsx */ "./src/components/tw-example-projects/example-projects.jsx");
-/* harmony import */ var _interface_css__WEBPACK_IMPORTED_MODULE_33__ = __webpack_require__(/*! ./interface.css */ "./src/playground/interface.css");
-/* harmony import */ var _interface_css__WEBPACK_IMPORTED_MODULE_33___default = /*#__PURE__*/__webpack_require__.n(_interface_css__WEBPACK_IMPORTED_MODULE_33__);
-/* harmony import */ var sweetalert2__WEBPACK_IMPORTED_MODULE_34__ = __webpack_require__(/*! sweetalert2 */ "./node_modules/sweetalert2/dist/sweetalert2.all.js");
-/* harmony import */ var sweetalert2__WEBPACK_IMPORTED_MODULE_34___default = /*#__PURE__*/__webpack_require__.n(sweetalert2__WEBPACK_IMPORTED_MODULE_34__);
-/* harmony import */ var _components_potentia_footer_footer_jsx__WEBPACK_IMPORTED_MODULE_35__ = __webpack_require__(/*! ../components/potentia-footer/footer.jsx */ "./src/components/potentia-footer/footer.jsx");
+/* harmony import */ var _lib_customName_js__WEBPACK_IMPORTED_MODULE_33__ = __webpack_require__(/*! ../lib/customName.js */ "./src/lib/customName.js");
+/* harmony import */ var _interface_css__WEBPACK_IMPORTED_MODULE_34__ = __webpack_require__(/*! ./interface.css */ "./src/playground/interface.css");
+/* harmony import */ var _interface_css__WEBPACK_IMPORTED_MODULE_34___default = /*#__PURE__*/__webpack_require__.n(_interface_css__WEBPACK_IMPORTED_MODULE_34__);
+/* harmony import */ var sweetalert2__WEBPACK_IMPORTED_MODULE_35__ = __webpack_require__(/*! sweetalert2 */ "./node_modules/sweetalert2/dist/sweetalert2.all.js");
+/* harmony import */ var sweetalert2__WEBPACK_IMPORTED_MODULE_35___default = /*#__PURE__*/__webpack_require__.n(sweetalert2__WEBPACK_IMPORTED_MODULE_35__);
+/* harmony import */ var _components_potentia_footer_footer_jsx__WEBPACK_IMPORTED_MODULE_36__ = __webpack_require__(/*! ../components/potentia-footer/footer.jsx */ "./src/components/potentia-footer/footer.jsx");
 const _excluded = ["intl", "hasCloudVariables", "description", "isFullScreen", "isLoading", "isPlayerOnly", "isRtl", "projectId", "preferences"];
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 function _objectWithoutProperties(e, t) { if (null == e) return {}; var o, r, i = _objectWithoutPropertiesLoose(e, t); if (Object.getOwnPropertySymbols) { var n = Object.getOwnPropertySymbols(e); for (r = 0; r < n.length; r++) o = n[r], -1 === t.indexOf(o) && {}.propertyIsEnumerable.call(e, o) && (i[o] = e[o]); } return i; }
@@ -77637,6 +77781,7 @@ function _objectWithoutPropertiesLoose(r, e) { if (null == r) return {}; var t =
 
 
 
+
 //const isInvalidEmbed = window.parent !== window;
 const isEmbedded = window.parent !== window;
 const isEditor = window.location.pathname.includes('editor');
@@ -77645,7 +77790,7 @@ const urlParams = new URLSearchParams(location.search);
 const Local = String(window.location.href).startsWith("http://localhost:");
 const LiveTests = urlParams.has('livetest');
 const Secrets = urlParams.has('allpowerscombined');
-const Toast = sweetalert2__WEBPACK_IMPORTED_MODULE_34___default.a.mixin({
+const Toast = sweetalert2__WEBPACK_IMPORTED_MODULE_35___default.a.mixin({
   toast: true,
   position: 'bottom-start',
   iconColor: 'indigo',
@@ -77696,6 +77841,8 @@ class Interface extends react__WEBPACK_IMPORTED_MODULE_2___default.a.Component {
     }
   }
   componentDidMount() {
+    this.cleanupCustomName = Object(_lib_customName_js__WEBPACK_IMPORTED_MODULE_33__["startCustomName"])();
+
     // Automatically start custom mods outside embeds.
     if (!isEmbedded && !window.location.pathname.includes('/embed')) {
       Object(_lib_modRuntime_js__WEBPACK_IMPORTED_MODULE_31__["startAllMods"])().catch(error => {
@@ -77714,6 +77861,9 @@ class Interface extends react__WEBPACK_IMPORTED_MODULE_2___default.a.Component {
   componentWillUnmount() {
     if (this.cleanupScratchRemoval) {
       this.cleanupScratchRemoval();
+    }
+    if (this.cleanupCustomName) {
+      this.cleanupCustomName();
     }
   }
   handleUpdateProjectTitle(title, isDefault) {
@@ -77741,13 +77891,13 @@ class Interface extends react__WEBPACK_IMPORTED_MODULE_2___default.a.Component {
     const isHomepage = isPlayerOnly && !isFullScreen;
     const isEditor = !isPlayerOnly;
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
-      className: classnames__WEBPACK_IMPORTED_MODULE_0___default()(_interface_css__WEBPACK_IMPORTED_MODULE_33___default.a.container, {
-        [_interface_css__WEBPACK_IMPORTED_MODULE_33___default.a.playerOnly]: isHomepage,
-        [_interface_css__WEBPACK_IMPORTED_MODULE_33___default.a.editor]: isEditor
+      className: classnames__WEBPACK_IMPORTED_MODULE_0___default()(_interface_css__WEBPACK_IMPORTED_MODULE_34___default.a.container, {
+        [_interface_css__WEBPACK_IMPORTED_MODULE_34___default.a.playerOnly]: isHomepage,
+        [_interface_css__WEBPACK_IMPORTED_MODULE_34___default.a.editor]: isEditor
       }),
       dir: isRtl ? 'rtl' : 'ltr'
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_containers_tw_windchime_submitter_jsx__WEBPACK_IMPORTED_MODULE_22__["default"], null), isHomepage ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
-      className: _interface_css__WEBPACK_IMPORTED_MODULE_33___default.a.menu
+      className: _interface_css__WEBPACK_IMPORTED_MODULE_34___default.a.menu
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(WrappedMenuBar, {
       canChangeLanguage: true,
       canManageFiles: true,
@@ -77755,7 +77905,7 @@ class Interface extends react__WEBPACK_IMPORTED_MODULE_2___default.a.Component {
       enableSeeInside: true,
       onClickAddonSettings: handleClickAddonSettings
     })) : null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
-      className: _interface_css__WEBPACK_IMPORTED_MODULE_33___default.a.center,
+      className: _interface_css__WEBPACK_IMPORTED_MODULE_34___default.a.center,
       style: isPlayerOnly ? {
         // + 2 accounts for 1px border on each side of the stage
         width: "".concat(Math.max(480, props.customStageSize.width) + 2, "px")
@@ -77768,17 +77918,17 @@ class Interface extends react__WEBPACK_IMPORTED_MODULE_2___default.a.Component {
     }, props)), isHomepage ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_2___default.a.Fragment, null, Object(_lib_tw_environment_support_prober__WEBPACK_IMPORTED_MODULE_23__["isBrowserSupported"])() ? null : /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_components_browser_modal_browser_modal_jsx__WEBPACK_IMPORTED_MODULE_20__["default"], {
       isRtl: isRtl
     }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
-      className: _interface_css__WEBPACK_IMPORTED_MODULE_33___default.a.section
+      className: _interface_css__WEBPACK_IMPORTED_MODULE_34___default.a.section
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_components_tw_project_input_project_input_jsx__WEBPACK_IMPORTED_MODULE_17__["default"], null)), hasCloudVariables && projectId !== '0' && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
-      className: _interface_css__WEBPACK_IMPORTED_MODULE_33___default.a.section
+      className: _interface_css__WEBPACK_IMPORTED_MODULE_34___default.a.section
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_containers_tw_cloud_variable_badge_jsx__WEBPACK_IMPORTED_MODULE_21__["default"], null)), description.instructions || description.credits ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
-      className: _interface_css__WEBPACK_IMPORTED_MODULE_33___default.a.section
+      className: _interface_css__WEBPACK_IMPORTED_MODULE_34___default.a.section
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_components_tw_description_description_jsx__WEBPACK_IMPORTED_MODULE_19__["default"], {
       instructions: description.instructions,
       credits: description.credits,
       projectId: projectId
     })) : null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
-      className: _interface_css__WEBPACK_IMPORTED_MODULE_33___default.a.section
+      className: _interface_css__WEBPACK_IMPORTED_MODULE_34___default.a.section
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("p", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(react_intl__WEBPACK_IMPORTED_MODULE_5__["FormattedMessage"]
     // eslint-disable-next-line max-len
     , {
@@ -77824,10 +77974,10 @@ class Interface extends react__WEBPACK_IMPORTED_MODULE_2___default.a.Component {
         }, 'Scratch')
       }
     }), localStorage.getItem('potentiamod:removeScratch') !== 'true' && ', inputting a Scratch project ID or URL above or choosing either a featured or an example project below', ".")), localStorage.getItem('potentiamod:removeScratch') !== 'true' && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
-      className: _interface_css__WEBPACK_IMPORTED_MODULE_33___default.a.section
+      className: _interface_css__WEBPACK_IMPORTED_MODULE_34___default.a.section
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_components_tw_featured_projects_featured_projects_jsx__WEBPACK_IMPORTED_MODULE_18__["default"], {
       studio: localStorage.getItem("potentiamod:studioview") || "51729513"
-    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("hr", null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_components_tw_example_projects_example_projects_jsx__WEBPACK_IMPORTED_MODULE_32__["default"], null))) : null), isHomepage && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_components_potentia_footer_footer_jsx__WEBPACK_IMPORTED_MODULE_35__["default"], null));
+    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("hr", null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_components_tw_example_projects_example_projects_jsx__WEBPACK_IMPORTED_MODULE_32__["default"], null))) : null), isHomepage && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(_components_potentia_footer_footer_jsx__WEBPACK_IMPORTED_MODULE_36__["default"], null));
   }
 }
 Interface.propTypes = {
