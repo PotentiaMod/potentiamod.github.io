@@ -56351,6 +56351,9 @@ __webpack_require__.r(__webpack_exports__);
   tag: 'tw',
   intlLabel: 'TurboWarp'
 }, {
+  tag: 'pm',
+  intlLabel: 'PenguinMod'
+}, {
   tag: 'other',
   intlLabel: 'Other Scratch Mods'
 }, {
@@ -57711,7 +57714,7 @@ const menuItems = [{
   iconURL: __webpack_require__(/*! ../extensions/gaiamod/WonderBlocks.png */ "./src/lib/libraries/extensions/gaiamod/WonderBlocks.png"),
   insetIconURL: __webpack_require__(/*! ../extensions/icons/gaiamod.png */ "./src/lib/libraries/extensions/icons/gaiamod.png"),
   customInsetColor: '#2D2DD2',
-  tags: ['gm', 'preload'],
+  tags: ['gaia', 'preload'],
   description: 'Some mysterious blocks.',
   collaborator: 'GaiaWindWave90',
   featured: true,
