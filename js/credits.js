@@ -2936,6 +2936,15 @@ class MenuBar extends react__WEBPACK_IMPORTED_MODULE_7___default.a.Component {
     */
   }
 
+  // Hide Community only when explicitly disabled in PotentiaMod settings.
+  isCommunityButtonVisible() {
+    try {
+      return window.localStorage.getItem('potentiamod:communityEnabled') !== 'false';
+    } catch (e) {
+      return true;
+    }
+  }
+
   // Show Picture in Picture by default unless explicitly disabled.
   // Never show it inside an embedded editor.
   isPiPButtonVisible() {
@@ -3365,7 +3374,14 @@ class MenuBar extends react__WEBPACK_IMPORTED_MODULE_7___default.a.Component {
       ,
 
       id: "tw.menuBar.package"
-    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement(_menu_menu_jsx__WEBPACK_IMPORTED_MODULE_22__["MenuSection"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement(_menu_menu_jsx__WEBPACK_IMPORTED_MODULE_22__["MenuItem"], {
+    })), !isEmbeddedEditor && this.isCommunityButtonVisible() && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement(_menu_menu_jsx__WEBPACK_IMPORTED_MODULE_22__["MenuItem"], {
+      isRtl: this.props.isRtl,
+      onClick: () => {
+        window.open('https://scratch.mit.edu/', '_blank', 'noopener,noreferrer');
+      }
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement(lucide_react__WEBPACK_IMPORTED_MODULE_11__["Users"], {
+      size: 20
+    }), "Open Scratch")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement(_menu_menu_jsx__WEBPACK_IMPORTED_MODULE_22__["MenuSection"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement(_menu_menu_jsx__WEBPACK_IMPORTED_MODULE_22__["MenuItem"], {
       onClick: this.handleClickRestorePoints
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement(lucide_react__WEBPACK_IMPORTED_MODULE_11__["RefreshCcw"], {
       size: 20
@@ -3544,10 +3560,9 @@ class MenuBar extends react__WEBPACK_IMPORTED_MODULE_7___default.a.Component {
       projectTitle: this.props.projectTitle,
       userId: this.props.authorId,
       username: this.props.authorUsername
-    }) : null, this.props.canShare ? (this.props.isShowingProject || this.props.isUpdating) && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement("div", {
-      className: classnames__WEBPACK_IMPORTED_MODULE_0___default()(_menu_bar_css__WEBPACK_IMPORTED_MODULE_45___default.a.menuBarItem)
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement(_containers_project_watcher_jsx__WEBPACK_IMPORTED_MODULE_19__["default"], {
-      onDoneUpdating: this.props.onSeeCommunity
+    }) : null, this.props.canShare ? (this.props.isShowingProject || this.props.isUpdating) && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement(_containers_project_watcher_jsx__WEBPACK_IMPORTED_MODULE_19__["default"], {
+      onDoneUpdating: this.props.onSeeCommunity,
+      isShared: this.props.isShared
     }, waitForUpdate => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement(_share_button_jsx__WEBPACK_IMPORTED_MODULE_15__["default"], {
       className: _menu_bar_css__WEBPACK_IMPORTED_MODULE_45___default.a.menuBarButton,
       isShared: this.props.isShared
@@ -3556,7 +3571,7 @@ class MenuBar extends react__WEBPACK_IMPORTED_MODULE_7___default.a.Component {
         this.handleClickShare(waitForUpdate);
       }
       /* eslint-enable react/jsx-no-bind */
-    }))) : this.props.showComingSoon ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement("div", {
+    })) : this.props.showComingSoon ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement("div", {
       className: classnames__WEBPACK_IMPORTED_MODULE_0___default()(_menu_bar_css__WEBPACK_IMPORTED_MODULE_45___default.a.menuBarItem)
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement(MenuBarItemTooltip, {
       id: "share-button"
@@ -4312,7 +4327,7 @@ const ShareButton = _ref => {
     defaultMessage: "Uploaded!",
     id: "gui.menuBar.isShared"
   }) : /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(react_intl__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
-    defaultMessage: "Upload to Scratch",
+    defaultMessage: "Upload",
     id: "gui.menuBar.share"
   }));
 };
@@ -13310,22 +13325,22 @@ _turbowarp_nanolog__WEBPACK_IMPORTED_MODULE_0___default.a.enable();
   window.__potentiaShareInstalled = true;
   const SHARE_OPTIONS = [{
     name: 'Scratch',
-    description: 'Share your projects with the Scratch community! Connect with creators and explore amazing projects. Keep in mind that Scratch has some limitations on what your creations can do.',
+    description: 'Reach the official Scratch community. Note: Only works with standard Scratch blocks—projects using PotentiaMod or TurboWarp extensions will not load.',
     icon: 'https://cattymod.app/assets/scratch.svg',
     url: 'https://scratch.mit.edu'
   }, {
     name: 'PenguinMod',
-    description: 'Share your project with a PeguinMod community! Great for better Scratchers!',
+    description: 'Publish to PenguinMod with a better support. Note: Only supports Scratch, PenguinMod and TurboWarp extensions.',
     icon: 'https://cattymod.app/assets/penguinmod.svg',
     url: 'https://penguinmod.com/'
   }, {
     name: 'CattyMod',
-    description: 'Your creative space, your community! Share your projects, showcase your creations, and discover what others are making with CattyMod.',
+    description: 'Publish directly to the CattyMod community with full support for all CattyMod extensions, custom stage sizes, and advanced features.',
     icon: 'https://cattymod.app/assets/cattymod.svg',
     url: 'https://cattymod.app/explore'
   }, {
     name: 'TurboWarp',
-    description: 'Share your project with a temporary link! Perfect for quick previews, demos, and showing your creations to others.',
+    description: 'Generate a temporary link for quick previews and demos. Note: Supports standard Scratch and TurboWarp extensions only.',
     icon: 'https://cattymod.app/assets/turbowarp.svg',
     url: 'https://share.turbowarp.org'
   }];
@@ -13467,7 +13482,7 @@ _turbowarp_nanolog__WEBPACK_IMPORTED_MODULE_0___default.a.enable();
     (_button = button) === null || _button === void 0 ? void 0 : _button.remove();
     button = null;
   }
-  function checkEditor() {
+  function checkMenu() {
     var _button2;
     const isEditor = location.pathname === '/editor' || location.pathname === '/editor/';
     const communityEnabled = localStorage.getItem('potentiamod:communityEnabled') !== 'false';
@@ -13477,10 +13492,10 @@ _turbowarp_nanolog__WEBPACK_IMPORTED_MODULE_0___default.a.enable();
       return;
     }
     if ((_button2 = button) !== null && _button2 !== void 0 && _button2.isConnected) return;
-    const target = document.querySelector('.menu-bar_menu-bar-item_oLDa-:has(span.community-button_community-button_2Lo_g)');
+    const target = document.querySelector('.menu-bar_menu-bar-item_264qQ-:has(span.community-button_community-button_20Q0O)');
     if (!target) return;
     button = document.createElement('button');
-    button.textContent = 'Share';
+    button.textContent = 'Upload';
     Object.assign(button.style, {
       background: ORANGE,
       color: 'white',
@@ -13506,7 +13521,7 @@ _turbowarp_nanolog__WEBPACK_IMPORTED_MODULE_0___default.a.enable();
   }
 
   // Watch for editor changes
-  observer = new MutationObserver(checkEditor);
+  observer = new MutationObserver(checkMenu);
   observer.observe(document.documentElement, {
     childList: true,
     subtree: true
@@ -13520,7 +13535,7 @@ _turbowarp_nanolog__WEBPACK_IMPORTED_MODULE_0___default.a.enable();
       args[_key] = arguments[_key];
     }
     const result = originalPushState.apply(this, args);
-    checkEditor();
+    checkMenu();
     return result;
   };
   history.replaceState = function () {
@@ -13528,13 +13543,13 @@ _turbowarp_nanolog__WEBPACK_IMPORTED_MODULE_0___default.a.enable();
       args[_key2] = arguments[_key2];
     }
     const result = originalReplaceState.apply(this, args);
-    checkEditor();
+    checkMenu();
     return result;
   };
-  window.addEventListener('popstate', checkEditor);
+  window.addEventListener('popstate', checkMenu);
 
   // Initial check
-  checkEditor();
+  checkMenu();
 
   // Cleanup function
   window.potentiaShareCleanup = () => {
@@ -13544,7 +13559,7 @@ _turbowarp_nanolog__WEBPACK_IMPORTED_MODULE_0___default.a.enable();
     style.remove();
     history.pushState = originalPushState;
     history.replaceState = originalReplaceState;
-    window.removeEventListener('popstate', checkEditor);
+    window.removeEventListener('popstate', checkMenu);
     delete window.__potentiaShareInstalled;
     delete window.potentiaShareCleanup;
   };

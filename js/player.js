@@ -65,7 +65,7 @@ var GUI =
 /******/
 /******/ 	// script path function
 /******/ 	function jsonpScriptSrc(chunkId) {
-/******/ 		return __webpack_require__.p + "js/" + ({"addons":"addons","iframe-extension-worker":"iframe-extension-worker","library-backdrops":"library-backdrops","library-costumes":"library-costumes","library-sounds":"library-sounds","library-sprites":"library-sprites","pot-library-backdrops":"pot-library-backdrops","pot-library-costumes":"pot-library-costumes","pot-library-sounds":"pot-library-sounds","sb":"sb","addon-default-entry":"addon-default-entry","addon-entry-2d-color-picker":"addon-entry-2d-color-picker","addon-entry-amp-customizable-colours":"addon-entry-amp-customizable-colours","addon-entry-background":"addon-entry-background","addon-entry-better-img-uploads":"addon-entry-better-img-uploads","addon-entry-block-count":"addon-entry-block-count","addon-entry-block-palette-icons":"addon-entry-block-palette-icons","addon-entry-block-pins":"addon-entry-block-pins","addon-entry-blocks2image":"addon-entry-blocks2image","addon-entry-canvas-screenshot":"addon-entry-canvas-screenshot","addon-entry-cat-blocks":"addon-entry-cat-blocks","addon-entry-cat-blocks-extended":"addon-entry-cat-blocks-extended","addon-entry-clones":"addon-entry-clones","addon-entry-coder-style":"addon-entry-coder-style","addon-entry-columns":"addon-entry-columns","addon-entry-copy-reporter":"addon-entry-copy-reporter","addon-entry-custom-block-shape":"addon-entry-custom-block-shape","addon-entry-custom-block-text":"addon-entry-custom-block-text","addon-entry-custom-menu-bar":"addon-entry-custom-menu-bar","addon-entry-custom-zoom":"addon-entry-custom-zoom","addon-entry-daily-quote":"addon-entry-daily-quote","addon-entry-data-category-tweaks-v2":"addon-entry-data-category-tweaks-v2","addon-entry-debugger":"addon-entry-debugger","addon-entry-default-costume-editor-color":"addon-entry-default-costume-editor-color","addon-entry-disable-paste-offset":"addon-entry-disable-paste-offset","addon-entry-disable-stage-drag-select":"addon-entry-disable-stage-drag-select","addon-entry-editor-buttons-reverse-order":"addon-entry-editor-buttons-reverse-order","addon-entry-editor-colored-context-menus":"addon-entry-editor-colored-context-menus","addon-entry-editor-compact":"addon-entry-editor-compact","addon-entry-editor-extra-keys":"addon-entry-editor-extra-keys","addon-entry-editor-number-arrow-keys":"addon-entry-editor-number-arrow-keys","addon-entry-editor-sounds":"addon-entry-editor-sounds","addon-entry-editor-square-inputs":"addon-entry-editor-square-inputs","addon-entry-editor-stage-left":"addon-entry-editor-stage-left","addon-entry-editor-stepping":"addon-entry-editor-stepping","addon-entry-editor-theme3":"addon-entry-editor-theme3","addon-entry-expanded-backpack":"addon-entry-expanded-backpack","addon-entry-fullscreen":"addon-entry-fullscreen","addon-entry-gamepad":"addon-entry-gamepad","addon-entry-hide-delete-button":"addon-entry-hide-delete-button","addon-entry-hide-flyout":"addon-entry-hide-flyout","addon-entry-hide-new-variables":"addon-entry-hide-new-variables","addon-entry-hide-stage":"addon-entry-hide-stage","addon-entry-initialise-sprite-position":"addon-entry-initialise-sprite-position","addon-entry-load-extensions":"addon-entry-load-extensions","addon-entry-mediarecorder":"addon-entry-mediarecorder","addon-entry-mouse-pos":"addon-entry-mouse-pos","addon-entry-move-to-top-layer":"addon-entry-move-to-top-layer","addon-entry-no-script-bumping":"addon-entry-no-script-bumping","addon-entry-number-pad":"addon-entry-number-pad","addon-entry-paint-by-default":"addon-entry-paint-by-default","addon-entry-paint-default-smoothing":"addon-entry-paint-default-smoothing","addon-entry-paint-gradient-maker":"addon-entry-paint-gradient-maker","addon-entry-paint-snap":"addon-entry-paint-snap","addon-entry-pot-hide-logo":"addon-entry-pot-hide-logo","addon-entry-remove-curved-stage-border":"addon-entry-remove-curved-stage-border","addon-entry-remove-sprite-confirm":"addon-entry-remove-sprite-confirm","addon-entry-santa":"addon-entry-santa","addon-entry-script-snap":"addon-entry-script-snap","addon-entry-search-sprites":"addon-entry-search-sprites","addon-entry-sprite-properties":"addon-entry-sprite-properties","addon-entry-stage-camera":"addon-entry-stage-camera","addon-entry-swap-local-global":"addon-entry-swap-local-global","addon-entry-transparent-orphans":"addon-entry-transparent-orphans","addon-entry-tw-disable-cloud-variables":"addon-entry-tw-disable-cloud-variables","addon-entry-tw-disable-compiler":"addon-entry-tw-disable-compiler","addon-entry-tw-disable-vibration":"addon-entry-tw-disable-vibration","addon-entry-tw-remove-backpack":"addon-entry-tw-remove-backpack","addon-entry-tw-remove-feedback":"addon-entry-tw-remove-feedback","addon-entry-tw-straighten-comments":"addon-entry-tw-straighten-comments","addon-entry-undo-redo-buttons":"addon-entry-undo-redo-buttons","addon-entry-variable-manager":"addon-entry-variable-manager","addon-entry-vol-slider":"addon-entry-vol-slider","addon-entry-zebra-striping":"addon-entry-zebra-striping","addon-l10n-de":"addon-l10n-de","addon-l10n-es":"addon-l10n-es","addon-l10n-fi":"addon-l10n-fi","addon-l10n-fr":"addon-l10n-fr","addon-l10n-hu":"addon-l10n-hu","addon-l10n-it":"addon-l10n-it","addon-l10n-ja":"addon-l10n-ja","addon-l10n-ko":"addon-l10n-ko","addon-l10n-nl":"addon-l10n-nl","addon-l10n-pl":"addon-l10n-pl","addon-l10n-pt":"addon-l10n-pt","addon-l10n-ro":"addon-l10n-ro","addon-l10n-ru":"addon-l10n-ru","addon-l10n-sl":"addon-l10n-sl","addon-l10n-tr":"addon-l10n-tr","addon-l10n-zh-cn":"addon-l10n-zh-cn","addon-l10n-zh-tw":"addon-l10n-zh-tw"}[chunkId]||chunkId) + ".js"
+/******/ 		return __webpack_require__.p + "js/" + ({"addons":"addons","iframe-extension-worker":"iframe-extension-worker","library-backdrops":"library-backdrops","library-costumes":"library-costumes","library-sounds":"library-sounds","library-sprites":"library-sprites","pot-library-backdrops":"pot-library-backdrops","pot-library-costumes":"pot-library-costumes","pot-library-sounds":"pot-library-sounds","sb":"sb","sb3-creator":"sb3-creator","sb3-creator-c":"sb3-creator-c","sb3-creator-chost":"sb3-creator-chost","sb3-creator-python":"sb3-creator-python","sb3-creator-javascript":"sb3-creator-javascript","skulpt":"skulpt","skulpt-stdlib":"skulpt-stdlib","addon-default-entry":"addon-default-entry","addon-entry-2d-color-picker":"addon-entry-2d-color-picker","addon-entry-amp-customizable-colours":"addon-entry-amp-customizable-colours","addon-entry-background":"addon-entry-background","addon-entry-better-img-uploads":"addon-entry-better-img-uploads","addon-entry-block-count":"addon-entry-block-count","addon-entry-block-palette-icons":"addon-entry-block-palette-icons","addon-entry-block-pins":"addon-entry-block-pins","addon-entry-blocks2image":"addon-entry-blocks2image","addon-entry-canvas-screenshot":"addon-entry-canvas-screenshot","addon-entry-cat-blocks":"addon-entry-cat-blocks","addon-entry-cat-blocks-extended":"addon-entry-cat-blocks-extended","addon-entry-clones":"addon-entry-clones","addon-entry-coder-style":"addon-entry-coder-style","addon-entry-columns":"addon-entry-columns","addon-entry-copy-reporter":"addon-entry-copy-reporter","addon-entry-custom-block-shape":"addon-entry-custom-block-shape","addon-entry-custom-block-text":"addon-entry-custom-block-text","addon-entry-custom-menu-bar":"addon-entry-custom-menu-bar","addon-entry-custom-zoom":"addon-entry-custom-zoom","addon-entry-daily-quote":"addon-entry-daily-quote","addon-entry-data-category-tweaks-v2":"addon-entry-data-category-tweaks-v2","addon-entry-debugger":"addon-entry-debugger","addon-entry-default-costume-editor-color":"addon-entry-default-costume-editor-color","addon-entry-disable-paste-offset":"addon-entry-disable-paste-offset","addon-entry-disable-stage-drag-select":"addon-entry-disable-stage-drag-select","addon-entry-editor-buttons-reverse-order":"addon-entry-editor-buttons-reverse-order","addon-entry-editor-colored-context-menus":"addon-entry-editor-colored-context-menus","addon-entry-editor-compact":"addon-entry-editor-compact","addon-entry-editor-extra-keys":"addon-entry-editor-extra-keys","addon-entry-editor-number-arrow-keys":"addon-entry-editor-number-arrow-keys","addon-entry-editor-sounds":"addon-entry-editor-sounds","addon-entry-editor-square-inputs":"addon-entry-editor-square-inputs","addon-entry-editor-stage-left":"addon-entry-editor-stage-left","addon-entry-editor-stepping":"addon-entry-editor-stepping","addon-entry-editor-theme3":"addon-entry-editor-theme3","addon-entry-expanded-backpack":"addon-entry-expanded-backpack","addon-entry-fullscreen":"addon-entry-fullscreen","addon-entry-gamepad":"addon-entry-gamepad","addon-entry-hide-delete-button":"addon-entry-hide-delete-button","addon-entry-hide-flyout":"addon-entry-hide-flyout","addon-entry-hide-new-variables":"addon-entry-hide-new-variables","addon-entry-hide-stage":"addon-entry-hide-stage","addon-entry-initialise-sprite-position":"addon-entry-initialise-sprite-position","addon-entry-load-extensions":"addon-entry-load-extensions","addon-entry-mediarecorder":"addon-entry-mediarecorder","addon-entry-mouse-pos":"addon-entry-mouse-pos","addon-entry-move-to-top-layer":"addon-entry-move-to-top-layer","addon-entry-no-script-bumping":"addon-entry-no-script-bumping","addon-entry-number-pad":"addon-entry-number-pad","addon-entry-paint-by-default":"addon-entry-paint-by-default","addon-entry-paint-default-smoothing":"addon-entry-paint-default-smoothing","addon-entry-paint-gradient-maker":"addon-entry-paint-gradient-maker","addon-entry-paint-snap":"addon-entry-paint-snap","addon-entry-pot-hide-logo":"addon-entry-pot-hide-logo","addon-entry-remove-curved-stage-border":"addon-entry-remove-curved-stage-border","addon-entry-remove-sprite-confirm":"addon-entry-remove-sprite-confirm","addon-entry-santa":"addon-entry-santa","addon-entry-script-snap":"addon-entry-script-snap","addon-entry-search-sprites":"addon-entry-search-sprites","addon-entry-sprite-properties":"addon-entry-sprite-properties","addon-entry-stage-camera":"addon-entry-stage-camera","addon-entry-swap-local-global":"addon-entry-swap-local-global","addon-entry-transparent-orphans":"addon-entry-transparent-orphans","addon-entry-tw-disable-cloud-variables":"addon-entry-tw-disable-cloud-variables","addon-entry-tw-disable-compiler":"addon-entry-tw-disable-compiler","addon-entry-tw-disable-vibration":"addon-entry-tw-disable-vibration","addon-entry-tw-remove-backpack":"addon-entry-tw-remove-backpack","addon-entry-tw-remove-feedback":"addon-entry-tw-remove-feedback","addon-entry-tw-straighten-comments":"addon-entry-tw-straighten-comments","addon-entry-undo-redo-buttons":"addon-entry-undo-redo-buttons","addon-entry-variable-manager":"addon-entry-variable-manager","addon-entry-vol-slider":"addon-entry-vol-slider","addon-entry-zebra-striping":"addon-entry-zebra-striping","addon-l10n-de":"addon-l10n-de","addon-l10n-es":"addon-l10n-es","addon-l10n-fi":"addon-l10n-fi","addon-l10n-fr":"addon-l10n-fr","addon-l10n-hu":"addon-l10n-hu","addon-l10n-it":"addon-l10n-it","addon-l10n-ja":"addon-l10n-ja","addon-l10n-ko":"addon-l10n-ko","addon-l10n-nl":"addon-l10n-nl","addon-l10n-pl":"addon-l10n-pl","addon-l10n-pt":"addon-l10n-pt","addon-l10n-ro":"addon-l10n-ro","addon-l10n-ru":"addon-l10n-ru","addon-l10n-sl":"addon-l10n-sl","addon-l10n-tr":"addon-l10n-tr","addon-l10n-zh-cn":"addon-l10n-zh-cn","addon-l10n-zh-tw":"addon-l10n-zh-tw"}[chunkId]||chunkId) + ".js"
 /******/ 	}
 /******/
 /******/ 	// The require function
@@ -3786,7 +3786,7 @@ exports = module.exports = __webpack_require__(/*! ../../../node_modules/css-loa
 
 
 // module
-exports.push([module.i, "/* overridden by src/lib/themes/guiHelpers.js */\n\n/* Accent as text, links and icons. The fill colour, $looks-secondary, is too\n   dark to read on dark themes, so this is the lighter shade where it's needed\n   to reach 4.5:1. Never use it as a fill behind text. */\n\n.featured-projects_container_bte5t {\n    margin-bottom: 8px;\n}\n\n.featured-projects_opener-container_2VEwo {\n    position: absolute;\n    top: 0;\n    left: 0;\n    width: 100%;\n    height: 100%;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    cursor: pointer;\n    -webkit-user-select: none;\n       -moz-user-select: none;\n        -ms-user-select: none;\n            user-select: none;\n    opacity: 0.8;\n}\n\n.featured-projects_opener-container_2VEwo:hover {\n    opacity: 1;\n}\n\n.featured-projects_opener-content_2nRNs {\n    background-color: var(--ui-modal-background);\n    padding: 4px;\n    border: 1px solid var(--ui-black-transparent);\n    box-shadow: 0 0 8px 0 var(--shadow);\n}\n\n.featured-projects_projects_3USxm {\n    position: relative;\n    height: 155px;\n}\n\n.featured-projects_projects_3USxm.featured-projects_transition_2s3rd {\n    transition: .2s height;\n}\n\n.featured-projects_projects_3USxm.featured-projects_opened_1ALXH {\n    height: 310px;\n}\n\n.featured-projects_footer_UQGNp {\n    \n}\n", ""]);
+exports.push([module.i, "/* overridden by src/lib/themes/guiHelpers.js */\n\n/* Accent as text, links and icons. The fill colour, $looks-secondary, is too\n   dark to read on dark themes, so this is the lighter shade where it's needed\n   to reach 4.5:1. Never use it as a fill behind text. */\n\n.featured-projects_container_bte5t {\n    margin-bottom: 8px;\n}\n\n.featured-projects_opener-container_2VEwo {\n    position: absolute;\n    top: 0;\n    left: 0;\n    width: 100%;\n    height: 100%;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    cursor: pointer;\n    -webkit-user-select: none;\n       -moz-user-select: none;\n        -ms-user-select: none;\n            user-select: none;\n    opacity: 0.8;\n}\n\n.featured-projects_opener-container_2VEwo:hover {\n    opacity: 1;\n}\n\n.featured-projects_opener-content_2nRNs {\n    background-color: var(--ui-modal-background);\n    padding: 4px;\n    border: 1px solid var(--ui-black-transparent);\n    box-shadow: 0 0 8px 0 var(--shadow);\n}\n\n.featured-projects_projects_3USxm {\n    position: relative;\n    height: 155px;\n}\n\n.featured-projects_projects_3USxm.featured-projects_transition_2s3rd {\n    transition: .2s height;\n}\n\n.featured-projects_projects_3USxm.featured-projects_opened_1ALXH {\n    height: 310px;\n}\n\n.featured-projects_footer_UQGNp {\ndisplay: flex;\n    justify-content: space-between;\n    align-items: center;\n    width: 100%;\n}\n", ""]);
 
 // exports
 exports.locals = {
@@ -20105,50 +20105,52 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _containers_costume_tab_jsx__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ../../containers/costume-tab.jsx */ "./src/containers/costume-tab.jsx");
 /* harmony import */ var _containers_target_pane_jsx__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ../../containers/target-pane.jsx */ "./src/containers/target-pane.jsx");
 /* harmony import */ var _containers_sound_tab_jsx__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ../../containers/sound-tab.jsx */ "./src/containers/sound-tab.jsx");
-/* harmony import */ var _containers_stage_wrapper_jsx__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ../../containers/stage-wrapper.jsx */ "./src/containers/stage-wrapper.jsx");
-/* harmony import */ var _loader_loader_jsx__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ../loader/loader.jsx */ "./src/components/loader/loader.jsx");
-/* harmony import */ var _box_box_jsx__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! ../box/box.jsx */ "./src/components/box/box.jsx");
-/* harmony import */ var _menu_bar_menu_bar_jsx__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! ../menu-bar/menu-bar.jsx */ "./src/components/menu-bar/menu-bar.jsx");
-/* harmony import */ var _containers_costume_library_jsx__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! ../../containers/costume-library.jsx */ "./src/containers/costume-library.jsx");
-/* harmony import */ var _containers_backdrop_library_jsx__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! ../../containers/backdrop-library.jsx */ "./src/containers/backdrop-library.jsx");
-/* harmony import */ var _containers_watermark_jsx__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! ../../containers/watermark.jsx */ "./src/containers/watermark.jsx");
-/* harmony import */ var _containers_backpack_jsx__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! ../../containers/backpack.jsx */ "./src/containers/backpack.jsx");
-/* harmony import */ var _browser_modal_browser_modal_jsx__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! ../browser-modal/browser-modal.jsx */ "./src/components/browser-modal/browser-modal.jsx");
-/* harmony import */ var _containers_tips_library_jsx__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! ../../containers/tips-library.jsx */ "./src/containers/tips-library.jsx");
-/* harmony import */ var _containers_cards_jsx__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(/*! ../../containers/cards.jsx */ "./src/containers/cards.jsx");
-/* harmony import */ var _containers_alerts_jsx__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__(/*! ../../containers/alerts.jsx */ "./src/containers/alerts.jsx");
-/* harmony import */ var _containers_drag_layer_jsx__WEBPACK_IMPORTED_MODULE_26__ = __webpack_require__(/*! ../../containers/drag-layer.jsx */ "./src/containers/drag-layer.jsx");
-/* harmony import */ var _containers_connection_modal_jsx__WEBPACK_IMPORTED_MODULE_27__ = __webpack_require__(/*! ../../containers/connection-modal.jsx */ "./src/containers/connection-modal.jsx");
-/* harmony import */ var _telemetry_modal_telemetry_modal_jsx__WEBPACK_IMPORTED_MODULE_28__ = __webpack_require__(/*! ../telemetry-modal/telemetry-modal.jsx */ "./src/components/telemetry-modal/telemetry-modal.jsx");
-/* harmony import */ var _containers_tw_username_modal_jsx__WEBPACK_IMPORTED_MODULE_29__ = __webpack_require__(/*! ../../containers/tw-username-modal.jsx */ "./src/containers/tw-username-modal.jsx");
-/* harmony import */ var _containers_tw_settings_modal_jsx__WEBPACK_IMPORTED_MODULE_30__ = __webpack_require__(/*! ../../containers/tw-settings-modal.jsx */ "./src/containers/tw-settings-modal.jsx");
-/* harmony import */ var _containers_tw_security_manager_jsx__WEBPACK_IMPORTED_MODULE_31__ = __webpack_require__(/*! ../../containers/tw-security-manager.jsx */ "./src/containers/tw-security-manager.jsx");
-/* harmony import */ var _containers_tw_custom_extension_modal_jsx__WEBPACK_IMPORTED_MODULE_32__ = __webpack_require__(/*! ../../containers/tw-custom-extension-modal.jsx */ "./src/containers/tw-custom-extension-modal.jsx");
-/* harmony import */ var _containers_tw_ccw_extension_modal_jsx__WEBPACK_IMPORTED_MODULE_33__ = __webpack_require__(/*! ../../containers/tw-ccw-extension-modal.jsx */ "./src/containers/tw-ccw-extension-modal.jsx");
-/* harmony import */ var _containers_tw_extension_import_modal_jsx__WEBPACK_IMPORTED_MODULE_34__ = __webpack_require__(/*! ../../containers/tw-extension-import-modal.jsx */ "./src/containers/tw-extension-import-modal.jsx");
-/* harmony import */ var _containers_custom_accent_modal_jsx__WEBPACK_IMPORTED_MODULE_35__ = __webpack_require__(/*! ../../containers/custom-accent-modal.jsx */ "./src/containers/custom-accent-modal.jsx");
-/* harmony import */ var _containers_custom_gallery_modal_jsx__WEBPACK_IMPORTED_MODULE_36__ = __webpack_require__(/*! ../../containers/custom-gallery-modal.jsx */ "./src/containers/custom-gallery-modal.jsx");
-/* harmony import */ var _containers_extension_manager_modal_jsx__WEBPACK_IMPORTED_MODULE_37__ = __webpack_require__(/*! ../../containers/extension-manager-modal.jsx */ "./src/containers/extension-manager-modal.jsx");
-/* harmony import */ var _containers_tw_restore_point_manager_jsx__WEBPACK_IMPORTED_MODULE_38__ = __webpack_require__(/*! ../../containers/tw-restore-point-manager.jsx */ "./src/containers/tw-restore-point-manager.jsx");
-/* harmony import */ var _containers_tw_fonts_modal_jsx__WEBPACK_IMPORTED_MODULE_39__ = __webpack_require__(/*! ../../containers/tw-fonts-modal.jsx */ "./src/containers/tw-fonts-modal.jsx");
-/* harmony import */ var _containers_tw_unknown_platform_modal_jsx__WEBPACK_IMPORTED_MODULE_40__ = __webpack_require__(/*! ../../containers/tw-unknown-platform-modal.jsx */ "./src/containers/tw-unknown-platform-modal.jsx");
-/* harmony import */ var _containers_tw_invalid_project_modal_jsx__WEBPACK_IMPORTED_MODULE_41__ = __webpack_require__(/*! ../../containers/tw-invalid-project-modal.jsx */ "./src/containers/tw-invalid-project-modal.jsx");
-/* harmony import */ var _lib_layout_constants__WEBPACK_IMPORTED_MODULE_42__ = __webpack_require__(/*! ../../lib/layout-constants */ "./src/lib/layout-constants.js");
-/* harmony import */ var _lib_screen_utils__WEBPACK_IMPORTED_MODULE_43__ = __webpack_require__(/*! ../../lib/screen-utils */ "./src/lib/screen-utils.js");
-/* harmony import */ var _lib_themes__WEBPACK_IMPORTED_MODULE_44__ = __webpack_require__(/*! ../../lib/themes */ "./src/lib/themes/index.js");
-/* harmony import */ var _lib_tw_environment_support_prober__WEBPACK_IMPORTED_MODULE_45__ = __webpack_require__(/*! ../../lib/tw-environment-support-prober */ "./src/lib/tw-environment-support-prober.js");
-/* harmony import */ var _gui_css__WEBPACK_IMPORTED_MODULE_46__ = __webpack_require__(/*! ./gui.css */ "./src/components/gui/gui.css");
-/* harmony import */ var _gui_css__WEBPACK_IMPORTED_MODULE_46___default = /*#__PURE__*/__webpack_require__.n(_gui_css__WEBPACK_IMPORTED_MODULE_46__);
-/* harmony import */ var _icon_extensions_svg__WEBPACK_IMPORTED_MODULE_47__ = __webpack_require__(/*! ./icon--extensions.svg */ "./src/components/gui/icon--extensions.svg");
-/* harmony import */ var _icon_extensions_svg__WEBPACK_IMPORTED_MODULE_47___default = /*#__PURE__*/__webpack_require__.n(_icon_extensions_svg__WEBPACK_IMPORTED_MODULE_47__);
-/* harmony import */ var _lib_tw_recolor_build_icon_code_svg__WEBPACK_IMPORTED_MODULE_48__ = __webpack_require__(/*! ../../lib/tw-recolor/build!./icon--code.svg */ "./src/lib/tw-recolor/build.js!./src/components/gui/icon--code.svg");
-/* harmony import */ var _lib_tw_recolor_build_icon_costumes_svg__WEBPACK_IMPORTED_MODULE_49__ = __webpack_require__(/*! ../../lib/tw-recolor/build!./icon--costumes.svg */ "./src/lib/tw-recolor/build.js!./src/components/gui/icon--costumes.svg");
-/* harmony import */ var _lib_tw_recolor_build_icon_sounds_svg__WEBPACK_IMPORTED_MODULE_50__ = __webpack_require__(/*! ../../lib/tw-recolor/build!./icon--sounds.svg */ "./src/lib/tw-recolor/build.js!./src/components/gui/icon--sounds.svg");
-/* harmony import */ var lucide_react__WEBPACK_IMPORTED_MODULE_51__ = __webpack_require__(/*! lucide-react */ "./node_modules/lucide-react/dist/esm/lucide-react.js");
+/* harmony import */ var _tw_pseudocode_pseudocode_importer_jsx__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ../tw-pseudocode/pseudocode-importer.jsx */ "./src/components/tw-pseudocode/pseudocode-importer.jsx");
+/* harmony import */ var _containers_stage_wrapper_jsx__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ../../containers/stage-wrapper.jsx */ "./src/containers/stage-wrapper.jsx");
+/* harmony import */ var _loader_loader_jsx__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! ../loader/loader.jsx */ "./src/components/loader/loader.jsx");
+/* harmony import */ var _box_box_jsx__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! ../box/box.jsx */ "./src/components/box/box.jsx");
+/* harmony import */ var _menu_bar_menu_bar_jsx__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! ../menu-bar/menu-bar.jsx */ "./src/components/menu-bar/menu-bar.jsx");
+/* harmony import */ var _containers_costume_library_jsx__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! ../../containers/costume-library.jsx */ "./src/containers/costume-library.jsx");
+/* harmony import */ var _containers_backdrop_library_jsx__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! ../../containers/backdrop-library.jsx */ "./src/containers/backdrop-library.jsx");
+/* harmony import */ var _containers_watermark_jsx__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! ../../containers/watermark.jsx */ "./src/containers/watermark.jsx");
+/* harmony import */ var _containers_backpack_jsx__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! ../../containers/backpack.jsx */ "./src/containers/backpack.jsx");
+/* harmony import */ var _browser_modal_browser_modal_jsx__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! ../browser-modal/browser-modal.jsx */ "./src/components/browser-modal/browser-modal.jsx");
+/* harmony import */ var _containers_tips_library_jsx__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(/*! ../../containers/tips-library.jsx */ "./src/containers/tips-library.jsx");
+/* harmony import */ var _containers_cards_jsx__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__(/*! ../../containers/cards.jsx */ "./src/containers/cards.jsx");
+/* harmony import */ var _containers_alerts_jsx__WEBPACK_IMPORTED_MODULE_26__ = __webpack_require__(/*! ../../containers/alerts.jsx */ "./src/containers/alerts.jsx");
+/* harmony import */ var _containers_drag_layer_jsx__WEBPACK_IMPORTED_MODULE_27__ = __webpack_require__(/*! ../../containers/drag-layer.jsx */ "./src/containers/drag-layer.jsx");
+/* harmony import */ var _containers_connection_modal_jsx__WEBPACK_IMPORTED_MODULE_28__ = __webpack_require__(/*! ../../containers/connection-modal.jsx */ "./src/containers/connection-modal.jsx");
+/* harmony import */ var _telemetry_modal_telemetry_modal_jsx__WEBPACK_IMPORTED_MODULE_29__ = __webpack_require__(/*! ../telemetry-modal/telemetry-modal.jsx */ "./src/components/telemetry-modal/telemetry-modal.jsx");
+/* harmony import */ var _containers_tw_username_modal_jsx__WEBPACK_IMPORTED_MODULE_30__ = __webpack_require__(/*! ../../containers/tw-username-modal.jsx */ "./src/containers/tw-username-modal.jsx");
+/* harmony import */ var _containers_tw_settings_modal_jsx__WEBPACK_IMPORTED_MODULE_31__ = __webpack_require__(/*! ../../containers/tw-settings-modal.jsx */ "./src/containers/tw-settings-modal.jsx");
+/* harmony import */ var _containers_tw_security_manager_jsx__WEBPACK_IMPORTED_MODULE_32__ = __webpack_require__(/*! ../../containers/tw-security-manager.jsx */ "./src/containers/tw-security-manager.jsx");
+/* harmony import */ var _containers_tw_custom_extension_modal_jsx__WEBPACK_IMPORTED_MODULE_33__ = __webpack_require__(/*! ../../containers/tw-custom-extension-modal.jsx */ "./src/containers/tw-custom-extension-modal.jsx");
+/* harmony import */ var _containers_tw_ccw_extension_modal_jsx__WEBPACK_IMPORTED_MODULE_34__ = __webpack_require__(/*! ../../containers/tw-ccw-extension-modal.jsx */ "./src/containers/tw-ccw-extension-modal.jsx");
+/* harmony import */ var _containers_tw_extension_import_modal_jsx__WEBPACK_IMPORTED_MODULE_35__ = __webpack_require__(/*! ../../containers/tw-extension-import-modal.jsx */ "./src/containers/tw-extension-import-modal.jsx");
+/* harmony import */ var _containers_custom_accent_modal_jsx__WEBPACK_IMPORTED_MODULE_36__ = __webpack_require__(/*! ../../containers/custom-accent-modal.jsx */ "./src/containers/custom-accent-modal.jsx");
+/* harmony import */ var _containers_custom_gallery_modal_jsx__WEBPACK_IMPORTED_MODULE_37__ = __webpack_require__(/*! ../../containers/custom-gallery-modal.jsx */ "./src/containers/custom-gallery-modal.jsx");
+/* harmony import */ var _containers_extension_manager_modal_jsx__WEBPACK_IMPORTED_MODULE_38__ = __webpack_require__(/*! ../../containers/extension-manager-modal.jsx */ "./src/containers/extension-manager-modal.jsx");
+/* harmony import */ var _containers_tw_restore_point_manager_jsx__WEBPACK_IMPORTED_MODULE_39__ = __webpack_require__(/*! ../../containers/tw-restore-point-manager.jsx */ "./src/containers/tw-restore-point-manager.jsx");
+/* harmony import */ var _containers_tw_fonts_modal_jsx__WEBPACK_IMPORTED_MODULE_40__ = __webpack_require__(/*! ../../containers/tw-fonts-modal.jsx */ "./src/containers/tw-fonts-modal.jsx");
+/* harmony import */ var _containers_tw_unknown_platform_modal_jsx__WEBPACK_IMPORTED_MODULE_41__ = __webpack_require__(/*! ../../containers/tw-unknown-platform-modal.jsx */ "./src/containers/tw-unknown-platform-modal.jsx");
+/* harmony import */ var _containers_tw_invalid_project_modal_jsx__WEBPACK_IMPORTED_MODULE_42__ = __webpack_require__(/*! ../../containers/tw-invalid-project-modal.jsx */ "./src/containers/tw-invalid-project-modal.jsx");
+/* harmony import */ var _lib_layout_constants__WEBPACK_IMPORTED_MODULE_43__ = __webpack_require__(/*! ../../lib/layout-constants */ "./src/lib/layout-constants.js");
+/* harmony import */ var _lib_screen_utils__WEBPACK_IMPORTED_MODULE_44__ = __webpack_require__(/*! ../../lib/screen-utils */ "./src/lib/screen-utils.js");
+/* harmony import */ var _lib_themes__WEBPACK_IMPORTED_MODULE_45__ = __webpack_require__(/*! ../../lib/themes */ "./src/lib/themes/index.js");
+/* harmony import */ var _lib_tw_environment_support_prober__WEBPACK_IMPORTED_MODULE_46__ = __webpack_require__(/*! ../../lib/tw-environment-support-prober */ "./src/lib/tw-environment-support-prober.js");
+/* harmony import */ var _gui_css__WEBPACK_IMPORTED_MODULE_47__ = __webpack_require__(/*! ./gui.css */ "./src/components/gui/gui.css");
+/* harmony import */ var _gui_css__WEBPACK_IMPORTED_MODULE_47___default = /*#__PURE__*/__webpack_require__.n(_gui_css__WEBPACK_IMPORTED_MODULE_47__);
+/* harmony import */ var _icon_extensions_svg__WEBPACK_IMPORTED_MODULE_48__ = __webpack_require__(/*! ./icon--extensions.svg */ "./src/components/gui/icon--extensions.svg");
+/* harmony import */ var _icon_extensions_svg__WEBPACK_IMPORTED_MODULE_48___default = /*#__PURE__*/__webpack_require__.n(_icon_extensions_svg__WEBPACK_IMPORTED_MODULE_48__);
+/* harmony import */ var _lib_tw_recolor_build_icon_code_svg__WEBPACK_IMPORTED_MODULE_49__ = __webpack_require__(/*! ../../lib/tw-recolor/build!./icon--code.svg */ "./src/lib/tw-recolor/build.js!./src/components/gui/icon--code.svg");
+/* harmony import */ var _lib_tw_recolor_build_icon_costumes_svg__WEBPACK_IMPORTED_MODULE_50__ = __webpack_require__(/*! ../../lib/tw-recolor/build!./icon--costumes.svg */ "./src/lib/tw-recolor/build.js!./src/components/gui/icon--costumes.svg");
+/* harmony import */ var _lib_tw_recolor_build_icon_sounds_svg__WEBPACK_IMPORTED_MODULE_51__ = __webpack_require__(/*! ../../lib/tw-recolor/build!./icon--sounds.svg */ "./src/lib/tw-recolor/build.js!./src/components/gui/icon--sounds.svg");
+/* harmony import */ var lucide_react__WEBPACK_IMPORTED_MODULE_52__ = __webpack_require__(/*! lucide-react */ "./node_modules/lucide-react/dist/esm/lucide-react.js");
 const _excluded = ["accountNavOpen", "activeTabIndex", "alertsVisible", "authorId", "authorThumbnailUrl", "authorUsername", "basePath", "backdropLibraryVisible", "backpackHost", "backpackVisible", "blocksId", "blocksTabVisible", "cardsVisible", "canChangeLanguage", "canChangeTheme", "canCreateNew", "canEditTitle", "canManageFiles", "canRemix", "canSave", "canCreateCopy", "canShare", "canUseCloud", "children", "connectionModalVisible", "costumeLibraryVisible", "costumesTabVisible", "customStageSize", "enableCommunity", "homePageVisible", "intl", "isCreating", "isEmbedded", "isFullScreen", "isPlayerOnly", "isRtl", "isShared", "isWindowFullScreen", "isTelemetryEnabled", "isTotallyNormal", "isSecret", "loading", "logo", "renderLogin", "onClickAbout", "onClickAccountNav", "onCloseAccountNav", "onClickAddonSettings", "onClickDesktopSettings", "onClickNewWindow", "onClickPackager", "onLogOut", "onOpenRegistration", "onToggleLoginOpen", "onActivateCostumesTab", "onActivateSoundsTab", "onActivateTab", "onClickLogo", "onExtensionButtonClick", "onOpenCustomExtensionModal", "onOpenCCWExtensionModal", "onOpenExtensionImportMethodModal", "onOpenCustomGalleryModal", "onProjectTelemetryEvent", "onRequestCloseBackdropLibrary", "onRequestCloseCostumeLibrary", "onRequestCloseTelemetryModal", "onSeeCommunity", "onShare", "onShowPrivacyPolicy", "onStartSelectingFileUpload", "onTelemetryModalCancel", "onTelemetryModalOptIn", "onTelemetryModalOptOut", "preferences", "securityManager", "showComingSoon", "showOpenFilePicker", "showSaveFilePicker", "soundsTabVisible", "stageSizeMode", "targetIsStage", "telemetryModalVisible", "theme", "tipsLibraryVisible", "usernameModalVisible", "settingsModalVisible", "customExtensionModalVisible", "ccwExtensionModalVisible", "extensionImportMethodModalVisible", "customGalleryModalVisible", "customAccentModalVisible", "extensionManagerModalVisible", "fontsModalVisible", "unknownPlatformModalVisible", "invalidProjectModalVisible", "vm"];
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 function _objectWithoutProperties(e, t) { if (null == e) return {}; var o, r, i = _objectWithoutPropertiesLoose(e, t); if (Object.getOwnPropertySymbols) { var n = Object.getOwnPropertySymbols(e); for (r = 0; r < n.length; r++) o = n[r], -1 === t.indexOf(o) && {}.propertyIsEnumerable.call(e, o) && (i[o] = e[o]); } return i; }
 function _objectWithoutPropertiesLoose(r, e) { if (null == r) return {}; var t = {}; for (var n in r) if ({}.hasOwnProperty.call(r, n)) { if (-1 !== e.indexOf(n)) continue; t[n] = r[n]; } return t; }
+
 
 
 
@@ -20319,7 +20321,7 @@ const GUIComponent = props => {
     vm = _omit.vm,
     componentProps = _objectWithoutProperties(_omit, _excluded);
   if (children) {
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_box_box_jsx__WEBPACK_IMPORTED_MODULE_16__["default"], componentProps, children);
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_box_box_jsx__WEBPACK_IMPORTED_MODULE_17__["default"], componentProps, children);
   }
   const homeVisible = !props.preferences['hide-homepage'];
   const backpackVisible = (_backpackVisible !== null && _backpackVisible !== void 0 ? _backpackVisible : true) && !props.preferences['hide-backpack'];
@@ -20338,45 +20340,45 @@ const GUIComponent = props => {
   // Shows a logo by default unless explicitly disabled.
   const logoVisible = !props.preferences['hide-logo'];
   const tabClassNames = {
-    tabs: _gui_css__WEBPACK_IMPORTED_MODULE_46___default.a.tabs,
-    tab: classnames__WEBPACK_IMPORTED_MODULE_0___default()(react_tabs_style_react_tabs_css__WEBPACK_IMPORTED_MODULE_8___default.a.reactTabsTab, _gui_css__WEBPACK_IMPORTED_MODULE_46___default.a.tab),
-    tabList: classnames__WEBPACK_IMPORTED_MODULE_0___default()(react_tabs_style_react_tabs_css__WEBPACK_IMPORTED_MODULE_8___default.a.reactTabsTabList, _gui_css__WEBPACK_IMPORTED_MODULE_46___default.a.tabList),
-    tabPanel: classnames__WEBPACK_IMPORTED_MODULE_0___default()(react_tabs_style_react_tabs_css__WEBPACK_IMPORTED_MODULE_8___default.a.reactTabsTabPanel, _gui_css__WEBPACK_IMPORTED_MODULE_46___default.a.tabPanel),
-    tabPanelSelected: classnames__WEBPACK_IMPORTED_MODULE_0___default()(react_tabs_style_react_tabs_css__WEBPACK_IMPORTED_MODULE_8___default.a.reactTabsTabPanelSelected, _gui_css__WEBPACK_IMPORTED_MODULE_46___default.a.isSelected),
-    tabSelected: classnames__WEBPACK_IMPORTED_MODULE_0___default()(react_tabs_style_react_tabs_css__WEBPACK_IMPORTED_MODULE_8___default.a.reactTabsTabSelected, _gui_css__WEBPACK_IMPORTED_MODULE_46___default.a.isSelected)
+    tabs: _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.tabs,
+    tab: classnames__WEBPACK_IMPORTED_MODULE_0___default()(react_tabs_style_react_tabs_css__WEBPACK_IMPORTED_MODULE_8___default.a.reactTabsTab, _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.tab),
+    tabList: classnames__WEBPACK_IMPORTED_MODULE_0___default()(react_tabs_style_react_tabs_css__WEBPACK_IMPORTED_MODULE_8___default.a.reactTabsTabList, _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.tabList),
+    tabPanel: classnames__WEBPACK_IMPORTED_MODULE_0___default()(react_tabs_style_react_tabs_css__WEBPACK_IMPORTED_MODULE_8___default.a.reactTabsTabPanel, _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.tabPanel),
+    tabPanelSelected: classnames__WEBPACK_IMPORTED_MODULE_0___default()(react_tabs_style_react_tabs_css__WEBPACK_IMPORTED_MODULE_8___default.a.reactTabsTabPanelSelected, _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.isSelected),
+    tabSelected: classnames__WEBPACK_IMPORTED_MODULE_0___default()(react_tabs_style_react_tabs_css__WEBPACK_IMPORTED_MODULE_8___default.a.reactTabsTabSelected, _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.isSelected)
   };
-  const unconstrainedWidth = _lib_layout_constants__WEBPACK_IMPORTED_MODULE_42__["UNCONSTRAINED_NON_STAGE_WIDTH"] + _lib_layout_constants__WEBPACK_IMPORTED_MODULE_42__["FIXED_WIDTH"] + Math.max(0, customStageSize.width - _lib_layout_constants__WEBPACK_IMPORTED_MODULE_42__["FIXED_WIDTH"]);
+  const unconstrainedWidth = _lib_layout_constants__WEBPACK_IMPORTED_MODULE_43__["UNCONSTRAINED_NON_STAGE_WIDTH"] + _lib_layout_constants__WEBPACK_IMPORTED_MODULE_43__["FIXED_WIDTH"] + Math.max(0, customStageSize.width - _lib_layout_constants__WEBPACK_IMPORTED_MODULE_43__["FIXED_WIDTH"]);
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(react_responsive__WEBPACK_IMPORTED_MODULE_6___default.a, {
     minWidth: unconstrainedWidth
   }, isUnconstrained => {
-    const stageSize = Object(_lib_screen_utils__WEBPACK_IMPORTED_MODULE_43__["resolveStageSize"])(stageSizeMode, isUnconstrained);
-    const alwaysEnabledModals = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_3___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_tw_security_manager_jsx__WEBPACK_IMPORTED_MODULE_31__["default"], {
+    const stageSize = Object(_lib_screen_utils__WEBPACK_IMPORTED_MODULE_44__["resolveStageSize"])(stageSizeMode, isUnconstrained);
+    const alwaysEnabledModals = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_3___default.a.Fragment, null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_tw_security_manager_jsx__WEBPACK_IMPORTED_MODULE_32__["default"], {
       securityManager: securityManager
-    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_tw_restore_point_manager_jsx__WEBPACK_IMPORTED_MODULE_38__["default"], null), usernameModalVisible && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_tw_username_modal_jsx__WEBPACK_IMPORTED_MODULE_29__["default"], null), settingsModalVisible && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_tw_settings_modal_jsx__WEBPACK_IMPORTED_MODULE_30__["default"], null), customExtensionModalVisible && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_tw_custom_extension_modal_jsx__WEBPACK_IMPORTED_MODULE_32__["default"], null), ccwExtensionModalVisible && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_tw_ccw_extension_modal_jsx__WEBPACK_IMPORTED_MODULE_33__["default"], null), extensionImportMethodModalVisible && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_tw_extension_import_modal_jsx__WEBPACK_IMPORTED_MODULE_34__["default"], null), customGalleryModalVisible && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_custom_gallery_modal_jsx__WEBPACK_IMPORTED_MODULE_36__["default"], null), customAccentModalVisible && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_custom_accent_modal_jsx__WEBPACK_IMPORTED_MODULE_35__["default"], null), extensionManagerModalVisible && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_extension_manager_modal_jsx__WEBPACK_IMPORTED_MODULE_37__["default"], null), fontsModalVisible && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_tw_fonts_modal_jsx__WEBPACK_IMPORTED_MODULE_39__["default"], null), unknownPlatformModalVisible && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_tw_unknown_platform_modal_jsx__WEBPACK_IMPORTED_MODULE_40__["default"], null), invalidProjectModalVisible && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_tw_invalid_project_modal_jsx__WEBPACK_IMPORTED_MODULE_41__["default"], null));
+    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_tw_restore_point_manager_jsx__WEBPACK_IMPORTED_MODULE_39__["default"], null), usernameModalVisible && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_tw_username_modal_jsx__WEBPACK_IMPORTED_MODULE_30__["default"], null), settingsModalVisible && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_tw_settings_modal_jsx__WEBPACK_IMPORTED_MODULE_31__["default"], null), customExtensionModalVisible && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_tw_custom_extension_modal_jsx__WEBPACK_IMPORTED_MODULE_33__["default"], null), ccwExtensionModalVisible && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_tw_ccw_extension_modal_jsx__WEBPACK_IMPORTED_MODULE_34__["default"], null), extensionImportMethodModalVisible && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_tw_extension_import_modal_jsx__WEBPACK_IMPORTED_MODULE_35__["default"], null), customGalleryModalVisible && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_custom_gallery_modal_jsx__WEBPACK_IMPORTED_MODULE_37__["default"], null), customAccentModalVisible && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_custom_accent_modal_jsx__WEBPACK_IMPORTED_MODULE_36__["default"], null), extensionManagerModalVisible && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_extension_manager_modal_jsx__WEBPACK_IMPORTED_MODULE_38__["default"], null), fontsModalVisible && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_tw_fonts_modal_jsx__WEBPACK_IMPORTED_MODULE_40__["default"], null), unknownPlatformModalVisible && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_tw_unknown_platform_modal_jsx__WEBPACK_IMPORTED_MODULE_41__["default"], null), invalidProjectModalVisible && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_tw_invalid_project_modal_jsx__WEBPACK_IMPORTED_MODULE_42__["default"], null));
     return isPlayerOnly ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(react__WEBPACK_IMPORTED_MODULE_3___default.a.Fragment, null, isWindowFullScreen ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement("div", {
-      className: _gui_css__WEBPACK_IMPORTED_MODULE_46___default.a.fullscreenBackground,
+      className: _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.fullscreenBackground,
       style: {
         backgroundColor: fullscreenBackgroundColor
       }
-    }) : null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_stage_wrapper_jsx__WEBPACK_IMPORTED_MODULE_14__["default"], {
+    }) : null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_stage_wrapper_jsx__WEBPACK_IMPORTED_MODULE_15__["default"], {
       isFullScreen: isFullScreen,
       isEmbedded: isEmbedded,
-      isRendererSupported: Object(_lib_tw_environment_support_prober__WEBPACK_IMPORTED_MODULE_45__["isRendererSupported"])(),
+      isRendererSupported: Object(_lib_tw_environment_support_prober__WEBPACK_IMPORTED_MODULE_46__["isRendererSupported"])(),
       isRtl: isRtl,
       loading: loading,
-      stageSize: _lib_layout_constants__WEBPACK_IMPORTED_MODULE_42__["STAGE_SIZE_MODES"].full,
+      stageSize: _lib_layout_constants__WEBPACK_IMPORTED_MODULE_43__["STAGE_SIZE_MODES"].full,
       vm: vm,
       preferences: props.preferences
-    }, alertsVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_alerts_jsx__WEBPACK_IMPORTED_MODULE_25__["default"], {
-      className: _gui_css__WEBPACK_IMPORTED_MODULE_46___default.a.alertsContainer
-    }) : null), alwaysEnabledModals) : /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_box_box_jsx__WEBPACK_IMPORTED_MODULE_16__["default"], _extends({
-      className: _gui_css__WEBPACK_IMPORTED_MODULE_46___default.a.pageWrapper,
+    }, alertsVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_alerts_jsx__WEBPACK_IMPORTED_MODULE_26__["default"], {
+      className: _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.alertsContainer
+    }) : null), alwaysEnabledModals) : /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_box_box_jsx__WEBPACK_IMPORTED_MODULE_17__["default"], _extends({
+      className: _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.pageWrapper,
       dir: isRtl ? 'rtl' : 'ltr',
       style: {
         minWidth: 1024 + Math.max(0, customStageSize.width - 640),
         minHeight: 640 + Math.max(0, customStageSize.height - 360)
       }
-    }, componentProps), alwaysEnabledModals, telemetryModalVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_telemetry_modal_telemetry_modal_jsx__WEBPACK_IMPORTED_MODULE_28__["default"], {
+    }, componentProps), alwaysEnabledModals, telemetryModalVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_telemetry_modal_telemetry_modal_jsx__WEBPACK_IMPORTED_MODULE_29__["default"], {
       isRtl: isRtl,
       isTelemetryEnabled: isTelemetryEnabled,
       onCancel: onTelemetryModalCancel,
@@ -20384,25 +20386,25 @@ const GUIComponent = props => {
       onOptOut: onTelemetryModalOptOut,
       onRequestClose: onRequestCloseTelemetryModal,
       onShowPrivacyPolicy: onShowPrivacyPolicy
-    }) : null, loading ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_loader_loader_jsx__WEBPACK_IMPORTED_MODULE_15__["default"], {
+    }) : null, loading ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_loader_loader_jsx__WEBPACK_IMPORTED_MODULE_16__["default"], {
       isFullScreen: true
-    }) : null, isCreating ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_loader_loader_jsx__WEBPACK_IMPORTED_MODULE_15__["default"], {
+    }) : null, isCreating ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_loader_loader_jsx__WEBPACK_IMPORTED_MODULE_16__["default"], {
       isFullScreen: true,
       messageId: "gui.loader.creating"
-    }) : null, Object(_lib_tw_environment_support_prober__WEBPACK_IMPORTED_MODULE_45__["isBrowserSupported"])() ? null : /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_browser_modal_browser_modal_jsx__WEBPACK_IMPORTED_MODULE_22__["default"], {
+    }) : null, Object(_lib_tw_environment_support_prober__WEBPACK_IMPORTED_MODULE_46__["isBrowserSupported"])() ? null : /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_browser_modal_browser_modal_jsx__WEBPACK_IMPORTED_MODULE_23__["default"], {
       isRtl: isRtl,
       onClickDesktopSettings: onClickDesktopSettings
-    }), tipsLibraryVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_tips_library_jsx__WEBPACK_IMPORTED_MODULE_23__["default"], null) : null, cardsVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_cards_jsx__WEBPACK_IMPORTED_MODULE_24__["default"], null) : null, alertsVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_alerts_jsx__WEBPACK_IMPORTED_MODULE_25__["default"], {
-      className: _gui_css__WEBPACK_IMPORTED_MODULE_46___default.a.alertsContainer
-    }) : null, connectionModalVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_connection_modal_jsx__WEBPACK_IMPORTED_MODULE_27__["default"], {
+    }), tipsLibraryVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_tips_library_jsx__WEBPACK_IMPORTED_MODULE_24__["default"], null) : null, cardsVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_cards_jsx__WEBPACK_IMPORTED_MODULE_25__["default"], null) : null, alertsVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_alerts_jsx__WEBPACK_IMPORTED_MODULE_26__["default"], {
+      className: _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.alertsContainer
+    }) : null, connectionModalVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_connection_modal_jsx__WEBPACK_IMPORTED_MODULE_28__["default"], {
       vm: vm
-    }) : null, costumeLibraryVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_costume_library_jsx__WEBPACK_IMPORTED_MODULE_18__["default"], {
+    }) : null, costumeLibraryVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_costume_library_jsx__WEBPACK_IMPORTED_MODULE_19__["default"], {
       vm: vm,
       onRequestClose: onRequestCloseCostumeLibrary
-    }) : null, backdropLibraryVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_backdrop_library_jsx__WEBPACK_IMPORTED_MODULE_19__["default"], {
+    }) : null, backdropLibraryVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_backdrop_library_jsx__WEBPACK_IMPORTED_MODULE_20__["default"], {
       vm: vm,
       onRequestClose: onRequestCloseBackdropLibrary
-    }) : null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_menu_bar_menu_bar_jsx__WEBPACK_IMPORTED_MODULE_17__["default"], {
+    }) : null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_menu_bar_menu_bar_jsx__WEBPACK_IMPORTED_MODULE_18__["default"], {
       accountNavOpen: accountNavOpen,
       authorId: authorId,
       authorThumbnailUrl: authorThumbnailUrl,
@@ -20416,7 +20418,7 @@ const GUIComponent = props => {
       canRemix: canRemix,
       canSave: canSave,
       canShare: canShare,
-      className: _gui_css__WEBPACK_IMPORTED_MODULE_46___default.a.menuBarPosition,
+      className: _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.menuBarPosition,
       enableCommunity: enableCommunity,
       homeVisible: homeVisible,
       pipButtonVisible: pipButtonVisible,
@@ -20446,12 +20448,12 @@ const GUIComponent = props => {
       onShare: onShare,
       onStartSelectingFileUpload: onStartSelectingFileUpload,
       onToggleLoginOpen: onToggleLoginOpen
-    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_box_box_jsx__WEBPACK_IMPORTED_MODULE_16__["default"], {
-      className: _gui_css__WEBPACK_IMPORTED_MODULE_46___default.a.bodyWrapper
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_box_box_jsx__WEBPACK_IMPORTED_MODULE_16__["default"], {
-      className: _gui_css__WEBPACK_IMPORTED_MODULE_46___default.a.flexWrapper
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_box_box_jsx__WEBPACK_IMPORTED_MODULE_16__["default"], {
-      className: _gui_css__WEBPACK_IMPORTED_MODULE_46___default.a.editorWrapper
+    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_box_box_jsx__WEBPACK_IMPORTED_MODULE_17__["default"], {
+      className: _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.bodyWrapper
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_box_box_jsx__WEBPACK_IMPORTED_MODULE_17__["default"], {
+      className: _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.flexWrapper
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_box_box_jsx__WEBPACK_IMPORTED_MODULE_17__["default"], {
+      className: _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.editorWrapper
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(react_tabs__WEBPACK_IMPORTED_MODULE_7__["Tabs"], {
       forceRenderTabPanel: true,
       className: tabClassNames.tabs,
@@ -20463,28 +20465,37 @@ const GUIComponent = props => {
       className: tabClassNames.tabList
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(react_tabs__WEBPACK_IMPORTED_MODULE_7__["Tab"], {
       className: tabClassNames.tab
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(lucide_react__WEBPACK_IMPORTED_MODULE_51__["Blocks"], {
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(lucide_react__WEBPACK_IMPORTED_MODULE_52__["Blocks"], {
       size: 20,
       strokeWidth: 2,
-      className: _gui_css__WEBPACK_IMPORTED_MODULE_46___default.a.tabIcon
+      className: _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.tabIcon
     }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement("span", null, "Scripts")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(react_tabs__WEBPACK_IMPORTED_MODULE_7__["Tab"], {
       className: tabClassNames.tab,
       onClick: onActivateCostumesTab
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(lucide_react__WEBPACK_IMPORTED_MODULE_51__["PaintbrushVertical"], {
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(lucide_react__WEBPACK_IMPORTED_MODULE_52__["PaintbrushVertical"], {
       size: 20,
       strokeWidth: 2,
-      className: _gui_css__WEBPACK_IMPORTED_MODULE_46___default.a.tabIcon
+      className: _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.tabIcon
     }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement("span", null, "Assets")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(react_tabs__WEBPACK_IMPORTED_MODULE_7__["Tab"], {
       className: tabClassNames.tab,
       onClick: onActivateSoundsTab
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(lucide_react__WEBPACK_IMPORTED_MODULE_51__["Volume2"], {
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(lucide_react__WEBPACK_IMPORTED_MODULE_52__["Volume2"], {
       size: 20,
       strokeWidth: 2,
-      className: _gui_css__WEBPACK_IMPORTED_MODULE_46___default.a.tabIcon
-    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement("span", null, "Audio"))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(react_tabs__WEBPACK_IMPORTED_MODULE_7__["TabPanel"], {
+      className: _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.tabIcon
+    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement("span", null, "Audio")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(react_tabs__WEBPACK_IMPORTED_MODULE_7__["Tab"], {
+      className: tabClassNames.tab
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(lucide_react__WEBPACK_IMPORTED_MODULE_52__["Code"], {
+      size: 20,
+      strokeWidth: 2,
+      className: _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.tabIcon
+    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(react_intl__WEBPACK_IMPORTED_MODULE_4__["FormattedMessage"], {
+      defaultMessage: "Code",
+      id: "gui.gui.pseudocodeTab"
+    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(react_tabs__WEBPACK_IMPORTED_MODULE_7__["TabPanel"], {
       className: tabClassNames.tabPanel
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_box_box_jsx__WEBPACK_IMPORTED_MODULE_16__["default"], {
-      className: _gui_css__WEBPACK_IMPORTED_MODULE_46___default.a.blocksWrapper
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_box_box_jsx__WEBPACK_IMPORTED_MODULE_17__["default"], {
+      className: _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.blocksWrapper
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_blocks_jsx__WEBPACK_IMPORTED_MODULE_10__["default"], {
       key: "".concat(blocksId, "/").concat(theme.id),
       canUseCloud: canUseCloud,
@@ -20501,19 +20512,19 @@ const GUIComponent = props => {
       theme: theme,
       vm: vm,
       preferences: props.preferences
-    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_box_box_jsx__WEBPACK_IMPORTED_MODULE_16__["default"], {
-      className: _gui_css__WEBPACK_IMPORTED_MODULE_46___default.a.extensionButtonContainer
+    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_box_box_jsx__WEBPACK_IMPORTED_MODULE_17__["default"], {
+      className: _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.extensionButtonContainer
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement("button", {
-      className: _gui_css__WEBPACK_IMPORTED_MODULE_46___default.a.extensionButton,
+      className: _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.extensionButton,
       title: intl.formatMessage(messages.addExtension),
       onClick: onExtensionButtonClick
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement("img", {
-      className: _gui_css__WEBPACK_IMPORTED_MODULE_46___default.a.extensionButtonIcon,
+      className: _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.extensionButtonIcon,
       draggable: false,
-      src: _icon_extensions_svg__WEBPACK_IMPORTED_MODULE_47___default.a
-    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_box_box_jsx__WEBPACK_IMPORTED_MODULE_16__["default"], {
-      className: _gui_css__WEBPACK_IMPORTED_MODULE_46___default.a.watermark
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_watermark_jsx__WEBPACK_IMPORTED_MODULE_20__["default"], null))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(react_tabs__WEBPACK_IMPORTED_MODULE_7__["TabPanel"], {
+      src: _icon_extensions_svg__WEBPACK_IMPORTED_MODULE_48___default.a
+    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_box_box_jsx__WEBPACK_IMPORTED_MODULE_17__["default"], {
+      className: _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.watermark
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_watermark_jsx__WEBPACK_IMPORTED_MODULE_21__["default"], null))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(react_tabs__WEBPACK_IMPORTED_MODULE_7__["TabPanel"], {
       className: tabClassNames.tabPanel
     }, costumesTabVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_costume_tab_jsx__WEBPACK_IMPORTED_MODULE_11__["default"], {
       vm: vm
@@ -20522,24 +20533,26 @@ const GUIComponent = props => {
     }, soundsTabVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_sound_tab_jsx__WEBPACK_IMPORTED_MODULE_13__["default"], {
       vm: vm,
       preferences: props.preferences
-    }) : null)), backpackVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_backpack_jsx__WEBPACK_IMPORTED_MODULE_21__["default"], {
+    }) : null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(react_tabs__WEBPACK_IMPORTED_MODULE_7__["TabPanel"], {
+      className: tabClassNames.tabPanel
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_tw_pseudocode_pseudocode_importer_jsx__WEBPACK_IMPORTED_MODULE_14__["default"], null))), backpackVisible ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_backpack_jsx__WEBPACK_IMPORTED_MODULE_22__["default"], {
       host: backpackHost,
       preferences: props.preferences
-    }) : null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_box_box_jsx__WEBPACK_IMPORTED_MODULE_16__["default"], {
-      className: classnames__WEBPACK_IMPORTED_MODULE_0___default()(_gui_css__WEBPACK_IMPORTED_MODULE_46___default.a.stageAndTargetWrapper, _gui_css__WEBPACK_IMPORTED_MODULE_46___default.a[stageSize])
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_stage_wrapper_jsx__WEBPACK_IMPORTED_MODULE_14__["default"], {
+    }) : null), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_box_box_jsx__WEBPACK_IMPORTED_MODULE_17__["default"], {
+      className: classnames__WEBPACK_IMPORTED_MODULE_0___default()(_gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.stageAndTargetWrapper, _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a[stageSize])
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_stage_wrapper_jsx__WEBPACK_IMPORTED_MODULE_15__["default"], {
       isFullScreen: isFullScreen,
-      isRendererSupported: Object(_lib_tw_environment_support_prober__WEBPACK_IMPORTED_MODULE_45__["isRendererSupported"])(),
+      isRendererSupported: Object(_lib_tw_environment_support_prober__WEBPACK_IMPORTED_MODULE_46__["isRendererSupported"])(),
       isRtl: isRtl,
       stageSize: stageSize,
       vm: vm
-    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_box_box_jsx__WEBPACK_IMPORTED_MODULE_16__["default"], {
-      className: _gui_css__WEBPACK_IMPORTED_MODULE_46___default.a.targetWrapper
+    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_box_box_jsx__WEBPACK_IMPORTED_MODULE_17__["default"], {
+      className: _gui_css__WEBPACK_IMPORTED_MODULE_47___default.a.targetWrapper
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_target_pane_jsx__WEBPACK_IMPORTED_MODULE_12__["default"], {
       stageSize: stageSize,
       vm: vm,
       preferences: props.preferences
-    }))))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_drag_layer_jsx__WEBPACK_IMPORTED_MODULE_26__["default"], null));
+    }))))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(_containers_drag_layer_jsx__WEBPACK_IMPORTED_MODULE_27__["default"], null));
   });
 };
 GUIComponent.propTypes = {
@@ -20623,10 +20636,10 @@ GUIComponent.propTypes = {
   showOpenFilePicker: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.func,
   showSaveFilePicker: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.func,
   soundsTabVisible: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.bool,
-  stageSizeMode: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.oneOf(Object.keys(_lib_layout_constants__WEBPACK_IMPORTED_MODULE_42__["STAGE_SIZE_MODES"])),
+  stageSizeMode: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.oneOf(Object.keys(_lib_layout_constants__WEBPACK_IMPORTED_MODULE_43__["STAGE_SIZE_MODES"])),
   targetIsStage: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.bool,
   telemetryModalVisible: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.bool,
-  theme: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.instanceOf(_lib_themes__WEBPACK_IMPORTED_MODULE_44__["Theme"]),
+  theme: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.instanceOf(_lib_themes__WEBPACK_IMPORTED_MODULE_45__["Theme"]),
   tipsLibraryVisible: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.bool,
   usernameModalVisible: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.bool,
   settingsModalVisible: prop_types__WEBPACK_IMPORTED_MODULE_2___default.a.bool,
@@ -20663,7 +20676,7 @@ GUIComponent.defaultProps = {
   isSecret: false,
   loading: false,
   showComingSoon: false,
-  stageSizeMode: _lib_layout_constants__WEBPACK_IMPORTED_MODULE_42__["STAGE_SIZE_MODES"].large
+  stageSizeMode: _lib_layout_constants__WEBPACK_IMPORTED_MODULE_43__["STAGE_SIZE_MODES"].large
 };
 const mapStateToProps = state => ({
   customStageSize: state.scratchGui.customStageSize,
@@ -23223,6 +23236,15 @@ class MenuBar extends react__WEBPACK_IMPORTED_MODULE_7___default.a.Component {
     */
   }
 
+  // Hide Community only when explicitly disabled in PotentiaMod settings.
+  isCommunityButtonVisible() {
+    try {
+      return window.localStorage.getItem('potentiamod:communityEnabled') !== 'false';
+    } catch (e) {
+      return true;
+    }
+  }
+
   // Show Picture in Picture by default unless explicitly disabled.
   // Never show it inside an embedded editor.
   isPiPButtonVisible() {
@@ -23652,7 +23674,14 @@ class MenuBar extends react__WEBPACK_IMPORTED_MODULE_7___default.a.Component {
       ,
 
       id: "tw.menuBar.package"
-    }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement(_menu_menu_jsx__WEBPACK_IMPORTED_MODULE_22__["MenuSection"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement(_menu_menu_jsx__WEBPACK_IMPORTED_MODULE_22__["MenuItem"], {
+    })), !isEmbeddedEditor && this.isCommunityButtonVisible() && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement(_menu_menu_jsx__WEBPACK_IMPORTED_MODULE_22__["MenuItem"], {
+      isRtl: this.props.isRtl,
+      onClick: () => {
+        window.open('https://scratch.mit.edu/', '_blank', 'noopener,noreferrer');
+      }
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement(lucide_react__WEBPACK_IMPORTED_MODULE_11__["Users"], {
+      size: 20
+    }), "Open Scratch")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement(_menu_menu_jsx__WEBPACK_IMPORTED_MODULE_22__["MenuSection"], null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement(_menu_menu_jsx__WEBPACK_IMPORTED_MODULE_22__["MenuItem"], {
       onClick: this.handleClickRestorePoints
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement(lucide_react__WEBPACK_IMPORTED_MODULE_11__["RefreshCcw"], {
       size: 20
@@ -23831,10 +23860,9 @@ class MenuBar extends react__WEBPACK_IMPORTED_MODULE_7___default.a.Component {
       projectTitle: this.props.projectTitle,
       userId: this.props.authorId,
       username: this.props.authorUsername
-    }) : null, this.props.canShare ? (this.props.isShowingProject || this.props.isUpdating) && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement("div", {
-      className: classnames__WEBPACK_IMPORTED_MODULE_0___default()(_menu_bar_css__WEBPACK_IMPORTED_MODULE_45___default.a.menuBarItem)
-    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement(_containers_project_watcher_jsx__WEBPACK_IMPORTED_MODULE_19__["default"], {
-      onDoneUpdating: this.props.onSeeCommunity
+    }) : null, this.props.canShare ? (this.props.isShowingProject || this.props.isUpdating) && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement(_containers_project_watcher_jsx__WEBPACK_IMPORTED_MODULE_19__["default"], {
+      onDoneUpdating: this.props.onSeeCommunity,
+      isShared: this.props.isShared
     }, waitForUpdate => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement(_share_button_jsx__WEBPACK_IMPORTED_MODULE_15__["default"], {
       className: _menu_bar_css__WEBPACK_IMPORTED_MODULE_45___default.a.menuBarButton,
       isShared: this.props.isShared
@@ -23843,7 +23871,7 @@ class MenuBar extends react__WEBPACK_IMPORTED_MODULE_7___default.a.Component {
         this.handleClickShare(waitForUpdate);
       }
       /* eslint-enable react/jsx-no-bind */
-    }))) : this.props.showComingSoon ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement("div", {
+    })) : this.props.showComingSoon ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement("div", {
       className: classnames__WEBPACK_IMPORTED_MODULE_0___default()(_menu_bar_css__WEBPACK_IMPORTED_MODULE_45___default.a.menuBarItem)
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_7___default.a.createElement(MenuBarItemTooltip, {
       id: "share-button"
@@ -24599,7 +24627,7 @@ const ShareButton = _ref => {
     defaultMessage: "Uploaded!",
     id: "gui.menuBar.isShared"
   }) : /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(react_intl__WEBPACK_IMPORTED_MODULE_1__["FormattedMessage"], {
-    defaultMessage: "Upload to Scratch",
+    defaultMessage: "Upload",
     id: "gui.menuBar.share"
   }));
 };
@@ -35063,6 +35091,7 @@ class FeaturedProjects extends react__WEBPACK_IMPORTED_MODULE_2___default.a.Comp
   }
   render() {
     const opened = this.state.opened;
+    const communityEnabled = typeof localStorage !== 'undefined' && localStorage.getItem('potentiamod:communityEnabled') !== 'false';
     return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
       className: _featured_projects_css__WEBPACK_IMPORTED_MODULE_6___default.a.container
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
@@ -35083,7 +35112,13 @@ class FeaturedProjects extends react__WEBPACK_IMPORTED_MODULE_2___default.a.Comp
       defaultMessage: "Click to view featured projects.",
       id: "tw.viewFeaturedProjects"
     })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("div", {
-      className: _featured_projects_css__WEBPACK_IMPORTED_MODULE_6___default.a.footer
+      className: _featured_projects_css__WEBPACK_IMPORTED_MODULE_6___default.a.footer,
+      style: {
+        display: 'flex',
+        justifyContent: 'space-between',
+        alignItems: 'center',
+        width: '100%'
+      }
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("a", {
       target: "_blank",
       rel: "noopener noreferrer",
@@ -35091,7 +35126,11 @@ class FeaturedProjects extends react__WEBPACK_IMPORTED_MODULE_2___default.a.Comp
     }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement(react_intl__WEBPACK_IMPORTED_MODULE_3__["FormattedMessage"], {
       defaultMessage: "View studio on Scratch.",
       id: "tw.featuredProjectsStudio"
-    }))));
+    })), communityEnabled && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_2___default.a.createElement("a", {
+      target: "_blank",
+      rel: "noopener noreferrer",
+      href: "https://scratch.mit.edu/"
+    }, "Open Scratch")));
   }
 }
 FeaturedProjects.propTypes = {
@@ -36805,6 +36844,1227 @@ ProjectLoadError.propTypes = {
   isFullScreen: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.bool
 };
 
+
+/***/ }),
+
+/***/ "./src/components/tw-pseudocode/potentia.svg":
+/*!***************************************************!*\
+  !*** ./src/components/tw-pseudocode/potentia.svg ***!
+  \***************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "static/assets/b9f7508f904463ac8d35fe232c381c5d.svg";
+
+/***/ }),
+
+/***/ "./src/components/tw-pseudocode/pseudocode-importer.jsx":
+/*!**************************************************************!*\
+  !*** ./src/components/tw-pseudocode/pseudocode-importer.jsx ***!
+  \**************************************************************/
+/*! exports provided: default */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
+/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! prop-types */ "./node_modules/prop-types/index.js");
+/* harmony import */ var prop_types__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(prop_types__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */ var react_redux__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! react-redux */ "./node_modules/react-redux/es/index.js");
+/* harmony import */ var _lib_sb3_creator_examples_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../../lib/sb3-creator-examples.js */ "./src/lib/sb3-creator-examples.js");
+/* harmony import */ var _potentia_svg__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./potentia.svg */ "./src/components/tw-pseudocode/potentia.svg");
+/* harmony import */ var _potentia_svg__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_potentia_svg__WEBPACK_IMPORTED_MODULE_4__);
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
+function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
+function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t.return && (u = t.return(), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
+
+
+
+
+
+
+/**
+ * "Pseudocode" editor tab: the full SB3 Creator tool inside the editor.
+ *  - load a built-in example
+ *  - a collapsible syntax reference
+ *  - upload SVGs and bake them in as sprite costumes
+ *  - compile pseudocode into blocks and load it into the running VM
+ *  - "From blocks": decompile the running project back into pseudocode (two-way)
+ */
+
+// Grouped catalogue of built-in examples (mirrors the standalone app).
+const GROUPS = [{
+  label: 'Games',
+  items: [['snake', '🐍 Snake'], ['snake_pro', '🐍 Snake (growing tail)'], ['breakout', '🧱 Breakout'], ['pong_2p', '🏓 Pong (2 players)'], ['pong_ai', '🤖 Pong (vs AI)'], ['tetris', '🟦 Tetris'], ['sokoban', '📦 Sokoban'], ['bomberman', '💣 Bomberman'], ['invaders', '👾 Space Invaders'], ['flappy', '🐤 Flappy'], ['tictactoe', '⭕ Tic-Tac-Toe (2 players)'], ['tictactoe_ai', '⭕ Tic-Tac-Toe (vs AI)'], ['g2048', '🔢 2048'], ['maze', '👻 Maze Chase'], ['connect4', '🔴 Connect Four (vs AI)'], ['minesweeper', '💥 Minesweeper']]
+}, {
+  label: 'Demos',
+  items: [['game', '🎯 Complete Game'], ['art', '🎨 Digital Art'], ['physics', '⚡ Physics Demo'], ['animation', '🎞️ Animation & Sound'], ['educational', '📚 Educational Tool']]
+}, {
+  label: 'Language basics',
+  items: [['motion', 'Motion'], ['looks', 'Looks'], ['sound', 'Sound'], ['pen', 'Pen'], ['sensing', 'Sensing'], ['control', 'Control'], ['operators', 'Operators']]
+}, {
+  label: 'Extensions',
+  items: [['planetemaths', '🧮 Planète Maths'], ['arrays', '📐 Arrays & Vectors']]
+},
+// The examples for the C target; everything above is a Scratch program.
+{
+  label: 'Hardware (STC12 / 8051)',
+  items: [['stc_blink', '💡 Blink two LEDs'], ['stc_button', '🔘 Button'], ['stc_potentiometer', '🎛️ Potentiometer (ADC)'], ['stc_two_scripts', '⏱️ Two scripts at once'], ['stc_pwm_fade', '🌗 PWM fade']]
+}];
+const SYNTAX = [['Structure', ['SPRITE Name:', 'STAGE:', 'GLOBAL score / LOCAL hp', 'LIST inventory', 'SHAPE rect 16 90 / circle 18', 'SHAPE polygon 20 0 40 40 0 40 #f53', 'COSTUME walk2 / BACKDROP night', 'SOUND jump 660', '# comment']], ['Events (hats)', ['WHEN flag clicked:', 'WHEN space key pressed:', 'WHEN sprite clicked:', 'WHEN I receive "go":', 'WHEN I start as a clone:']], ['Control', ['FOREVER:', 'REPEAT 10:', 'REPEAT UNTIL x > 5:', 'IF cond THEN: / ELSE:', 'wait until cond', 'stop all / stop this script']], ['Clones & broadcasts', ['create clone of myself', 'create clone of Bullet', 'delete this clone', 'broadcast "go"', 'broadcast "go" and wait']], ['Motion & Looks', ['move 10 steps', 'go to x: 0 y: 0', 'glide 1 secs to x: 50 y: 0', 'point towards mouse-pointer', 'set size to 80 / set ghost effect to 50']], ['Data & lists', ['set score to 0', 'change score by 1', 'add 5 to nums', 'delete all of nums', 'replace item 1 of nums with 9']], ['Expressions', ['(a + b) * c, 7 mod 3', 'pick random 1 to 10', 'round x, sqrt of x', '"Score: " join score', 'x position, size, timer, answer']], ['Conditions', ['a > b, a <= b, a = b', 'cond and cond / or / not cond', 'touching Sprite / touching color #ff0000', 'key space pressed? / mouse down?', 'nums contains 3']], ['Custom blocks', ['DEFINE draw box (col) (row):', 'DEFINE FAST render: (warp)', '<flag> = boolean parameter', 'call: draw box 3 4', 'params in body: go to x: col y: row']], ['Planète Maths (extension)', ['factorial of 5', 'sum of digits of 123', 'min of a and b / max of a and b', '2 to the power of 8', 'pi, euler', 'x is multiple of 3']], ['Arrays & Vectors (extension)', ['new array "v" = [1,2,3]  (0-based)', 'new array "v" = range 1 to 5', 'push x to array "v" / set item i of array "v" to x', 'item i of array "v" / sum of array "v"', 'largest / smallest / length / mean of array "v"', 'array "v" contains x / array "v" as text']], ['Sensing & more', ['x position of Player', 'current year, day of week', 'distance to mouse-pointer', 'set drag mode draggable', 'play note 60 for 0.5 beats, set tempo to 120']]];
+const LANG_LABEL = {
+  pseudocode: 'Pseudocode',
+  python: 'Python',
+  javascript: 'JavaScript',
+  c: 'C'
+};
+
+// Languages you can compile back INTO blocks. C joined them once cToPseudocode landed:
+// it reads both our own emitted C (which carries an `@bw` marker header, so the round-trip
+// is exact) and hand-written firmware (pins from `#define LED1 P1_0`, polarity from the
+// `LED_ON 0` idiom - every inference reported as a warning, never guessed silently).
+// The one thing it will not do is invert the cooperative-scheduler form; it says so.
+const TWO_WAY = new Set(['pseudocode', 'python', 'javascript', 'c']);
+
+// What the Python / JavaScript front-ends actually support (shown as the reference
+// when those tabs are active, so you know what round-trips to blocks).
+const SUPPORTED = {
+  python: [['Structure', ['def when_flag_clicked():', 'def do_myblock(a, b):', 'x = 0 / xs = []  (module state)', 'when_flag_clicked()  (run)']], ['Control', ['if / elif / else:', 'while cond:  →  repeat until', 'while True:  →  forever', 'for _ in range(n):', 'return  →  stop this script']], ['Statements', ['x = expr  /  x += expr', 'print(x)  →  say', 'x = input(p)  →  ask', 'xs.append/insert/clear', 'del xs[i-1]  /  xs[i-1] = v']], ['Expressions', ['+ - * / %,  a == b → =', 'and / or / not', '_eq(a, b) (loose =)', 'random.randint(a, b)', 'len(x), math.floor(x), str()/int()']]],
+  javascript: [['Structure', ['function when_flag_clicked() {}', 'function do_myblock(a, b) {}', 'let x = 0;  let xs = [];', 'when_flag_clicked();  // run']], ['Control', ['if / else', 'while (cond)  →  repeat until', 'while (true)  →  forever', 'for (let i=0; i<n; i++)', 'return;  →  stop this script']], ['Statements', ['x = expr;  /  x += expr;', 'console.log(x)  →  say', 'prompt(p)  →  ask', 'xs.push/splice, xs.length', 'xs[i-1] = v']], ['Expressions', ['+ - * / %,  === → =', '&& / || / !', '_eq(a, b), _rand(a, b)', 'String()/Number()', 'Math.floor(x), arr[i-1]']]],
+  // The STC12 / 8051 target. Written in the pseudocode tab; the C tab shows the result.
+  c: [['Declare (pseudocode tab)', ['DEVICE STC12C5A60S2', 'CLOCK 11059200  /  CLOCK 12 MHz', 'PIN led = P1.0 OUTPUT ACTIVE LOW', 'PIN pot = P1.3 ANALOG   (ADC n is on P1.n)', 'PIN btn = P3.2 INPUT']], ['Pins', ['turn on led / turn off led', 'set led high / set led low', 'toggle led', 'read pot   (reporter or condition)']], ['Control', ['WHEN flag clicked:  \u2192 one script, or', 'several \u2192 cooperative tasks', 'FOREVER / REPEAT n / REPEAT UNTIL', 'IF \u2026 THEN / ELSE', 'wait n seconds, wait until, stop']], ['Notes', ['Timer 0 at FOSC/12 \u2014 never a cycle-counted delay', 'ACTIVE LOW: \u201cturn on\u201d writes a 0', 'variables are 16-bit ints', 'motion/looks/sound \u2192 /* comments */', 'chips: stc12c5a60s2 \u00b7 stc12c5a16s2 \u00b7 stc89c52(rc) \u00b7 stc15f2k60s2']]]
+};
+
+// Web Worker bodies for the sandboxed (non-interactive) runner. They run off the
+// main thread so a runaway/`forever` loop can be `terminate()`d on a timeout instead
+// of freezing the tab. Neither has a real `prompt`/`input` — interactive programs take
+// the main-thread path instead. Kept as plain-ES5 strings so they need no transpile.
+const JS_WORKER = ['self.onmessage = function (e) {', '  var log = function () {', '    var a = Array.prototype.slice.call(arguments);', '    self.postMessage({type: "out", text: a.map(function (x) {', '      return typeof x === "string" ? x : JSON.stringify(x);', '    }).join(" ") + "\\n"});', '  };', '  var console = {log: log, error: log, warn: log, info: log};', '  var prompt = function () { return ""; };', '  try {', '    (new Function("console", "prompt", e.data.code))(console, prompt);', '    self.postMessage({type: "done"});', '  } catch (err) { self.postMessage({type: "error", text: String(err && err.message || err)}); }', '};'].join('\n');
+
+// Appended after the injected Skulpt sources to form the Python worker.
+const PY_WORKER = ['self.onmessage = function (e) {', '  Sk.configure({', '    output: function (t) { self.postMessage({type: "out", text: t}); },', '    read: function (f) {', '      if (Sk.builtinFiles && Sk.builtinFiles.files[f]) return Sk.builtinFiles.files[f];', '      throw new Error("module " + f + " not found");', '    },', '    inputfun: function () { return ""; },', '    inputfunTakesPrompt: true,', '    __future__: Sk.python3', '  });', '  Sk.misceval.asyncToPromise(function () {', '    return Sk.importMainWithBody("<brickwright>", false, e.data.code, true);', '  }).then(function () { self.postMessage({type: "done"}); })', '    .catch(function (err) { self.postMessage({type: "error", text: String(err && err.message || err)}); });', '};'].join('\n');
+
+// ---- Lightweight syntax highlighter (dependency-free, CSP-safe) ------------------
+// A textarea can't render coloured text, so the editor is an overlay: a highlighted
+// <pre> sits behind a transparent <textarea> whose caret stays visible. This function
+// turns source into safe HTML for that <pre>. It's deliberately regex-simple —
+// strings, comments, numbers and a per-language keyword set — not a full lexer.
+const KEYWORDS = {
+  python: /^(def|if|elif|else|while|for|in|return|pass|and|or|not|True|False|None|import|from|as|global|range|del|break|continue|lambda|with|try|except|is)$/,
+  javascript: /^(function|if|else|while|for|of|in|return|let|const|var|true|false|null|undefined|new|typeof|do|switch|case|break|continue|try|catch|throw|class|this|void)$/,
+  pseudocode: /^(set|change|say|think|ask|wait|move|turn|go|glide|point|broadcast|create|delete|stop|add|insert|replace|call|play|hide|show|switch|next|when|and|or|not|of|to|by|until|contains|mod|join|item|pick|random|round|sqrt|length|clone|myself)$/i,
+  // C, plus SDCC's 8051 extras and the SFR names generateC actually writes.
+  c: /^(if|else|while|for|do|switch|case|default|break|continue|return|goto|static|const|volatile|unsigned|signed|int|char|long|short|void|sizeof|struct|typedef|enum|__interrupt|__at|sfr|sbit|bit|include|define)$/
+};
+const PSEUDO_CAPS = /^(SPRITE|STAGE|GLOBAL|LOCAL|LIST|SHAPE|COSTUME|BACKDROP|SOUND|WHEN|DEFINE|IF|THEN|ELSE|FOREVER|REPEAT|UNTIL|FAST)$/;
+function escHtml(s) {
+  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+function highlight(code, lang) {
+  // C is mostly /* … */ (that is what generateC emits) but `//` is legal too.
+  const commentPat = lang === 'c' ? '\\/\\*[\\s\\S]*?\\*\\/|\\/\\/[^\\n]*' : lang === 'javascript' ? '\\/\\/[^\\n]*' : '#[^\\n]*';
+  const re = new RegExp("(".concat(commentPat, ")|(\"(?:\\\\.|[^\"\\\\])*\"|'(?:\\\\.|[^'\\\\])*')|(\\b\\d+(?:\\.\\d+)?\\b)|([A-Za-z_][A-Za-z0-9_]*)"), 'g');
+  const kw = KEYWORDS[lang] || KEYWORDS.pseudocode;
+  let out = '',
+    last = 0,
+    m;
+  const wrap = (color, text, extra) => "<span style=\"color:".concat(color).concat(extra || '', "\">").concat(escHtml(text), "</span>");
+  while (m = re.exec(code)) {
+    out += escHtml(code.slice(last, m.index));
+    last = re.lastIndex;
+    const _m = m,
+      _m2 = _slicedToArray(_m, 5),
+      comment = _m2[1],
+      str = _m2[2],
+      num = _m2[3],
+      word = _m2[4];
+    if (comment !== undefined) out += wrap('#6a737d', comment, ';font-style:italic');else if (str !== undefined) out += wrap('#22863a', str);else if (num !== undefined) out += wrap('#005cc5', num);else if (word !== undefined) {
+      if (lang === 'pseudocode' && PSEUDO_CAPS.test(word)) out += wrap('#6f42c1', word, ';font-weight:600');else if (kw.test(word)) out += wrap('#d73a49', word);else out += escHtml(word);
+    }
+  }
+  out += escHtml(code.slice(last));
+  return out;
+}
+
+// Overlaid highlighted editor. Shares exact metrics between the <pre> and <textarea>
+// so the coloured layer lines up with the caret; scroll is mirrored on input/scroll.
+class CodeEditor extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Component {
+  constructor(props) {
+    super(props);
+    this.pre = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createRef();
+    this.ta = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createRef();
+    this.sync = this.sync.bind(this);
+    this.onKeyDown = this.onKeyDown.bind(this);
+  }
+  sync() {
+    const pre = this.pre.current,
+      ta = this.ta.current;
+    if (pre && ta) {
+      pre.scrollTop = ta.scrollTop;
+      pre.scrollLeft = ta.scrollLeft;
+    }
+  }
+  onKeyDown(e) {
+    if (e.key !== 'Tab' || this.props.readOnly) return;
+    e.preventDefault();
+    const ta = e.target;
+    const s = ta.selectionStart,
+      en = ta.selectionEnd,
+      val = ta.value;
+    const next = val.slice(0, s) + '  ' + val.slice(en);
+    this.props.onChange({
+      target: {
+        value: next
+      }
+    });
+    requestAnimationFrame(() => {
+      ta.selectionStart = ta.selectionEnd = s + 2;
+    });
+  }
+  render() {
+    const _this$props = this.props,
+      value = _this$props.value,
+      onChange = _this$props.onChange,
+      readOnly = _this$props.readOnly,
+      lang = _this$props.lang,
+      placeholder = _this$props.placeholder;
+    const shared = {
+      margin: 0,
+      boxSizing: 'border-box',
+      fontFamily: 'ui-monospace,SFMono-Regular,Menlo,monospace',
+      fontSize: 13,
+      lineHeight: '1.5',
+      padding: 12,
+      border: '1px solid #cbd5e1',
+      borderRadius: 8,
+      whiteSpace: 'pre-wrap',
+      wordBreak: 'break-word',
+      overflowWrap: 'break-word',
+      tabSize: 2,
+      letterSpacing: 'normal'
+    };
+    const html = value ? highlight(value, lang) + '<br/>' : "<span style=\"color:#94a3b8\">".concat(escHtml(placeholder || ''), "</span>");
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+      style: {
+        position: 'relative',
+        flex: 1,
+        minHeight: 240,
+        width: '100%'
+      }
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("pre", {
+      ref: this.pre,
+      "aria-hidden": "true",
+      dangerouslySetInnerHTML: {
+        __html: html
+      },
+      style: _objectSpread(_objectSpread({}, shared), {}, {
+        position: 'absolute',
+        top: 0,
+        left: 0,
+        right: 0,
+        bottom: 0,
+        overflow: 'auto',
+        background: readOnly ? '#f8fafc' : '#fff',
+        color: '#24292e',
+        pointerEvents: 'none',
+        borderColor: readOnly ? '#e2e8f0' : '#cbd5e1'
+      })
+    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("textarea", {
+      ref: this.ta,
+      value: value,
+      onChange: onChange,
+      onScroll: this.sync,
+      onKeyDown: this.onKeyDown,
+      spellCheck: false,
+      readOnly: readOnly,
+      style: _objectSpread(_objectSpread({}, shared), {}, {
+        position: 'absolute',
+        top: 0,
+        left: 0,
+        right: 0,
+        bottom: 0,
+        resize: 'none',
+        overflow: 'auto',
+        background: 'transparent',
+        color: 'transparent',
+        caretColor: '#24292e',
+        WebkitTextFillColor: 'transparent',
+        borderColor: 'transparent'
+      })
+    }));
+  }
+}
+CodeEditor.propTypes = {
+  value: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string,
+  onChange: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.func,
+  readOnly: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.bool,
+  lang: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string,
+  placeholder: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.string
+};
+class PseudocodeImporter extends react__WEBPACK_IMPORTED_MODULE_0___default.a.Component {
+  constructor(props) {
+    super(props);
+    // One buffer per language tab. Editing the active tab clears the others so
+    // switching tabs always re-derives them from the latest edit — you can never
+    // end up with (say) pseudocode sitting in the Python tab.
+    this.state = {
+      lang: 'pseudocode',
+      buffers: {
+        pseudocode: '',
+        python: '',
+        javascript: '',
+        c: ''
+      },
+      uploads: [],
+      status: '',
+      busy: false,
+      showRef: false,
+      showInfo: false,
+      showArt: false,
+      output: null,
+      running: false,
+      // Hardware-extension codegen options (see reference/runtime-drivers.md): the emitted
+      // driver (shim / remote / on-brick), plus async/await and event-hat switches.
+      driverMode: 'shim',
+      asyncMode: false,
+      eventsMode: false,
+      // Include `#`/`//` comments (from native block comments) in Python/JS. Default on.
+      commentsMode: true
+    };
+    this.handleFiles = this.handleFiles.bind(this);
+    this.compile = this.compile.bind(this);
+    this.fromBlocks = this.fromBlocks.bind(this);
+    this.loadExample = this.loadExample.bind(this);
+    this.run = this.run.bind(this);
+    this.switchTab = this.switchTab.bind(this);
+  }
+  activeCode() {
+    return this.state.buffers[this.state.lang];
+  }
+  setActiveCode(text) {
+    this.setState(s => ({
+      buffers: {
+        pseudocode: '',
+        python: '',
+        javascript: '',
+        c: '',
+        [s.lang]: text
+      }
+    }));
+  }
+
+  // Lazily import the compiler module.
+  async lib() {
+    return await __webpack_require__.e(/*! import() | sb3-creator */ "sb3-creator").then(__webpack_require__.bind(null, /*! ../../lib/sb3-creator.js */ "./src/lib/sb3-creator.js"));
+  }
+
+  // Convert one language's source to another by going through blocks:
+  // source → pseudocode → parse() → project → generate(to). Returns {code} or {error}.
+  // Two kinds of C arrive here and they need different readers. Host C is what
+  // generateC now emits for a Scratch project -- machine written, carrying its
+  // own structure, and marked with @bw-program. Everything else is 8051 C,
+  // possibly hand written, which sb3-creator-c.js infers pins from. Guessing
+  // wrong means reading a sprite program as firmware, so the marker decides.
+  async readC(text) {
+    if (/@bw-program/.test(text)) {
+      const host = (await __webpack_require__.e(/*! import() | sb3-creator-chost */ "sb3-creator-chost").then(__webpack_require__.bind(null, /*! ../../lib/sb3-creator-chost.js */ "./src/lib/sb3-creator-chost.js"))).default;
+      return {
+        pseudocode: host(text),
+        warnings: []
+      };
+    }
+    const device = (await __webpack_require__.e(/*! import() | sb3-creator-c */ "sb3-creator-c").then(__webpack_require__.bind(null, /*! ../../lib/sb3-creator-c.js */ "./src/lib/sb3-creator-c.js"))).default;
+    return device(text);
+  }
+  async deriveBuffer(src, from, to) {
+    try {
+      const SB3 = (await this.lib()).default;
+      let pseudo = src;
+      if (from === 'c') pseudo = (await this.readC(src)).pseudocode;else if (from === 'python') pseudo = (await __webpack_require__.e(/*! import() | sb3-creator-python */ "sb3-creator-python").then(__webpack_require__.bind(null, /*! ../../lib/sb3-creator-python.js */ "./src/lib/sb3-creator-python.js"))).default(src).pseudocode;else if (from === 'javascript') pseudo = (await Promise.all(/*! import() | sb3-creator-javascript */[__webpack_require__.e("sb3-creator-python"), __webpack_require__.e("sb3-creator-javascript")]).then(__webpack_require__.bind(null, /*! ../../lib/sb3-creator-javascript.js */ "./src/lib/sb3-creator-javascript.js"))).default(src).pseudocode;
+      const creator = new SB3();
+      creator.parse(pseudo);
+      const proj = creator.project;
+      let code;
+      if (to === 'pseudocode') code = new SB3().decompile(proj);else if (to === 'python') code = new SB3().generatePython(proj, this.genOpts());else if (to === 'c') code = new SB3().generateC(proj, this.genOpts());else code = new SB3().generateJavaScript(proj, this.genOpts());
+      return {
+        code
+      };
+    } catch (e) {
+      return {
+        error: e.message
+      };
+    }
+  }
+
+  // Switch language tab. If the target buffer is empty, derive it from the active
+  // buffer so the tab shows the same project in the new language.
+  switchTab(to) {
+    const from = this.state.lang;
+    if (to === from || this.state.busy) return;
+    const existing = this.state.buffers[to];
+    const src = this.state.buffers[from];
+    if (existing && existing.trim() || !src || !src.trim()) {
+      this.setState({
+        lang: to,
+        output: null,
+        status: ''
+      });
+      return;
+    }
+    this.setState({
+      busy: true,
+      status: "Converting to ".concat(to, "\u2026")
+    });
+    this.deriveBuffer(src, from, to).then(_ref => {
+      let code = _ref.code,
+        error = _ref.error;
+      if (error) {
+        this.setState({
+          busy: false,
+          status: "Can't show as ".concat(to, ": ").concat(error)
+        });
+        return;
+      }
+      this.setState(s => ({
+        lang: to,
+        busy: false,
+        output: null,
+        status: '',
+        buffers: _objectSpread(_objectSpread({}, s.buffers), {}, {
+          [to]: code
+        })
+      }));
+    });
+  }
+
+  // Hardware-extension codegen options passed to generatePython/generateJavaScript.
+  genOpts() {
+    return {
+      driver: this.state.driverMode,
+      async: this.state.asyncMode,
+      events: this.state.eventsMode,
+      comments: this.state.commentsMode
+    };
+  }
+
+  // Apply a codegen-option change and regenerate the active code view.
+  setGenOpt(patch) {
+    this.setState(patch, () => {
+      const src = this.state.buffers.pseudocode;
+      if (this.state.lang === 'pseudocode' || !src || !src.trim()) return;
+      this.setState({
+        busy: true,
+        status: 'Regenerating…'
+      });
+      this.deriveBuffer(src, 'pseudocode', this.state.lang).then(_ref2 => {
+        let code = _ref2.code,
+          error = _ref2.error;
+        if (error) {
+          this.setState({
+            busy: false,
+            status: error
+          });
+          return;
+        }
+        this.setState(s => ({
+          busy: false,
+          status: '',
+          output: null,
+          buffers: _objectSpread(_objectSpread({}, s.buffers), {}, {
+            [s.lang]: code
+          })
+        }));
+      });
+    });
+  }
+
+  // Lazily fetch the prebuilt Skulpt sources (~1 MB, only on the first Python
+  // run) and cache the raw strings so both the main-thread injector and the
+  // Worker builder can reuse them.
+  async skulptSource() {
+    if (this._skSrc) return this._skSrc;
+    const _await$Promise$all = await Promise.all([__webpack_require__.e(/*! import() | skulpt */ "skulpt").then(__webpack_require__.t.bind(null, /*! !raw-loader!skulpt/dist/skulpt.min.js */ "./node_modules/raw-loader/index.js!./node_modules/skulpt/dist/skulpt.min.js", 7)), __webpack_require__.e(/*! import() | skulpt-stdlib */ "skulpt-stdlib").then(__webpack_require__.t.bind(null, /*! !raw-loader!skulpt/dist/skulpt-stdlib.js */ "./node_modules/raw-loader/index.js!./node_modules/skulpt/dist/skulpt-stdlib.js", 7))]),
+      _await$Promise$all2 = _slicedToArray(_await$Promise$all, 2),
+      core = _await$Promise$all2[0],
+      stdlib = _await$Promise$all2[1];
+    this._skSrc = {
+      core: core.default || core,
+      stdlib: stdlib.default || stdlib
+    };
+    return this._skSrc;
+  }
+
+  // Skulpt's dist assumes a global `Sk`, so on the main thread we inject it as a
+  // <script> rather than importing it as a module.
+  async loadSkulpt() {
+    if (window.Sk && window.Sk.configure) return window.Sk;
+    const _await$this$skulptSou = await this.skulptSource(),
+      core = _await$this$skulptSou.core,
+      stdlib = _await$this$skulptSou.stdlib;
+    const inject = src => {
+      const s = document.createElement('script');
+      s.text = src;
+      document.head.appendChild(s);
+    };
+    inject(core);
+    inject(stdlib);
+    if (!window.Sk || !window.Sk.configure) throw new Error('Skulpt failed to load');
+    return window.Sk;
+  }
+
+  // Run `workerSrc` (a self-contained worker body) against `code` in a fresh Web
+  // Worker, streaming its output into `buf`. Resolves {} on clean finish, {error}
+  // on a thrown error, or {timeout:true} after `timeoutMs` — at which point the
+  // worker (and any infinite loop inside it) is terminated. Never rejects.
+  runViaWorker(workerSrc, code, buf, timeoutMs) {
+    return new Promise(resolve => {
+      let url;
+      let worker;
+      try {
+        url = URL.createObjectURL(new Blob([workerSrc], {
+          type: 'application/javascript'
+        }));
+        worker = new Worker(url);
+      } catch (e) {
+        if (url) URL.revokeObjectURL(url);
+        resolve({
+          error: String(e && e.message || e)
+        });
+        return;
+      }
+      let settled = false;
+      const done = result => {
+        if (settled) return;
+        settled = true;
+        clearTimeout(timer);
+        worker.terminate();
+        URL.revokeObjectURL(url);
+        resolve(result);
+      };
+      const timer = setTimeout(() => done({
+        timeout: true
+      }), timeoutMs);
+      worker.onmessage = e => {
+        const d = e.data || {};
+        if (d.type === 'out') buf.push(d.text);else if (d.type === 'done') done({});else if (d.type === 'error') done({
+          error: d.text
+        });
+      };
+      worker.onerror = e => done({
+        error: e && e.message || 'worker error'
+      });
+      worker.postMessage({
+        code
+      });
+    });
+  }
+  runJsMain(code, buf) {
+    const log = function log() {
+      for (var _len = arguments.length, a = new Array(_len), _key = 0; _key < _len; _key++) {
+        a[_key] = arguments[_key];
+      }
+      return buf.push(a.map(x => typeof x === 'string' ? x : JSON.stringify(x)).join(' ') + '\n');
+    };
+    // eslint-disable-next-line no-new-func
+    const fn = new Function('console', 'prompt', code);
+    fn({
+      log,
+      error: log,
+      warn: log,
+      info: log
+    }, q => window.prompt(q) || '');
+  }
+  async runPyMain(code, buf) {
+    const Sk = await this.loadSkulpt();
+    Sk.configure({
+      output: t => buf.push(t),
+      read: f => {
+        if (Sk.builtinFiles && Sk.builtinFiles.files[f]) return Sk.builtinFiles.files[f];
+        throw new Error("module ".concat(f, " not found"));
+      },
+      inputfun: p => window.prompt(p) || '',
+      inputfunTakesPrompt: true,
+      __future__: Sk.python3
+    });
+    await Sk.misceval.asyncToPromise(() => Sk.importMainWithBody('<brickwright>', false, code, true));
+  }
+
+  // Run the generated code in-page. Interactive programs (that read input) need
+  // the synchronous main-thread `prompt()`, so they run inline with a forever-loop
+  // guard. Everything else runs in a Web Worker with a hard timeout — a runaway
+  // loop is killed cleanly instead of freezing the tab.
+  async run() {
+    const code = this.activeCode();
+    const lang = this.state.lang;
+    const buf = [];
+    this.setState({
+      output: '',
+      running: true,
+      status: ''
+    });
+    const TIMEOUT = 4000;
+    const finish = extra => this.setState({
+      output: (buf.join('').trimEnd() + (extra ? (buf.length ? '\n' : '') + extra : '')).trim() || '(no output)',
+      running: false,
+      status: ''
+    });
+    const forever = lang === 'python' ? /^\s*while\s+True\s*:/m : /while\s*\(\s*true\s*\)/;
+    const usesInput = lang === 'python' ? /(^|[^.\w])input\s*\(/.test(code) : /(^|[^.\w])prompt\s*\(/.test(code);
+    const canWorker = typeof Worker !== 'undefined' && typeof Blob !== 'undefined' && typeof URL !== 'undefined' && typeof URL.createObjectURL === 'function';
+    try {
+      // A `forever:` game loop is meant for the blocks/green flag, not a text console —
+      // catch the obvious case up front with a friendly nudge (the Worker timeout below
+      // is only a safety net for non-obvious runaway loops).
+      if (forever.test(code)) throw new Error('This project has a forever (game) loop, so it runs in the blocks — press the green flag to play it. For a text run, try an algorithmic example (quiz, operators, 2048, …).');
+      if (usesInput || !canWorker) {
+        if (lang === 'python') {
+          this.setState({
+            status: 'Loading Python (Skulpt)…'
+          });
+          await this.runPyMain(code, buf);
+        } else this.runJsMain(code, buf);
+        finish();
+      } else {
+        let result;
+        if (lang === 'python') {
+          this.setState({
+            status: 'Loading Python (Skulpt)…'
+          });
+          const _await$this$skulptSou2 = await this.skulptSource(),
+            core = _await$this$skulptSou2.core,
+            stdlib = _await$this$skulptSou2.stdlib;
+          result = await this.runViaWorker("".concat(core, "\n").concat(stdlib, "\n").concat(PY_WORKER), code, buf, TIMEOUT);
+        } else {
+          result = await this.runViaWorker(JS_WORKER, code, buf, TIMEOUT);
+        }
+        if (result.timeout) finish("\u23F1 Stopped after ".concat(TIMEOUT / 1000, "s \u2014 still running (likely an infinite loop)."));else if (result.error) finish(result.error);else finish();
+      }
+    } catch (e) {
+      finish(String(e.message || e));
+    }
+  }
+  loadExample(key) {
+    if (key && _lib_sb3_creator_examples_js__WEBPACK_IMPORTED_MODULE_3__["default"][key]) this.setState({
+      lang: 'pseudocode',
+      output: null,
+      status: '',
+      buffers: {
+        pseudocode: _lib_sb3_creator_examples_js__WEBPACK_IMPORTED_MODULE_3__["default"][key],
+        python: '',
+        javascript: '',
+        c: ''
+      }
+    });
+  }
+  // Sprite names declared in the current pseudocode — used to populate the
+  // "associate SVG → sprite" dropdowns so you pick a real sprite, not guess a name.
+  spriteNames() {
+    const src = this.state.lang === 'pseudocode' ? this.activeCode() : this.state.buffers.pseudocode;
+    const names = [];
+    const re = /^\s*SPRITE\s+([^\s:]+)/gm;
+    let m;
+    while ((m = re.exec(src || '')) !== null) names.push(m[1]);
+    return names;
+  }
+  handleFiles(e) {
+    const files = Array.from(e.target.files || []);
+    files.forEach(f => {
+      if (!/\.svg$/i.test(f.name) && !f.type.includes('svg')) return;
+      const reader = new FileReader();
+      reader.onload = () => this.setState(s => ({
+        uploads: [...s.uploads, {
+          sprite: '',
+          filename: f.name,
+          svg: String(reader.result),
+          mode: 'replace'
+        }]
+      }));
+      reader.readAsText(f);
+    });
+    e.target.value = '';
+  }
+  setUpload(i, patch) {
+    this.setState(s => ({
+      uploads: s.uploads.map((u, idx) => idx === i ? _objectSpread(_objectSpread({}, u), patch) : u)
+    }));
+  }
+  removeUpload(i) {
+    this.setState(s => ({
+      uploads: s.uploads.filter((_, idx) => idx !== i)
+    }));
+  }
+  // Compile the active tab's code to blocks. Python/JavaScript go through their
+  // parser to pseudocode first. After loading, the other two tabs are regenerated
+  // from the compiled project so all three stay consistent.
+  async compile() {
+    const lang = this.state.lang;
+    if (!TWO_WAY.has(lang)) {
+      this.setState({
+        status: 'That language cannot be compiled back to blocks.'
+      });
+      return;
+    }
+    this.setState({
+      busy: true,
+      status: 'Compiling…'
+    });
+    try {
+      let source = this.activeCode();
+      let parseWarnings = [];
+      if (lang === 'python') {
+        const res = (await __webpack_require__.e(/*! import() | sb3-creator-python */ "sb3-creator-python").then(__webpack_require__.bind(null, /*! ../../lib/sb3-creator-python.js */ "./src/lib/sb3-creator-python.js"))).default(source);
+        source = res.pseudocode;
+        parseWarnings = res.warnings || [];
+      } else if (lang === 'javascript') {
+        const res = (await Promise.all(/*! import() | sb3-creator-javascript */[__webpack_require__.e("sb3-creator-python"), __webpack_require__.e("sb3-creator-javascript")]).then(__webpack_require__.bind(null, /*! ../../lib/sb3-creator-javascript.js */ "./src/lib/sb3-creator-javascript.js"))).default(source);
+        source = res.pseudocode;
+        parseWarnings = res.warnings || [];
+      } else if (lang === 'c') {
+        const res = await this.readC(source);
+        source = res.pseudocode;
+        parseWarnings = res.warnings || [];
+      }
+      const SB3Creator = (await this.lib()).default;
+      const creator = new SB3Creator();
+      creator.parse(source);
+      const missing = [];
+      this.state.uploads.forEach(u => {
+        const name = (u.sprite || '').trim();
+        if (!name || !u.svg) return;
+        const ok = u.mode === 'add' ? creator.addCustomSVGCostume(name, u.svg, u.filename.replace(/\.svg$/i, '')) : creator.applyCustomSVG(name, u.svg);
+        if (!ok) missing.push(name);
+      });
+      const blob = await creator.generateSB3();
+      await this.props.vm.loadProject(await blob.arrayBuffer());
+      // The .sb3 carries the STC12 declarations as a top-level `stc` key, but
+      // scratch-vm's serializer only knows targets/monitors/extensions/meta and
+      // drops everything else -- so vm.toJSON().stc has always come back
+      // undefined, and every reader of it (the circuit designer, the simulator
+      // driver's pin table) silently saw a project with no pins. Keep them on
+      // the runtime, which survives for as long as the project is loaded.
+      // Not a substitute for the VM carrying them: re-opening a saved .sb3
+      // still loses the pins until it does.
+      this.props.vm.runtime.stc = creator.project.stc || null;
+      const first = this.props.vm.runtime.targets.find(target => !target.isStage);
+      if (first) this.props.vm.setEditingTarget(first.id);
+      // regenerate the other tabs from the compiled project
+      const proj = creator.project;
+      const nb = _objectSpread({}, this.state.buffers);
+      if (lang !== 'pseudocode') nb.pseudocode = new SB3Creator().decompile(proj);
+      if (lang !== 'python') nb.python = new SB3Creator().generatePython(proj, this.genOpts());
+      if (lang !== 'javascript') nb.javascript = new SB3Creator().generateJavaScript(proj, this.genOpts());
+      nb.c = new SB3Creator().generateC(proj, this.genOpts());
+      const warns = [...parseWarnings, ...creator.warnings];
+      if (missing.length) warns.push("no sprite named: ".concat(missing.join(', ')));
+      this.setState({
+        buffers: nb,
+        status: warns.length ? "Loaded with warnings \u2014 ".concat(warns.slice(0, 4).join(' · ')) : 'Compiled to blocks and loaded. Switch to the Code tab to see them.'
+      });
+    } catch (e) {
+      this.setState({
+        status: "Error: ".concat(e.message)
+      });
+    }
+    this.setState({
+      busy: false
+    });
+  }
+  // Read the running project into all three languages at once.
+  async fromBlocks() {
+    this.setState({
+      busy: true,
+      status: 'Reading current project…'
+    });
+    try {
+      const SB3Creator = (await this.lib()).default;
+      const project = JSON.parse(this.props.vm.toJSON());
+      const buffers = {
+        pseudocode: new SB3Creator().decompile(project),
+        python: new SB3Creator().generatePython(project, this.genOpts()),
+        javascript: new SB3Creator().generateJavaScript(project, this.genOpts()),
+        c: new SB3Creator().generateC(project, this.genOpts())
+      };
+      const unsupported = (buffers.pseudocode.match(/^# unsupported:/gm) || []).length;
+      this.setState({
+        buffers,
+        output: null,
+        status: unsupported ? "Read into all three languages \u2014 ".concat(unsupported, " block(s) not representable in pseudocode (left as comments).") : 'Read the current project into all three languages. Edit any of them, then “To blocks”.'
+      });
+    } catch (e) {
+      this.setState({
+        status: "Error: ".concat(e.message)
+      });
+    }
+    this.setState({
+      busy: false
+    });
+  }
+  render() {
+    // The selected .tab-panel is display:flex (row); like .blocks-wrapper we must
+    // flex-grow to fill the column width, else we shrink to content (~660px) and
+    // leave a big gap before the stage.
+    const wrap = {
+      height: '100%',
+      flex: '1 1 auto',
+      minWidth: 0,
+      boxSizing: 'border-box',
+      padding: 16,
+      overflow: 'auto',
+      display: 'flex',
+      flexDirection: 'column',
+      font: '14px/1.5 sans-serif',
+      color: '#575e75'
+    };
+    const btn = {
+      padding: '10px 18px',
+      borderRadius: 8,
+      border: 'none',
+      color: '#fff',
+      cursor: 'pointer',
+      fontWeight: 600,
+      background: 'linear-gradient(135deg,#4c97ff,#4280d7)'
+    };
+    const sel = {
+      padding: '6px 10px',
+      borderRadius: 6,
+      border: '1px solid #cbd5e1',
+      font: 'inherit'
+    };
+    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+      style: wrap
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+      style: {
+        display: 'flex',
+        gap: 10,
+        alignItems: 'center',
+        flexWrap: 'wrap',
+        marginBottom: 10
+      }
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("img", {
+      src: _potentia_svg__WEBPACK_IMPORTED_MODULE_4___default.a,
+      alt: "Potentia",
+      width: 28,
+      height: 33,
+      draggable: false
+    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("strong", {
+      style: {
+        fontSize: 15
+      }
+    }, "PotentiaMod Code; based on Brickwright Code"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("button", {
+      type: "button",
+      onClick: () => this.setState(s => ({
+        showInfo: !s.showInfo
+      })),
+      "aria-label": "About the Code tab",
+      title: "Click for info",
+      style: {
+        display: 'inline-flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        width: 18,
+        height: 18,
+        padding: 0,
+        border: 'none',
+        borderRadius: '50%',
+        background: this.state.showInfo ? '#4c97ff' : '#e2e8f0',
+        color: this.state.showInfo ? '#fff' : '#475569',
+        fontSize: 12,
+        fontWeight: 700,
+        cursor: 'pointer',
+        fontStyle: 'italic'
+      }
+    }, "i"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("span", {
+      style: {
+        flex: 1
+      }
+    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("select", {
+      defaultValue: "",
+      onChange: e => this.loadExample(e.target.value),
+      style: sel,
+      title: "Load a built-in example"
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("option", {
+      value: "",
+      disabled: true
+    }, "\uD83D\uDCDA Load example\u2026"), GROUPS.map(g => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("optgroup", {
+      key: g.label,
+      label: g.label
+    }, g.items.filter(_ref3 => {
+      let _ref4 = _slicedToArray(_ref3, 1),
+        k = _ref4[0];
+      return _lib_sb3_creator_examples_js__WEBPACK_IMPORTED_MODULE_3__["default"][k];
+    }).map(_ref5 => {
+      let _ref6 = _slicedToArray(_ref5, 2),
+        k = _ref6[0],
+        label = _ref6[1];
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("option", {
+        key: k,
+        value: k
+      }, label);
+    })))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("button", {
+      onClick: () => this.setState(s => ({
+        showRef: !s.showRef
+      })),
+      style: _objectSpread(_objectSpread({}, sel), {}, {
+        cursor: 'pointer',
+        background: this.state.showRef ? '#e2e8f0' : '#f1f5f9'
+      }),
+      title: "Reference for ".concat(this.state.lang)
+    }, "\uD83D\uDCDD ", LANG_LABEL[this.state.lang], " reference")), this.state.showInfo && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+      style: {
+        marginBottom: 10,
+        padding: '8px 12px',
+        background: '#eff6ff',
+        border: '1px solid #bfdbfe',
+        borderRadius: 8,
+        fontSize: 13,
+        color: '#334155'
+      }
+    }, "Write your project as ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("strong", null, "Pseudocode"), ", ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("strong", null, "Python"), ", or ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("strong", null, "JavaScript"), " \u2014 all three are two-way. ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("strong", null, "\u21E6 To blocks"), " compiles the active tab; ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("strong", null, "From blocks \u21E8"), ' ', "reads the current project into every language. Switching tabs converts between them. Sprite/pen behaviour lives in the blocks (the ground truth), so the code tabs show the algorithmic parts \u2014 comments are kept."), this.state.showRef && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+      style: {
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fill,minmax(210px,1fr))',
+        gap: 12,
+        marginBottom: 12,
+        padding: 12,
+        background: '#f8fafc',
+        borderRadius: 8,
+        border: '1px solid #e2e8f0'
+      }
+    }, (this.state.lang === 'pseudocode' ? SYNTAX : SUPPORTED[this.state.lang]).map(_ref7 => {
+      let _ref8 = _slicedToArray(_ref7, 2),
+        h = _ref8[0],
+        items = _ref8[1];
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+        key: h
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+        style: {
+          fontWeight: 700,
+          marginBottom: 4
+        }
+      }, h), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("ul", {
+        style: {
+          margin: 0,
+          paddingLeft: 16
+        }
+      }, items.map((it, i) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("li", {
+        key: i
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("code", {
+        style: {
+          fontSize: 12
+        }
+      }, it)))));
+    })), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+      style: {
+        display: 'flex',
+        gap: 2,
+        marginBottom: -1,
+        alignItems: 'flex-end'
+      }
+    }, [['pseudocode', '🧩 Pseudocode'], ['python', '🐍 Python'], ['javascript', '🟨 JavaScript'], ['c', '🔧 C']].map(_ref9 => {
+      let _ref0 = _slicedToArray(_ref9, 2),
+        l = _ref0[0],
+        label = _ref0[1];
+      const active = this.state.lang === l;
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("button", {
+        key: l,
+        type: "button",
+        "aria-pressed": active,
+        onClick: () => this.switchTab(l),
+        disabled: this.state.busy && !active,
+        style: {
+          padding: '8px 16px',
+          border: '1px solid #cbd5e1',
+          borderBottom: active ? '1px solid #fff' : '1px solid #cbd5e1',
+          borderRadius: '8px 8px 0 0',
+          cursor: 'pointer',
+          fontWeight: active ? 700 : 500,
+          background: active ? '#fff' : '#eef2f7',
+          color: active ? '#1e293b' : '#64748b',
+          position: 'relative',
+          top: active ? 0 : 1
+        }
+      }, label);
+    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("span", {
+      style: {
+        flex: 1
+      }
+    }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("button", {
+      type: "button",
+      onClick: () => this.setState(s => ({
+        showArt: !s.showArt
+      })),
+      title: "Upload SVGs and bake them in as sprite costumes",
+      style: {
+        alignSelf: 'center',
+        padding: '6px 12px',
+        borderRadius: 6,
+        cursor: 'pointer',
+        border: '1px solid #cbd5e1',
+        background: this.state.showArt ? '#e2e8f0' : '#f1f5f9',
+        fontSize: 13
+      }
+    }, "\uD83D\uDDBC\uFE0F Custom sprite art", this.state.uploads.length ? " (".concat(this.state.uploads.length, ")") : '')), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement(CodeEditor, {
+      value: this.activeCode(),
+      onChange: e => this.setActiveCode(e.target.value),
+      readOnly: !TWO_WAY.has(this.state.lang),
+      lang: this.state.lang,
+      placeholder: this.state.lang === 'c' ? '#include <stc12.h>\n#define LED1   P1_0\n#define LED_ON 0\n\nvoid main(void) {\n    for (;;) {\n        LED1 = LED_ON;\n        delay_ms(500);\n    }\n}\n\n// paste firmware here and press \u201c\u21e6 To blocks\u201d, or press \u201cFrom blocks\u201d' : this.state.lang === 'pseudocode' ? 'SPRITE Cat:\n  WHEN flag clicked:\n    say "Hello!" for 2 seconds\n    FOREVER:\n      move 10 steps' : this.state.lang === 'python' ? 'def when_flag_clicked():\n    print("Hello!")\n\nwhen_flag_clicked()\n\n# or press “From blocks” to generate this from your project' : 'function when_flag_clicked() {\n  console.log("Hello!");\n}\nwhen_flag_clicked();\n\n// or press “From blocks” to generate this from your project'
+    }), this.state.showArt && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+      style: {
+        margin: '12px 0 4px',
+        padding: 12,
+        background: '#f8fafc',
+        border: '1px solid #e2e8f0',
+        borderRadius: 8
+      }
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", {
+      style: {
+        margin: '0 0 8px'
+      }
+    }, "Upload one or more ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("code", null, ".svg"), " files, then associate each with a sprite from your pseudocode in the table below. On ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("strong", null, "\u21E6 To blocks"), ", every SVG is baked in as that sprite's costume \u2014 ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("em", null, "replace"), " swaps its costume, ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("em", null, "add as frame"), "appends one for animation."), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("input", {
+      type: "file",
+      accept: ".svg,image/svg+xml",
+      multiple: true,
+      onChange: this.handleFiles
+    }), this.state.uploads.length > 0 && (() => {
+      const sprites = this.spriteNames();
+      const th = {
+        textAlign: 'left',
+        padding: '6px 8px',
+        borderBottom: '2px solid #e2e8f0',
+        fontSize: 12,
+        opacity: .75
+      };
+      const td = {
+        padding: '6px 8px',
+        borderBottom: '1px solid #eef2f7',
+        verticalAlign: 'middle'
+      };
+      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("table", {
+        style: {
+          borderCollapse: 'collapse',
+          width: '100%',
+          marginTop: 10
+        }
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("thead", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("tr", null, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("th", {
+        style: th
+      }, "SVG file"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("th", {
+        style: th
+      }, "Sprite"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("th", {
+        style: th
+      }, "Mode"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("th", {
+        style: th
+      }))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("tbody", null, this.state.uploads.map((u, i) => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("tr", {
+        key: i
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("td", {
+        style: td
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+        style: {
+          display: 'flex',
+          gap: 8,
+          alignItems: 'center'
+        }
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("img", {
+        src: "data:image/svg+xml,".concat(encodeURIComponent(u.svg)),
+        alt: "",
+        style: {
+          width: 36,
+          height: 36,
+          objectFit: 'contain',
+          background: '#fff',
+          border: '1px solid #e2e8f0',
+          borderRadius: 6,
+          flexShrink: 0
+        }
+      }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("span", {
+        style: {
+          fontSize: 12,
+          opacity: .7,
+          wordBreak: 'break-all'
+        }
+      }, u.filename))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("td", {
+        style: td
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("select", {
+        value: u.sprite,
+        onChange: e => this.setUpload(i, {
+          sprite: e.target.value
+        }),
+        style: {
+          padding: '4px 8px',
+          borderRadius: 6,
+          border: "1px solid ".concat(u.sprite ? '#cbd5e1' : '#f0a0a0'),
+          minWidth: 130
+        }
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("option", {
+        value: ""
+      }, "\u2014 choose sprite \u2014"), sprites.map(n => /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("option", {
+        key: n,
+        value: n
+      }, n)), u.sprite && !sprites.includes(u.sprite) && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("option", {
+        value: u.sprite
+      }, u.sprite, " (not in code)"))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("td", {
+        style: td
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("select", {
+        value: u.mode,
+        onChange: e => this.setUpload(i, {
+          mode: e.target.value
+        }),
+        style: {
+          padding: '4px 6px',
+          borderRadius: 6,
+          border: '1px solid #cbd5e1'
+        }
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("option", {
+        value: "replace"
+      }, "replace costume"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("option", {
+        value: "add"
+      }, "add as frame"))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("td", {
+        style: td
+      }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("button", {
+        onClick: () => this.removeUpload(i),
+        style: {
+          border: 'none',
+          background: 'none',
+          cursor: 'pointer',
+          fontSize: 16
+        }
+      }, "\u2715"))))));
+    })(), this.state.uploads.length > 0 && this.spriteNames().length === 0 && /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("p", {
+      style: {
+        margin: '8px 0 0',
+        fontSize: 12,
+        color: '#b45309'
+      }
+    }, "No ", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("code", null, "SPRITE"), " declarations found in your pseudocode yet \u2014 add one (e.g.", /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("code", null, " SPRITE Player:"), ") to associate an SVG with it.")), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("div", {
+      style: {
+        marginTop: 12,
+        display: 'flex',
+        alignItems: 'center',
+        gap: 10,
+        flexWrap: 'wrap'
+      }
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("button", {
+      onClick: this.compile,
+      disabled: this.state.busy || !this.activeCode().trim() || !TWO_WAY.has(this.state.lang),
+      title: "Compile this ".concat(LANG_LABEL[this.state.lang], " into blocks"),
+      style: btn
+    }, "\u21E6 To blocks"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("button", {
+      onClick: this.fromBlocks,
+      disabled: this.state.busy,
+      title: "Read the current blocks back into all three languages",
+      style: _objectSpread(_objectSpread({}, btn), {}, {
+        background: 'linear-gradient(135deg,#a55b80,#8e4a6c)'
+      })
+    }, "From blocks \u21E8"), this.state.lang !== 'pseudocode' && this.state.lang !== 'c' && /_[a-z]+\.|Driver/.test(this.activeCode()) ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("span", {
+      style: {
+        fontSize: 13,
+        display: 'inline-flex',
+        alignItems: 'center',
+        gap: 8
+      }
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("label", {
+      title: "Hardware-extension driver: shim (neutral) \xB7 remote (bridge over WebSocket) \xB7 on-brick (device transpiler). The program is driver-agnostic; this only swaps the driver."
+    }, "\uD83D\uDD0C", ' ', /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("select", {
+      value: this.state.driverMode,
+      onChange: e => this.setGenOpt({
+        driverMode: e.target.value
+      }),
+      disabled: this.state.busy,
+      style: {
+        padding: '5px 8px',
+        borderRadius: 6,
+        border: '1px solid #cbd5e1',
+        font: 'inherit'
+      }
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("option", {
+      value: "shim"
+    }, "driver: shim"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("option", {
+      value: "remote"
+    }, "driver: remote (bridge)"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("option", {
+      value: "ondevice"
+    }, "driver: on-brick"))), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("label", {
+      title: "await hardware calls (BLE is async) and make functions async"
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("input", {
+      type: "checkbox",
+      checked: this.state.asyncMode,
+      disabled: this.state.busy,
+      onChange: e => this.setGenOpt({
+        asyncMode: e.target.checked
+      })
+    }), " async"), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("label", {
+      title: "turn extension event hats (when button pressed \u2026) into driver callbacks"
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("input", {
+      type: "checkbox",
+      checked: this.state.eventsMode,
+      disabled: this.state.busy,
+      onChange: e => this.setGenOpt({
+        eventsMode: e.target.checked
+      })
+    }), " events")) : null, this.state.lang !== 'pseudocode' ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("span", {
+      style: {
+        fontSize: 13,
+        display: 'inline-flex',
+        alignItems: 'center',
+        gap: 8
+      }
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("label", {
+      title: "Show native block comments as # / // lines in the generated code (they round-trip back to blocks)."
+    }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("input", {
+      type: "checkbox",
+      checked: this.state.commentsMode,
+      disabled: this.state.busy,
+      onChange: e => this.setGenOpt({
+        commentsMode: e.target.checked
+      })
+    }), " comments")) : null, this.state.lang !== 'pseudocode' && this.state.lang !== 'c' && this.activeCode().trim() ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("button", {
+      onClick: this.run,
+      disabled: this.state.running,
+      style: _objectSpread(_objectSpread({}, btn), {}, {
+        background: 'linear-gradient(135deg,#37b24d,#2f9e44)'
+      })
+    }, "\u25B6 Run ", this.state.lang === 'python' ? 'Python' : 'JS') : null, this.state.lang === 'c' ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("span", {
+      style: {
+        fontSize: 13,
+        color: '#64748b'
+      }
+    }, "C for the STC12 / 8051. Paste your own firmware and press \u201C\u21E6 To blocks\u201D, or compile it to a .hex with stc-compiler.vercel.app.") : null, this.state.status ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("span", {
+      style: {
+        fontSize: 13
+      }
+    }, this.state.status) : null), this.state.output != null ? /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0___default.a.createElement("pre", {
+      style: {
+        marginTop: 10,
+        padding: 12,
+        background: '#0c3a44',
+        color: '#c7f0e0',
+        borderRadius: 8,
+        fontFamily: 'monospace',
+        fontSize: 13,
+        maxHeight: 220,
+        overflow: 'auto',
+        whiteSpace: 'pre-wrap'
+      }
+    }, this.state.output || '…') : null);
+  }
+}
+PseudocodeImporter.propTypes = {
+  vm: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.shape({
+    loadProject: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.func,
+    toJSON: prop_types__WEBPACK_IMPORTED_MODULE_1___default.a.func
+  }).isRequired
+};
+/* harmony default export */ __webpack_exports__["default"] = (Object(react_redux__WEBPACK_IMPORTED_MODULE_2__["connect"])(state => ({
+  vm: state.scratchGui.vm
+}))(PseudocodeImporter));
 
 /***/ }),
 
@@ -65917,9 +67177,10 @@ const SBFileUploaderHOC = function SBFileUploaderHOC(WrappedComponent) {
     }
     useHtmlFilePicker() {
       try {
+        if (window.self !== window.top) return true;
         return localStorage.getItem('potentiamod:htmlpicker') === 'true';
       } catch (err) {
-        return false;
+        return true;
       }
     }
     getSupportedExtensions() {
@@ -66190,6 +67451,71 @@ const SBFileUploaderHOC = function SBFileUploaderHOC(WrappedComponent) {
 
 /***/ }),
 
+/***/ "./src/lib/sb3-creator-examples.js":
+/*!*****************************************!*\
+  !*** ./src/lib/sb3-creator-examples.js ***!
+  \*****************************************/
+/*! exports provided: default */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+// Comprehensive test examples covering all supported commands
+const examples = {
+  motion: "SPRITE Motion_Test:\n  WHEN flag clicked:\n    go to x: 0 y: 0\n    say \"Testing Motion Commands\" for 2 seconds\n    \n    move 50 steps\n    turn right 90 degrees\n    turn left 45 degrees\n    \n    change x by 20\n    change y by -10\n    set x to 100\n    set y to 50\n    \n    point in direction 90\n    wait 1 seconds\n    say \"Motion test complete!\"",
+  looks: "SPRITE Looks_Test:\n  COSTUME costume2\n  WHEN flag clicked:\n    say \"Testing Looks Commands\" for 2 seconds\n    think \"I'm thinking...\" for 1 seconds\n    \n    show\n    wait 1 seconds\n    hide\n    wait 1 seconds\n    show\n    \n    set size to 150\n    wait 1 seconds\n    change size by -50\n    \n    next costume\n    switch costume to \"costume2\"\n    say \"Looks test complete!\"",
+  sound: "SPRITE Sound_Test:\n  WHEN flag clicked:\n    say \"Testing Sound Commands\" for 2 seconds\n    \n    play sound \"Meow\"\n    wait 2 seconds\n    play sound \"Pop\" until done\n    \n    set volume to 50\n    change volume by 25\n    \n    stop all sounds\n    say \"Sound test complete!\"",
+  pen: "SPRITE Pen_Test:\n  WHEN flag clicked:\n    say \"Testing Pen Commands\" for 2 seconds\n    clear\n    \n    pen down\n    set pen color to #ff0000\n    set pen size to 5\n    \n    REPEAT 4:\n      move 100 steps\n      turn right 90 degrees\n    \n    change pen size by 2\n    set pen color to #00ff00\n    \n    REPEAT 3:\n      move 80 steps\n      turn right 120 degrees\n    \n    pen up\n    say \"Pen test complete!\"",
+  sensing: "SPRITE Sensing_Test:\n  WHEN flag clicked:\n    say \"Testing Sensing Commands\" for 2 seconds\n    \n    ask \"What is your name?\" and wait\n    say answer for 2 seconds\n    \n    ask \"What is 5 + 3?\" and wait\n    IF answer = 8 THEN:\n      say \"Correct!\" for 2 seconds\n    ELSE:\n      say \"Try again!\" for 2 seconds\n    \n    reset timer\n    say \"Move your mouse around\" for 3 seconds\n    say mouse x for 1 seconds\n    say mouse y for 1 seconds\n    \n    say timer for 1 seconds\n    say \"Sensing test complete!\"",
+  control: "SPRITE Control_Test:\n  WHEN flag clicked:\n    say \"Testing Control Commands\" for 2 seconds\n    set counter to 0\n    \n    REPEAT 5:\n      change counter by 1\n      say counter for 0.5 seconds\n    \n    IF counter = 5 THEN:\n      say \"Counter reached 5!\" for 2 seconds\n    ELSE:\n      say \"Something went wrong!\" for 2 seconds\n    \n    FOREVER:\n      IF counter > 10 THEN:\n        say \"Stopping forever loop\" for 2 seconds\n        stop all\n      ELSE:\n        change counter by 1\n        wait 0.5 seconds",
+  operators: "SPRITE Operator_Test:\n  WHEN flag clicked:\n    say \"Testing Operators\" for 2 seconds\n    \n    set num1 to 10\n    set num2 to 5\n    \n    set result to num1 + num2\n    say result for 1 seconds\n    \n    set result to num1 - num2  \n    say result for 1 seconds\n    \n    set result to num1 * num2\n    say result for 1 seconds\n    \n    set result to num1 / num2\n    say result for 1 seconds\n    \n    IF num1 > num2 THEN:\n      say \"10 is greater than 5\" for 2 seconds\n    \n    IF num1 = 10 THEN:\n      say \"num1 equals 10\" for 2 seconds\n    \n    say \"Operator test complete!\"",
+  game: "SPRITE Player:\n  WHEN flag clicked:\n    go to x: 0 y: -150\n    set health to 100\n    set score to 0\n    set game active to true\n    show\n    say \"Game Started!\" for 2 seconds\n    \n  WHEN left arrow key pressed:\n    IF game active = true THEN:\n      change x by -20\n      IF x < -240 THEN:\n        set x to -240\n\n  WHEN right arrow key pressed:\n    IF game active = true THEN:\n      change x by 20\n      IF x > 240 THEN:\n        set x to 240\n\nSPRITE Enemy:\n  WHEN flag clicked:\n    go to x: 0 y: 180\n    set speed to 3\n    show\n    \n  WHEN flag clicked:\n    FOREVER:\n      IF game active = true THEN:\n        change y by speed * -1\n        IF y < -170 THEN:\n          go to x: 0 y: 180\n          change score by 1\n          change speed by 0.2\n        IF touching Player THEN:\n          change health by -10\n          go to x: 0 y: 180\n          say \"Hit!\" for 1 seconds\n\nSTAGE:\n  WHEN flag clicked:\n    FOREVER:\n      IF health < 1 THEN:\n        set game active to false\n        ask \"Game Over! Play again? (yes/no)\" and wait\n        IF answer = \"yes\" THEN:\n          broadcast \"restart\"\n        ELSE:\n          stop all\n      ELSE:\n        wait 0.1 seconds",
+  art: "SPRITE Pen:\n  WHEN flag clicked:\n    hide\n    clear\n    go to x: 0 y: 0\n    pen down\n    set pen size to 3\n    set pen color to #4c97ff\n\n  WHEN space key pressed:\n    REPEAT 72:\n      change pen color by 4\n      move 150 steps\n      turn left 175 degrees\n\n  WHEN c key pressed:\n    clear",
+  physics: "SPRITE Ball:\n  WHEN flag clicked:\n    go to x: 0 y: 150\n    set ball_y to 150\n    set velocity to 0\n    set gravity to -1\n    set ground to -140\n    show\n    \n  WHEN flag clicked:\n    FOREVER:\n      change velocity by gravity\n      change ball_y by velocity\n      set y to ball_y\n      \n      IF ball_y < ground THEN:\n        set ball_y to ground\n        set velocity to velocity * -0.8\n        IF velocity > -2 THEN:\n          set velocity to 0",
+  educational: "SPRITE Teacher:\n  WHEN flag clicked:\n    set score to 0\n    say \"Welcome to the Math Quiz!\" for 2 seconds\n    \n    set num1 to 5\n    set num2 to 7\n    ask \"What is 5 + 7?\" and wait\n    IF answer = 12 THEN:\n      say \"Correct!\" for 1 seconds\n      change score by 1\n    ELSE:\n      say \"Wrong! The answer was 12.\" for 2 seconds\n\n    set num1 to 8\n    set num2 to 4\n    ask \"What is 8 * 4?\" and wait\n    IF answer = 32 THEN:\n      say \"Correct!\" for 1 seconds\n      change score by 1\n    ELSE:\n      say \"Wrong! The answer was 32.\" for 2 seconds\n\n    say \"Your final score is\" for 2 seconds\n    say score for 3 seconds\n    stop all",
+  snake: "# Simple Snake \u2014 arrow keys steer, eat the apple, don't hit the walls.\nSPRITE Snake:\n  SHAPE square 20\n  WHEN flag clicked:\n    set score to 0\n    set px to 0\n    set py to 0\n    set dx to 20\n    set dy to 0\n    go to x: px y: py\n    show\n\n  WHEN up arrow key pressed:\n    set dx to 0\n    set dy to 20\n  WHEN down arrow key pressed:\n    set dx to 0\n    set dy to -20\n  WHEN left arrow key pressed:\n    set dx to -20\n    set dy to 0\n  WHEN right arrow key pressed:\n    set dx to 20\n    set dy to 0\n\n  WHEN flag clicked:\n    FOREVER:\n      change px by dx\n      change py by dy\n      go to x: px y: py\n      IF px > 220 or px < -220 or py > 160 or py < -160 THEN:\n        say \"Game Over!\" for 2 seconds\n        stop all\n      wait 0.1 seconds\n\nSPRITE Apple:\n  SHAPE circle 18\n  WHEN flag clicked:\n    set foodx to (pick random -10 to 10) * 20\n    set foody to (pick random -7 to 7) * 20\n    go to x: foodx y: foody\n    show\n\n  WHEN flag clicked:\n    FOREVER:\n      IF touching Snake THEN:\n        change score by 1\n        set foodx to (pick random -10 to 10) * 20\n        set foody to (pick random -7 to 7) * 20\n        go to x: foodx y: foody\n        wait 0.3 seconds",
+  snake_pro: "# Growing-tail Snake \u2014 showcases clones, compound conditions, REPEAT UNTIL, and\n# explicit GLOBAL scoping. The body is a trail of Body clones, each living for\n# 'length' steps, so the tail grows by 2 every time the apple is eaten.\nGLOBAL score\nGLOBAL length\nGLOBAL alive\nGLOBAL hx\nGLOBAL hy\n\nSPRITE Head:\n  SHAPE square 18\n  WHEN flag clicked:\n    show variable score\n    set score to 0\n    set length to 4\n    set alive to 1\n    set hx to 0\n    set hy to 0\n    set dx to 20\n    set dy to 0\n    go to x: hx y: hy\n    show\n\n  WHEN up arrow key pressed:\n    IF not dy < 0 THEN:\n      set dx to 0\n      set dy to 20\n  WHEN down arrow key pressed:\n    IF not dy > 0 THEN:\n      set dx to 0\n      set dy to -20\n  WHEN left arrow key pressed:\n    IF not dx > 0 THEN:\n      set dx to -20\n      set dy to 0\n  WHEN right arrow key pressed:\n    IF not dx < 0 THEN:\n      set dx to 20\n      set dy to 0\n\n  WHEN flag clicked:\n    FOREVER:\n      IF alive = 1 THEN:\n        broadcast \"grow\" and wait\n        change hx by dx\n        change hy by dy\n        go to x: hx y: hy\n        IF touching Body THEN:\n          set alive to 0\n          say \"Game Over!\" for 2 seconds\n          stop all\n        IF hx > 220 or hx < -220 or hy > 160 or hy < -160 THEN:\n          set alive to 0\n          say \"Game Over!\" for 2 seconds\n          stop all\n      wait 0.15 seconds\n\nSPRITE Body:\n  SHAPE square 18\n  WHEN flag clicked:\n    set role to 0\n    hide\n\n  # Only the original (role 0) spawns a trail clone per step. Clones set role 1\n  # in their start script so they never spawn more \u2014 otherwise every clone would\n  # also react to \"grow\" and the tail would multiply exponentially.\n  WHEN I receive \"grow\":\n    IF role = 0 THEN:\n      go to x: hx y: hy\n      create clone of myself\n\n  WHEN I start as a clone:\n    set role to 1\n    show\n    set life to length\n    REPEAT UNTIL life < 1:\n      change life by -1\n      wait 0.15 seconds\n    delete this clone\n\nSPRITE Apple:\n  SHAPE circle 16\n  WHEN flag clicked:\n    set ax to 100\n    set ay to 60\n    go to x: ax y: ay\n    show\n\n  WHEN flag clicked:\n    FOREVER:\n      IF touching Head THEN:\n        change score by 1\n        change length by 2\n        change ax by 70\n        IF ax > 200 THEN:\n          set ax to -200\n        change ay by 50\n        IF ay > 150 THEN:\n          set ay to -150\n        go to x: ax y: ay\n        wait 0.2 seconds",
+  breakout: "# Breakout \u2014 mouse-controlled paddle, bouncing ball, a wall of brick clones.\nSPRITE Paddle:\n  SHAPE rect 70 14\n  WHEN flag clicked:\n    set score to 0\n    set lives to 3\n    show\n  WHEN flag clicked:\n    FOREVER:\n      go to x: mouse x y: -160\n\nSPRITE Ball:\n  SHAPE circle 16\n  WHEN flag clicked:\n    set bx to 0\n    set by to -120\n    set vx to 7\n    set vy to 9\n    go to x: bx y: by\n    show\n  WHEN flag clicked:\n    FOREVER:\n      IF score > 26 THEN:\n        say \"You Win!\" for 3 seconds\n        stop all\n      change bx by vx\n      change by by vy\n      go to x: bx y: by\n      IF bx > 230 or bx < -230 THEN:\n        set vx to vx * -1\n      IF by > 170 THEN:\n        set vy to vy * -1\n      IF touching Paddle THEN:\n        set vy to abs of vy\n      IF by < -175 THEN:\n        change lives by -1\n        set bx to 0\n        set by to -120\n        go to x: bx y: by\n        IF lives < 1 THEN:\n          say \"Game Over\" for 2 seconds\n          stop all\n\nSPRITE Brick:\n  SHAPE rect 42 18\n  WHEN flag clicked:\n    hide\n    set by to 150\n    REPEAT 3:\n      set bx to -180\n      REPEAT 9:\n        go to x: bx y: by\n        create clone of myself\n        change bx by 45\n      change by by -30\n  WHEN I start as a clone:\n    show\n  WHEN I start as a clone:\n    FOREVER:\n      IF touching Ball THEN:\n        change score by 1\n        delete this clone",
+  bomberman: "# Bomberman \u2014 a walled arena with pillars and crates. Arrow keys move on the\n# 40px grid (you can't walk through walls or crates); Space drops a bomb that\n# blasts after a fuse, destroying crates and the enemy in range.\nGLOBAL score\nGLOBAL bombx\nGLOBAL bomby\n\nSPRITE Player:\n  SHAPE circle 28 #4c97ff\n  WHEN flag clicked:\n    show variable score\n    set score to 0\n    set px to -160\n    set py to 120\n    go to x: px y: py\n    show\n\n  WHEN up arrow key pressed:\n    change py by 40\n    go to x: px y: py\n    IF touching Wall or touching Crate THEN:\n      change py by -40\n      go to x: px y: py\n  WHEN down arrow key pressed:\n    change py by -40\n    go to x: px y: py\n    IF touching Wall or touching Crate THEN:\n      change py by 40\n      go to x: px y: py\n  WHEN left arrow key pressed:\n    change px by -40\n    go to x: px y: py\n    IF touching Wall or touching Crate THEN:\n      change px by 40\n      go to x: px y: py\n  WHEN right arrow key pressed:\n    change px by 40\n    go to x: px y: py\n    IF touching Wall or touching Crate THEN:\n      change px by -40\n      go to x: px y: py\n\n  WHEN space key pressed:\n    set bombx to px\n    set bomby to py\n    broadcast \"drop\"\n\nSPRITE Bomb:\n  SHAPE circle 26 #2b2b2b\n  COSTUME blast circle 40 #ff7a1a\n  WHEN flag clicked:\n    set role to 0\n    hide\n  WHEN I receive \"drop\":\n    IF role = 0 THEN:\n      go to x: bombx y: bomby\n      create clone of myself\n  WHEN I start as a clone:\n    set role to 1\n    switch costume to costume1\n    set size to 100\n    show\n    wait 1.5 seconds\n    switch costume to blast\n    set size to 150\n    wait 0.5 seconds\n    delete this clone\n\nSPRITE Wall:\n  SHAPE square 40 #5a6470\n  WHEN flag clicked:\n    hide\n    set wy to 160\n    REPEAT 9:\n      set wx to -200\n      REPEAT 11:\n        IF wy = 160 or wy = -160 or wx = -200 or wx = 200 THEN:\n          go to x: wx y: wy\n          create clone of myself\n        change wx by 40\n      change wy by -40\n    set wy to 80\n    REPEAT 3:\n      set wx to -120\n      REPEAT 4:\n        go to x: wx y: wy\n        create clone of myself\n        change wx by 80\n      change wy by -80\n  WHEN I start as a clone:\n    show\n\nSPRITE Crate:\n  SHAPE square 34 #b5793a\n  DEFINE make crate (x) (y):\n    IF role = 0 THEN:\n      go to x: x y: y\n      create clone of myself\n  WHEN flag clicked:\n    set role to 0\n    hide\n    make crate -160 40\n    make crate -80 120\n    make crate 0 40\n    make crate 80 -40\n    make crate 160 40\n    make crate -80 -120\n    make crate 80 120\n    make crate 0 -120\n  WHEN I start as a clone:\n    set role to 1\n    show\n    FOREVER:\n      IF touching Bomb THEN:\n        change score by 1\n        delete this clone\n\nSPRITE Enemy:\n  SHAPE circle 26 #e63946\n  WHEN flag clicked:\n    set ex to 160\n    set ey to -120\n    go to x: ex y: ey\n    show\n    set edx to -40\n    set edy to 0\n  WHEN flag clicked:\n    FOREVER:\n      change ex by edx\n      change ey by edy\n      go to x: ex y: ey\n      # keep travelling in a straight line; only pick a new heading when blocked\n      IF touching Wall or touching Crate THEN:\n        change ex by (0 - edx)\n        change ey by (0 - edy)\n        go to x: ex y: ey\n        set edir to pick random 1 to 4\n        set edx to 0\n        set edy to 0\n        IF edir = 1 THEN:\n          set edx to 40\n        IF edir = 2 THEN:\n          set edx to -40\n        IF edir = 3 THEN:\n          set edy to 40\n        IF edir = 4 THEN:\n          set edy to -40\n      IF touching Bomb THEN:\n        change score by 5\n        say \"got me!\" for 1 seconds\n        hide\n        stop this script\n      wait 0.35 seconds\n\n  WHEN flag clicked:\n    FOREVER:\n      IF score > 12 THEN:\n        say \"You cleared the arena!\" for 3 seconds\n        stop all\n      wait 0.1 seconds",
+  tetris: "# Tetris \u2014 all 7 tetrominoes fall into a 10x20 well, rotate with Up, soft-drop\n# with Down, move with Left/Right. Full rows clear and score. The well border is\n# drawn with the pen; each piece is a stamped square tinted by a colour effect.\n# Showcases custom blocks with args, a list-as-2D-grid, and rotation math.\nGLOBAL score\nGLOBAL ptype\nGLOBAL pr\nGLOBAL pc\nGLOBAL cell\nGLOBAL canmove\nGLOBAL r\nGLOBAL c\nGLOBAL j\nGLOBAL tmp\nGLOBAL cr1\nGLOBAL cr2\nGLOBAL cr3\nGLOBAL cr4\nGLOBAL cc1\nGLOBAL cc2\nGLOBAL cc3\nGLOBAL cc4\nGLOBAL tr1\nGLOBAL tr2\nGLOBAL tr3\nGLOBAL tr4\nGLOBAL tc1\nGLOBAL tc2\nGLOBAL tc3\nGLOBAL tc4\n\nSPRITE Game:\n  SHAPE square 100\n  LIST board\n\n  DEFINE FAST reset board:\n    delete all of board\n    set r to 1\n    REPEAT 200:\n      add 0 to board\n      change r by 1\n\n  DEFINE set cell (row) (col) to (v):\n    replace item (((row * 10) + col) + 1) of board with v\n\n  DEFINE read cell (row) (col):\n    set cell to item (((row * 10) + col) + 1) of board\n\n  # A candidate cell is blocked if it is out of bounds or already filled.\n  DEFINE FAST test cell (row) (col):\n    IF col < 0 or col > 9 or row < 0 or row > 19 THEN:\n      set canmove to 0\n    ELSE:\n      read cell row col\n      IF cell > 0 THEN:\n        set canmove to 0\n\n  # Test the 4 candidate cells (tr/tc); leaves canmove = 1 only if all are free.\n  DEFINE FAST test place:\n    set canmove to 1\n    test cell tr1 tc1\n    test cell tr2 tc2\n    test cell tr3 tc3\n    test cell tr4 tc4\n\n  # Try to shift the piece by (dr, dc); commit + redraw only if it fits.\n  DEFINE FAST move piece (dr) (dc):\n    set tr1 to cr1 + dr\n    set tc1 to cc1 + dc\n    set tr2 to cr2 + dr\n    set tc2 to cc2 + dc\n    set tr3 to cr3 + dr\n    set tc3 to cc3 + dc\n    set tr4 to cr4 + dr\n    set tc4 to cc4 + dc\n    test place\n    IF canmove = 1 THEN:\n      set cr1 to tr1\n      set cc1 to tc1\n      set cr2 to tr2\n      set cc2 to tc2\n      set cr3 to tr3\n      set cc3 to tc3\n      set cr4 to tr4\n      set cc4 to tc4\n      set pr to pr + dr\n      set pc to pc + dc\n      render\n\n  # Rotate 90 deg clockwise about the pivot (pr, pc). The O piece stays put.\n  DEFINE FAST rotate piece:\n    IF not (ptype = 2) THEN:\n      set tr1 to pr + (cc1 - pc)\n      set tc1 to pc - (cr1 - pr)\n      set tr2 to pr + (cc2 - pc)\n      set tc2 to pc - (cr2 - pr)\n      set tr3 to pr + (cc3 - pc)\n      set tc3 to pc - (cr3 - pr)\n      set tr4 to pr + (cc4 - pc)\n      set tc4 to pc - (cr4 - pr)\n      test place\n      IF canmove = 1 THEN:\n        set cr1 to tr1\n        set cc1 to tc1\n        set cr2 to tr2\n        set cc2 to tc2\n        set cr3 to tr3\n        set cc3 to tc3\n        set cr4 to tr4\n        set cc4 to tc4\n        render\n\n  DEFINE FAST lock piece:\n    set cell cr1 cc1 to ptype\n    set cell cr2 cc2 to ptype\n    set cell cr3 cc3 to ptype\n    set cell cr4 cc4 to ptype\n\n  # Spawn a random tetromino near the top-centre with its rotation pivot.\n  DEFINE FAST spawn piece:\n    set ptype to pick random 1 to 7\n    set pr to 1\n    set pc to 4\n    IF ptype = 1 THEN:\n      set cr1 to 1\n      set cc1 to 3\n      set cr2 to 1\n      set cc2 to 4\n      set cr3 to 1\n      set cc3 to 5\n      set cr4 to 1\n      set cc4 to 6\n    IF ptype = 2 THEN:\n      set pr to 0\n      set cr1 to 0\n      set cc1 to 4\n      set cr2 to 0\n      set cc2 to 5\n      set cr3 to 1\n      set cc3 to 4\n      set cr4 to 1\n      set cc4 to 5\n    IF ptype = 3 THEN:\n      set cr1 to 0\n      set cc1 to 4\n      set cr2 to 1\n      set cc2 to 3\n      set cr3 to 1\n      set cc3 to 4\n      set cr4 to 1\n      set cc4 to 5\n    IF ptype = 4 THEN:\n      set cr1 to 0\n      set cc1 to 4\n      set cr2 to 0\n      set cc2 to 5\n      set cr3 to 1\n      set cc3 to 3\n      set cr4 to 1\n      set cc4 to 4\n    IF ptype = 5 THEN:\n      set cr1 to 0\n      set cc1 to 3\n      set cr2 to 0\n      set cc2 to 4\n      set cr3 to 1\n      set cc3 to 4\n      set cr4 to 1\n      set cc4 to 5\n    IF ptype = 6 THEN:\n      set cr1 to 0\n      set cc1 to 3\n      set cr2 to 1\n      set cc2 to 3\n      set cr3 to 1\n      set cc3 to 4\n      set cr4 to 1\n      set cc4 to 5\n    IF ptype = 7 THEN:\n      set cr1 to 0\n      set cc1 to 5\n      set cr2 to 1\n      set cc2 to 3\n      set cr3 to 1\n      set cc3 to 4\n      set cr4 to 1\n      set cc4 to 5\n\n  # Compact the well downward, discarding full rows and scoring each.\n  DEFINE FAST clear full lines:\n    set j to 19\n    set r to 19\n    REPEAT 20:\n      set c to 0\n      set tmp to 0\n      REPEAT 10:\n        read cell r c\n        IF cell > 0 THEN:\n          change tmp by 1\n        change c by 1\n      IF not (tmp = 10) THEN:\n        set c to 0\n        REPEAT 10:\n          read cell r c\n          set cell j c to cell\n          change c by 1\n        change j by -1\n      ELSE:\n        change score by 1\n      change r by -1\n    REPEAT UNTIL j < 0:\n      set c to 0\n      REPEAT 10:\n        set cell j c to 0\n        change c by 1\n      change j by -1\n\n  DEFINE draw well:\n    set pen size to 3\n    set pen color to #4488ff\n    pen up\n    go to x: (-80) y: 170\n    pen down\n    go to x: 80 y: 170\n    go to x: 80 y: (-150)\n    go to x: (-80) y: (-150)\n    go to x: (-80) y: 170\n    pen up\n\n  DEFINE FAST render:\n    clear\n    draw well\n    set r to 0\n    REPEAT 20:\n      set c to 0\n      REPEAT 10:\n        read cell r c\n        IF cell > 0 THEN:\n          set color effect to (cell * 25)\n          go to x: ((c * 16) - 72) y: (162 - (r * 16))\n          stamp\n        change c by 1\n      change r by 1\n    set color effect to (ptype * 25)\n    go to x: ((cc1 * 16) - 72) y: (162 - (cr1 * 16))\n    stamp\n    go to x: ((cc2 * 16) - 72) y: (162 - (cr2 * 16))\n    stamp\n    go to x: ((cc3 * 16) - 72) y: (162 - (cr3 * 16))\n    stamp\n    go to x: ((cc4 * 16) - 72) y: (162 - (cr4 * 16))\n    stamp\n\n  WHEN flag clicked:\n    set size to 16\n    hide\n    show variable score\n    reset board\n    set score to 0\n    spawn piece\n    render\n    FOREVER:\n      move piece 1 0\n      IF canmove = 0 THEN:\n        lock piece\n        clear full lines\n        spawn piece\n        set tr1 to cr1\n        set tc1 to cc1\n        set tr2 to cr2\n        set tc2 to cc2\n        set tr3 to cr3\n        set tc3 to cc3\n        set tr4 to cr4\n        set tc4 to cc4\n        test place\n        IF canmove = 0 THEN:\n          say \"Game Over\" for 2 seconds\n          stop all\n      render\n      wait 0.4 seconds\n\n  WHEN left arrow key pressed:\n    move piece 0 (-1)\n  WHEN right arrow key pressed:\n    move piece 0 1\n  WHEN down arrow key pressed:\n    move piece 1 0\n  WHEN up arrow key pressed:\n    rotate piece",
+  pong_2p: "# Pong (2 players) \u2014 left paddle W/S, right paddle up/down arrows. First to 5 wins.\nGLOBAL scoreL\nGLOBAL scoreR\nGLOBAL ballx\nGLOBAL bally\n\nSPRITE PaddleL:\n  SHAPE rect 16 90\n  WHEN flag clicked:\n    show variable scoreL\n    show variable scoreR\n    set ly to 0\n    go to x: -220 y: ly\n    show\n  WHEN flag clicked:\n    FOREVER:\n      IF key w pressed? THEN:\n        change ly by 8\n      IF key s pressed? THEN:\n        change ly by -8\n      IF ly > 140 THEN:\n        set ly to 140\n      IF ly < -140 THEN:\n        set ly to -140\n      go to x: -220 y: ly\n\nSPRITE PaddleR:\n  SHAPE rect 16 90\n  WHEN flag clicked:\n    set ry to 0\n    go to x: 220 y: ry\n    show\n  WHEN flag clicked:\n    FOREVER:\n      IF key up arrow pressed? THEN:\n        change ry by 8\n      IF key down arrow pressed? THEN:\n        change ry by -8\n      IF ry > 140 THEN:\n        set ry to 140\n      IF ry < -140 THEN:\n        set ry to -140\n      go to x: 220 y: ry\n\nSPRITE Ball:\n  SHAPE circle 18\n  WHEN flag clicked:\n    set scoreL to 0\n    set scoreR to 0\n    set ballx to 0\n    set bally to 0\n    set vx to 8\n    set vy to 5\n    go to x: ballx y: bally\n    show\n  WHEN flag clicked:\n    FOREVER:\n      change ballx by vx\n      change bally by vy\n      go to x: ballx y: bally\n      IF bally > 165 or bally < -165 THEN:\n        set vy to vy * -1\n      IF touching PaddleL THEN:\n        set vx to abs of vx\n      IF touching PaddleR THEN:\n        set vx to abs of vx * -1\n      IF ballx < -235 THEN:\n        change scoreR by 1\n        set ballx to 0\n        set bally to 0\n        go to x: ballx y: bally\n      IF ballx > 235 THEN:\n        change scoreL by 1\n        set ballx to 0\n        set bally to 0\n        go to x: ballx y: bally\n      IF scoreL > 4 or scoreR > 4 THEN:\n        say \"Game Over\" for 2 seconds\n        stop all",
+  pong_ai: "# Pong (vs AI) \u2014 you are the left paddle (W/S). The right paddle is a computer that\n# tracks the ball, reading the ball's position with \"y position of Ball\" (sensing_of).\nGLOBAL scoreL\nGLOBAL scoreR\n\nSPRITE PaddleL:\n  SHAPE rect 16 90\n  WHEN flag clicked:\n    show variable scoreL\n    show variable scoreR\n    set ly to 0\n    go to x: -220 y: ly\n    show\n  WHEN flag clicked:\n    FOREVER:\n      IF key w pressed? THEN:\n        change ly by 8\n      IF key s pressed? THEN:\n        change ly by -8\n      IF ly > 140 THEN:\n        set ly to 140\n      IF ly < -140 THEN:\n        set ly to -140\n      go to x: -220 y: ly\n\nSPRITE PaddleR:\n  SHAPE rect 16 90\n  WHEN flag clicked:\n    set ry to 0\n    go to x: 220 y: ry\n    show\n  WHEN flag clicked:\n    FOREVER:\n      set target to y position of Ball\n      IF target > ry + 6 THEN:\n        change ry by 5\n      IF target < ry - 6 THEN:\n        change ry by -5\n      IF ry > 140 THEN:\n        set ry to 140\n      IF ry < -140 THEN:\n        set ry to -140\n      go to x: 220 y: ry\n\nSPRITE Ball:\n  SHAPE circle 18\n  WHEN flag clicked:\n    set scoreL to 0\n    set scoreR to 0\n    set bx to 0\n    set by to 0\n    set vx to 8\n    set vy to 5\n    go to x: bx y: by\n    show\n  WHEN flag clicked:\n    FOREVER:\n      change bx by vx\n      change by by vy\n      go to x: bx y: by\n      IF by > 165 or by < -165 THEN:\n        set vy to vy * -1\n      IF touching PaddleL THEN:\n        set vx to abs of vx\n      IF touching PaddleR THEN:\n        set vx to abs of vx * -1\n      IF bx < -235 THEN:\n        change scoreR by 1\n        set bx to 0\n        set by to 0\n        go to x: bx y: by\n      IF bx > 235 THEN:\n        change scoreL by 1\n        set bx to 0\n        set by to 0\n        go to x: bx y: by\n      IF scoreL > 4 or scoreR > 4 THEN:\n        say \"Game Over\" for 2 seconds\n        stop all",
+  sokoban: "# Sokoban \u2014 push the boxes (orange) onto the goals (green). Arrow keys move.\n# The 8x7 level lives in two lists (walls/boxes + goals); custom blocks handle\n# movement, tile rendering, win detection, and advancing through 3 levels.\nGLOBAL level\nGLOBAL prow\nGLOBAL pcol\nGLOBAL nr\nGLOBAL nc\nGLOBAL br\nGLOBAL bc\nGLOBAL cell\nGLOBAL won\nGLOBAL gv\nGLOBAL bv\nGLOBAL r\nGLOBAL c\nGLOBAL i\n\nSPRITE Game:\n  LIST board\n  LIST goals\n  COSTUME wall square 40 #6b5344\n  COSTUME box square 34 #d9a441\n  COSTUME goal circle 14 #55c57a\n  COSTUME hero circle 30 #4c97ff\n\n  DEFINE set b (row) (col) to (v):\n    replace item ((row * 8) + col) + 1 of board with v\n\n  DEFINE set g (row) (col) to (v):\n    replace item ((row * 8) + col) + 1 of goals with v\n\n  DEFINE read b (row) (col):\n    set cell to item ((row * 8) + col) + 1 of board\n\n  DEFINE FAST init level:\n    delete all of board\n    delete all of goals\n    REPEAT 56:\n      add 0 to board\n      add 0 to goals\n    set r to 0\n    REPEAT 7:\n      set c to 0\n      REPEAT 8:\n        IF r = 0 or r = 6 or c = 0 or c = 7 THEN:\n          set b r c to 1\n        change c by 1\n      change r by 1\n    IF level = 1 THEN:\n      set b 2 3 to 2\n      set b 4 3 to 2\n      set g 2 5 to 1\n      set g 4 5 to 1\n      set prow to 3\n      set pcol to 1\n    IF level = 2 THEN:\n      set b 1 3 to 2\n      set b 3 3 to 2\n      set b 5 3 to 2\n      set g 1 5 to 1\n      set g 3 5 to 1\n      set g 5 5 to 1\n      set prow to 3\n      set pcol to 1\n    IF level = 3 THEN:\n      set b 2 4 to 2\n      set b 4 4 to 2\n      set g 2 2 to 1\n      set g 4 2 to 1\n      set prow to 3\n      set pcol to 5\n    set won to 0\n\n  DEFINE FAST render:\n    clear\n    set size to 100\n    set r to 0\n    REPEAT 7:\n      set c to 0\n      REPEAT 8:\n        set gv to item ((r * 8) + c) + 1 of goals\n        IF gv = 1 THEN:\n          switch costume to goal\n          go to x: (-140) + (c * 40) y: (120) - (r * 40)\n          stamp\n        read b r c\n        IF cell = 1 THEN:\n          switch costume to wall\n          go to x: (-140) + (c * 40) y: (120) - (r * 40)\n          stamp\n        IF cell = 2 THEN:\n          switch costume to box\n          go to x: (-140) + (c * 40) y: (120) - (r * 40)\n          stamp\n        change c by 1\n      change r by 1\n    switch costume to hero\n    go to x: (-140) + (pcol * 40) y: (120) - (prow * 40)\n    stamp\n\n  DEFINE check win:\n    set won to 1\n    set i to 1\n    REPEAT 56:\n      set gv to item i of goals\n      set bv to item i of board\n      IF gv = 1 THEN:\n        IF not bv = 2 THEN:\n          set won to 0\n      change i by 1\n\n  DEFINE try move (dr) (dc):\n    set nr to prow + dr\n    set nc to pcol + dc\n    read b nr nc\n    IF cell = 0 THEN:\n      set prow to nr\n      set pcol to nc\n    IF cell = 2 THEN:\n      set br to nr + dr\n      set bc to nc + dc\n      read b br bc\n      IF cell = 0 THEN:\n        set b nr nc to 0\n        set b br bc to 2\n        set prow to nr\n        set pcol to nc\n    render\n    check win\n    IF won = 1 THEN:\n      change level by 1\n      IF level > 3 THEN:\n        say \"All levels solved!\" for 3 seconds\n        stop all\n      ELSE:\n        set won to 0\n        init level\n        render\n        say \"Level \" join level for 1.5 seconds\n\n  WHEN flag clicked:\n    hide\n    set level to 1\n    init level\n    render\n\n  WHEN up arrow key pressed:\n    try move -1 0\n  WHEN down arrow key pressed:\n    try move 1 0\n  WHEN left arrow key pressed:\n    try move 0 -1\n  WHEN right arrow key pressed:\n    try move 0 1",
+  invaders: "# Space Invaders \u2014 move with arrow keys, space to shoot. Bullets and enemies are\n# clones; enemies descend and are destroyed on a bullet hit.\nGLOBAL score\nGLOBAL bulletx\nGLOBAL bullety\n\nSPRITE Player:\n  SHAPE triangle 38\n  WHEN flag clicked:\n    show variable score\n    set score to 0\n    set px to 0\n    go to x: px y: -150\n    show\n  WHEN flag clicked:\n    FOREVER:\n      IF score > 7 THEN:\n        say \"You Win!\" for 3 seconds\n        stop all\n      IF key left arrow pressed? THEN:\n        change px by -7\n      IF key right arrow pressed? THEN:\n        change px by 7\n      IF px > 220 THEN:\n        set px to 220\n      IF px < -220 THEN:\n        set px to -220\n      go to x: px y: -150\n  WHEN space key pressed:\n    set bulletx to px\n    set bullety to -130\n    broadcast \"shoot\"\n\nSPRITE Bullet:\n  SHAPE rect 6 16\n  WHEN flag clicked:\n    set role to 0\n    hide\n  # Only the original fires; clones set role 1 so a single press = a single\n  # bullet (otherwise every live bullet would spawn another on each shot).\n  WHEN I receive \"shoot\":\n    IF role = 0 THEN:\n      go to x: bulletx y: bullety\n      create clone of myself\n  WHEN I start as a clone:\n    set role to 1\n    show\n    REPEAT UNTIL y position > 170:\n      change y by 12\n      wait 0.01 seconds\n    delete this clone\n\nSPRITE Enemy:\n  SHAPE square 26\n  WHEN flag clicked:\n    hide\n    set ex to -180\n    REPEAT 8:\n      go to x: ex y: 140\n      create clone of myself\n      change ex by 50\n  WHEN I start as a clone:\n    show\n    FOREVER:\n      change y by -1\n      IF y position < -140 THEN:\n        say \"Invaded!\" for 2 seconds\n        stop all\n      wait 0.2 seconds\n  WHEN I start as a clone:\n    FOREVER:\n      IF touching Bullet THEN:\n        change score by 1\n        delete this clone\n      wait 0.03 seconds",
+  flappy: "# Flappy \u2014 press space to flap. Pipe pairs scroll in from the right with a gap;\n# touching a pipe or the floor/ceiling ends the game.\nGLOBAL score\nGLOBAL gapy\n\nSPRITE Bird:\n  SHAPE circle 30\n  WHEN flag clicked:\n    show variable score\n    set score to 0\n    set birdy to 0\n    set vy to 0\n    go to x: -120 y: birdy\n    show\n  WHEN space key pressed:\n    set vy to 8\n  WHEN flag clicked:\n    FOREVER:\n      change vy by -0.6\n      change birdy by vy\n      go to x: -120 y: birdy\n      IF birdy < -170 or birdy > 175 THEN:\n        say \"Game Over\" for 2 seconds\n        stop all\n      IF touching Pipe THEN:\n        say \"Game Over\" for 2 seconds\n        stop all\n      wait 0.02 seconds\n\nSPRITE Pipe:\n  SHAPE rect 60 220\n  WHEN flag clicked:\n    hide\n  WHEN flag clicked:\n    FOREVER:\n      set gapy to pick random -60 to 60\n      go to x: 240 y: gapy + 190\n      create clone of myself\n      go to x: 240 y: gapy - 190\n      create clone of myself\n      wait 2.4 seconds\n  WHEN I start as a clone:\n    show\n    REPEAT UNTIL x position < -240:\n      change x by -4\n      wait 0.02 seconds\n    delete this clone",
+  tictactoe: "# Tic-Tac-Toe (2 players) \u2014 click a cell to place your mark. Red = X (player 1),\n# blue = O (player 2). The 3x3 board is a 9-cell list; a custom block checks the\n# eight winning lines. Cells are drawn with the pen, color-coded by mark.\nGLOBAL turn\nGLOBAL winner\nGLOBAL col\nGLOBAL row\nGLOBAL i\nGLOBAL v\nGLOBAL va\nGLOBAL vb\nGLOBAL vc\n\nSPRITE Board:\n  LIST board\n  COSTUME blank tile \"\" #dfe9ff\n  COSTUME x tile \"X\" #ffffff #e63946\n  COSTUME o tile \"O\" #ffffff #457b9d\n\n  DEFINE FAST reset:\n    delete all of board\n    REPEAT 9:\n      add 0 to board\n    set turn to 1\n    set winner to 0\n\n  DEFINE check line (a) (b) (c):\n    set va to item a of board\n    set vb to item b of board\n    set vc to item c of board\n    IF va > 0 and va = vb and vb = vc THEN:\n      set winner to va\n\n  DEFINE check winner:\n    set winner to 0\n    check line 1 2 3\n    check line 4 5 6\n    check line 7 8 9\n    check line 1 4 7\n    check line 2 5 8\n    check line 3 6 9\n    check line 1 5 9\n    check line 3 5 7\n\n  DEFINE FAST render:\n    clear\n    set i to 0\n    REPEAT 9:\n      set v to item (i + 1) of board\n      IF v = 0 THEN:\n        switch costume to blank\n      IF v = 1 THEN:\n        switch costume to x\n      IF v = 2 THEN:\n        switch costume to o\n      go to x: (-80) + ((i mod 3) * 80) y: (80) - ((floor of (i / 3)) * 80)\n      stamp\n      change i by 1\n\n  DEFINE place at (r) (c):\n    set i to (r * 3) + c\n    IF winner = 0 and item (i + 1) of board = 0 THEN:\n      replace item (i + 1) of board with turn\n      check winner\n      render\n      IF winner > 0 THEN:\n        say \"Winner: player \" join winner for 3 seconds\n        stop all\n      IF winner = 0 THEN:\n        IF board contains 0 THEN:\n          IF turn = 1 THEN:\n            set turn to 2\n          ELSE:\n            set turn to 1\n        ELSE:\n          say \"Draw!\" for 3 seconds\n          stop all\n\n  WHEN flag clicked:\n    set size to 100\n    hide\n    reset\n    render\n    FOREVER:\n      IF mouse down? THEN:\n        set col to floor of ((mouse x + 120) / 80)\n        set row to floor of ((120 - mouse y) / 80)\n        IF col > -1 and col < 3 and row > -1 and row < 3 THEN:\n          place at row col\n        wait until not mouse down?\n      wait 0.02 seconds",
+  tictactoe_ai: "# Tic-Tac-Toe (vs AI) \u2014 you are X (red), the computer is O (blue). Click a cell.\n# The AI (a custom block) tries to win, else blocks your winning line, else takes\n# the centre, else the first free cell \u2014 a genuine little opponent built from lists.\nGLOBAL turn\nGLOBAL winner\nGLOBAL col\nGLOBAL row\nGLOBAL i\nGLOBAL v\nGLOBAL va\nGLOBAL vb\nGLOBAL vc\nGLOBAL cand\nGLOBAL k\nGLOBAL done\n\nSPRITE Board:\n  LIST board\n  COSTUME blank tile \"\" #dfe9ff\n  COSTUME x tile \"X\" #ffffff #e63946\n  COSTUME o tile \"O\" #ffffff #457b9d\n\n  DEFINE FAST reset:\n    delete all of board\n    REPEAT 9:\n      add 0 to board\n    set turn to 1\n    set winner to 0\n\n  DEFINE check line (a) (b) (c):\n    set va to item a of board\n    set vb to item b of board\n    set vc to item c of board\n    IF va > 0 and va = vb and vb = vc THEN:\n      set winner to va\n\n  DEFINE check winner:\n    set winner to 0\n    check line 1 2 3\n    check line 4 5 6\n    check line 7 8 9\n    check line 1 4 7\n    check line 2 5 8\n    check line 3 6 9\n    check line 1 5 9\n    check line 3 5 7\n\n  DEFINE FAST render:\n    clear\n    set i to 0\n    REPEAT 9:\n      set v to item (i + 1) of board\n      IF v = 0 THEN:\n        switch costume to blank\n      IF v = 1 THEN:\n        switch costume to x\n      IF v = 2 THEN:\n        switch costume to o\n      go to x: (-80) + ((i mod 3) * 80) y: (80) - ((floor of (i / 3)) * 80)\n      stamp\n      change i by 1\n\n  DEFINE place at (r) (c):\n    set i to (r * 3) + c\n    IF winner = 0 and item (i + 1) of board = 0 THEN:\n      replace item (i + 1) of board with 1\n      check winner\n      render\n      IF winner > 0 THEN:\n        say \"You win!\" for 3 seconds\n        stop all\n      IF winner = 0 THEN:\n        IF board contains 0 THEN:\n          set turn to 2\n        ELSE:\n          say \"Draw!\" for 3 seconds\n          stop all\n\n  DEFINE find win for (p):\n    set cand to 0\n    set k to 1\n    REPEAT 9:\n      IF cand = 0 and item k of board = 0 THEN:\n        replace item k of board with p\n        check winner\n        IF winner = p THEN:\n          set cand to k\n        replace item k of board with 0\n        set winner to 0\n      change k by 1\n\n  DEFINE place mark (k):\n    replace item k of board with 2\n    check winner\n    render\n    IF winner > 0 THEN:\n      say \"Computer wins!\" for 3 seconds\n      stop all\n    IF winner = 0 THEN:\n      IF board contains 0 THEN:\n        set turn to 1\n      ELSE:\n        say \"Draw!\" for 3 seconds\n        stop all\n\n  DEFINE ai move:\n    find win for 2\n    IF cand > 0 THEN:\n      place mark cand\n    ELSE:\n      find win for 1\n      IF cand > 0 THEN:\n        place mark cand\n      ELSE:\n        IF item 5 of board = 0 THEN:\n          place mark 5\n        ELSE:\n          set done to 0\n          set k to 1\n          REPEAT 9:\n            IF done = 0 and item k of board = 0 THEN:\n              place mark k\n              set done to 1\n            change k by 1\n\n  WHEN flag clicked:\n    set size to 100\n    hide\n    reset\n    render\n    FOREVER:\n      IF mouse down? and turn = 1 THEN:\n        set col to floor of ((mouse x + 120) / 80)\n        set row to floor of ((120 - mouse y) / 80)\n        IF col > -1 and col < 3 and row > -1 and row < 3 THEN:\n          place at row col\n        IF turn = 2 and winner = 0 THEN:\n          ai move\n        wait until not mouse down?\n      wait 0.02 seconds",
+  animation: "# Animation & sound \u2014 the walker cycles through its costumes to \"walk\" and beeps\n# each step, then wraps around the screen. Shows COSTUME frames and SOUND tones.\nSPRITE Walker:\n  SHAPE square 40 #ff6680\n  COSTUME frame2 circle 44 #59c059\n  COSTUME frame3 triangle 44 #ffab19\n  SOUND step 520\n  WHEN flag clicked:\n    set size to 120\n    go to x: -200 y: 0\n    show\n    FOREVER:\n      next costume\n      play sound \"step\"\n      change px by 15\n      go to x: px y: 0\n      IF px > 210 THEN:\n        set px to -210\n      wait 0.15 seconds",
+  g2048: "// 2048 \u2014 arrow keys slide the tiles; equal tiles merge and a new tile appears.\n// The 4x4 board is a 16-cell list; a custom block slides+merges one line, reused\n// for all four directions. Tiles are colour-coded by value (bigger = warmer).\nGLOBAL score\nGLOBAL moved\nGLOBAL p\nGLOBAL v\nGLOBAL old\nGLOBAL i\nGLOBAL idx\nGLOBAL empties\nGLOBAL nv\nGLOBAL done\nGLOBAL r\nGLOBAL c\n\nSPRITE Board:\n  LIST grid\n  LIST linebuf\n  COSTUME blank tile \"\" #cdc1b4\n  COSTUME t2 tile \"2\" #eee4da #776e65\n  COSTUME t4 tile \"4\" #ede0c8 #776e65\n  COSTUME t8 tile \"8\" #f2b179 #ffffff\n  COSTUME t16 tile \"16\" #f59563 #ffffff\n  COSTUME t32 tile \"32\" #f67c5f #ffffff\n  COSTUME t64 tile \"64\" #f65e3b #ffffff\n  COSTUME t128 tile \"128\" #edcf72 #ffffff\n  COSTUME t256 tile \"256\" #edcc61 #ffffff\n  COSTUME t512 tile \"512\" #edc850 #ffffff\n  COSTUME t1024 tile \"1024\" #edc53f #ffffff\n  COSTUME t2048 tile \"2048\" #edc22e #ffffff\n\n  DEFINE FAST reset:\n    delete all of grid\n    REPEAT 16:\n      add 0 to grid\n    set score to 0\n    spawn\n    spawn\n\n  DEFINE addcell (a):\n    set v to item a of grid\n    IF not v = 0 THEN:\n      add v to linebuf\n\n  DEFINE writeback (a) (slot):\n    set old to item a of grid\n    IF slot > length of linebuf THEN:\n      replace item a of grid with 0\n    ELSE:\n      replace item a of grid with item slot of linebuf\n    IF not old = item a of grid THEN:\n      set moved to 1\n\n  DEFINE slide (a) (b) (c) (d):\n    delete all of linebuf\n    addcell a\n    addcell b\n    addcell c\n    addcell d\n    set p to 1\n    REPEAT UNTIL p > (length of linebuf) - 1:\n      IF item p of linebuf = item (p + 1) of linebuf THEN:\n        replace item p of linebuf with (item p of linebuf) * 2\n        change score by item p of linebuf\n        delete (p + 1) of linebuf\n      change p by 1\n    writeback a 1\n    writeback b 2\n    writeback c 3\n    writeback d 4\n\n  DEFINE spawn:\n    set empties to 0\n    set i to 1\n    REPEAT 16:\n      IF item i of grid = 0 THEN:\n        change empties by 1\n      change i by 1\n    IF empties > 0 THEN:\n      set nv to 2\n      IF pick random 1 to 10 = 1 THEN:\n        set nv to 4\n      set done to 0\n      REPEAT UNTIL done = 1:\n        set idx to pick random 1 to 16\n        IF item idx of grid = 0 THEN:\n          replace item idx of grid with nv\n          set done to 1\n\n  DEFINE FAST render:\n    clear\n    set i to 0\n    REPEAT 16:\n      set v to item (i + 1) of grid\n      set r to floor of (i / 4)\n      set c to i mod 4\n      IF v = 0 THEN:\n        switch costume to blank\n      ELSE:\n        switch costume to (\"t\" join v)\n      go to x: (-120) + (c * 80) y: (120) - (r * 80)\n      stamp\n      change i by 1\n\n  DEFINE move left:\n    set moved to 0\n    slide 1 2 3 4\n    slide 5 6 7 8\n    slide 9 10 11 12\n    slide 13 14 15 16\n    IF moved = 1 THEN:\n      spawn\n    render\n\n  DEFINE move right:\n    set moved to 0\n    slide 4 3 2 1\n    slide 8 7 6 5\n    slide 12 11 10 9\n    slide 16 15 14 13\n    IF moved = 1 THEN:\n      spawn\n    render\n\n  DEFINE move up:\n    set moved to 0\n    slide 1 5 9 13\n    slide 2 6 10 14\n    slide 3 7 11 15\n    slide 4 8 12 16\n    IF moved = 1 THEN:\n      spawn\n    render\n\n  DEFINE move down:\n    set moved to 0\n    slide 13 9 5 1\n    slide 14 10 6 2\n    slide 15 11 7 3\n    slide 16 12 8 4\n    IF moved = 1 THEN:\n      spawn\n    render\n\n  WHEN flag clicked:\n    show variable score\n    set size to 100\n    hide\n    reset\n    render\n\n  WHEN left arrow key pressed:\n    move left\n  WHEN right arrow key pressed:\n    move right\n  WHEN up arrow key pressed:\n    move up\n  WHEN down arrow key pressed:\n    move down",
+  maze: "// Maze chase \u2014 eat the dots (green), avoid the red ghost, which greedily hunts you\n// across an 11x9 wall grid. Arrow keys move. Grid: 1=wall, 0=dot, 2=eaten/floor.\nGLOBAL score\nGLOBAL alive\nGLOBAL prow\nGLOBAL pcol\nGLOBAL grow\nGLOBAL gcol\nGLOBAL nr\nGLOBAL nc\nGLOBAL cell\nGLOBAL gdr\nGLOBAL gdc\nGLOBAL moved\nGLOBAL r\nGLOBAL c\n\nSPRITE Game:\n  LIST grid\n  COSTUME wall square 30 #2b3a67\n  COSTUME dot circle 8 #ffd54a\n  COSTUME hero circle 24 #ffe14d\n  COSTUME ghost circle 24 #e63946\n\n  DEFINE setc (row) (col) (v):\n    replace item ((row * 11) + col) + 1 of grid with v\n\n  DEFINE readc (row) (col):\n    set cell to item ((row * 11) + col) + 1 of grid\n\n  DEFINE FAST init maze:\n    delete all of grid\n    REPEAT 99:\n      add 0 to grid\n    set r to 0\n    REPEAT 9:\n      set c to 0\n      REPEAT 11:\n        IF r = 0 or r = 8 or c = 0 or c = 10 THEN:\n          setc r c 1\n        change c by 1\n      change r by 1\n    setc 2 3 1\n    setc 2 4 1\n    setc 2 5 1\n    setc 6 5 1\n    setc 6 6 1\n    setc 6 7 1\n    setc 4 8 1\n    setc 4 2 1\n    set prow to 7\n    set pcol to 1\n    setc 7 1 2\n    set grow to 1\n    set gcol to 9\n    setc 1 9 2\n    set score to 0\n    set alive to 1\n\n  DEFINE FAST render:\n    clear\n    set size to 100\n    set r to 0\n    REPEAT 9:\n      set c to 0\n      REPEAT 11:\n        readc r c\n        IF cell = 1 THEN:\n          switch costume to wall\n          go to x: (-150) + (c * 30) y: (120) - (r * 30)\n          stamp\n        IF cell = 0 THEN:\n          switch costume to dot\n          go to x: (-150) + (c * 30) y: (120) - (r * 30)\n          stamp\n        change c by 1\n      change r by 1\n    switch costume to hero\n    go to x: (-150) + (pcol * 30) y: (120) - (prow * 30)\n    stamp\n    switch costume to ghost\n    go to x: (-150) + (gcol * 30) y: (120) - (grow * 30)\n    stamp\n\n  DEFINE move player (dr) (dc):\n    set nr to prow + dr\n    set nc to pcol + dc\n    readc nr nc\n    IF not cell = 1 THEN:\n      IF cell = 0 THEN:\n        change score by 1\n        setc nr nc 2\n      set prow to nr\n      set pcol to nc\n    render\n    IF not (grid contains 0) THEN:\n      say \"You win! All dots eaten!\" for 3 seconds\n      stop all\n    IF prow = grow and pcol = gcol THEN:\n      set alive to 0\n      say \"Caught!\" for 2 seconds\n      stop all\n\n  DEFINE ghost step:\n    set gdr to 0\n    set gdc to 0\n    IF prow > grow THEN:\n      set gdr to 1\n    IF prow < grow THEN:\n      set gdr to -1\n    IF pcol > gcol THEN:\n      set gdc to 1\n    IF pcol < gcol THEN:\n      set gdc to -1\n    set moved to 0\n    IF not gdr = 0 THEN:\n      readc (grow + gdr) gcol\n      IF not cell = 1 THEN:\n        set grow to grow + gdr\n        set moved to 1\n    IF moved = 0 and not gdc = 0 THEN:\n      readc grow (gcol + gdc)\n      IF not cell = 1 THEN:\n        set gcol to gcol + gdc\n\n  WHEN flag clicked:\n    show variable score\n    hide\n    init maze\n    render\n\n  WHEN flag clicked:\n    FOREVER:\n      IF alive = 1 THEN:\n        ghost step\n        render\n        IF grow = prow and gcol = pcol THEN:\n          set alive to 0\n          say \"Caught!\" for 2 seconds\n          stop all\n      wait 0.4 seconds\n\n  WHEN up arrow key pressed:\n    move player -1 0\n  WHEN down arrow key pressed:\n    move player 1 0\n  WHEN left arrow key pressed:\n    move player 0 -1\n  WHEN right arrow key pressed:\n    move player 0 1",
+  connect4: "// Connect Four (vs AI) \u2014 click a column to drop your red disc. The yellow computer\n// tries to win, else blocks your three-in-a-row, else plays centre. 7x6 board in a\n// list; a custom block checks every 4-in-a-row window (horizontal/vertical/diagonal).\nGLOBAL turn\nGLOBAL win\nGLOBAL over\nGLOBAL col\nGLOBAL row\nGLOBAL r\nGLOBAL c\nGLOBAL i\nGLOBAL cand\nGLOBAL cnt\nGLOBAL k\nGLOBAL placed\nGLOBAL lastrow\nGLOBAL v\nGLOBAL cell\n\nSPRITE Game:\n  LIST board\n  COSTUME slot square 50 #1e4fd8\n  COSTUME empty circle 40 #dfe7ff\n  COSTUME red circle 40 #e63946\n  COSTUME yellow circle 40 #ffd23f\n\n  DEFINE FAST reset:\n    delete all of board\n    REPEAT 42:\n      add 0 to board\n    set turn to 1\n    set win to 0\n    set over to 0\n\n  DEFINE readc (rr) (cc):\n    set cell to item ((rr * 7) + cc) + 1 of board\n\n  DEFINE setc (rr) (cc) (vv):\n    replace item ((rr * 7) + cc) + 1 of board with vv\n\n  DEFINE drop (cc) (player):\n    set placed to 0\n    set row to 5\n    REPEAT 6:\n      readc row cc\n      IF placed = 0 and cell = 0 THEN:\n        setc row cc player\n        set lastrow to row\n        set placed to 1\n      change row by -1\n\n  DEFINE line4 (r0) (c0) (dr) (dc) (p):\n    set cnt to 0\n    set i to 0\n    REPEAT 4:\n      readc (r0 + (i * dr)) (c0 + (i * dc))\n      IF cell = p THEN:\n        change cnt by 1\n      change i by 1\n    IF cnt = 4 THEN:\n      set win to 1\n\n  DEFINE FAST check win for (p):\n    set win to 0\n    set r to 0\n    REPEAT 6:\n      set c to 0\n      REPEAT 4:\n        line4 r c 0 1 p\n        change c by 1\n      change r by 1\n    set r to 0\n    REPEAT 3:\n      set c to 0\n      REPEAT 7:\n        line4 r c 1 0 p\n        change c by 1\n      change r by 1\n    set r to 0\n    REPEAT 3:\n      set c to 0\n      REPEAT 4:\n        line4 r c 1 1 p\n        change c by 1\n      change r by 1\n    set r to 0\n    REPEAT 3:\n      set c to 3\n      REPEAT 4:\n        line4 r c 1 -1 p\n        change c by 1\n      change r by 1\n\n  DEFINE FAST render:\n    clear\n    set size to 100\n    set i to 0\n    REPEAT 42:\n      set v to item (i + 1) of board\n      set r to floor of (i / 7)\n      set c to i mod 7\n      switch costume to slot\n      go to x: (-150) + (c * 50) y: (125) - (r * 50)\n      stamp\n      IF v = 0 THEN:\n        switch costume to empty\n      IF v = 1 THEN:\n        switch costume to red\n      IF v = 2 THEN:\n        switch costume to yellow\n      go to x: (-150) + (c * 50) y: (125) - (r * 50)\n      stamp\n      change i by 1\n\n  DEFINE ai move:\n    set cand to -1\n    set k to 0\n    REPEAT 7:\n      IF cand = -1 THEN:\n        drop k 2\n        IF placed = 1 THEN:\n          check win for 2\n          IF win = 1 THEN:\n            set cand to k\n          setc lastrow k 0\n      change k by 1\n    IF cand = -1 THEN:\n      set k to 0\n      REPEAT 7:\n        IF cand = -1 THEN:\n          drop k 1\n          IF placed = 1 THEN:\n            check win for 1\n            IF win = 1 THEN:\n              set cand to k\n            setc lastrow k 0\n        change k by 1\n    IF cand > -1 THEN:\n      drop cand 2\n    IF cand = -1 THEN:\n      drop 3 2\n      IF placed = 0 THEN:\n        set k to 0\n        REPEAT 7:\n          IF placed = 0 THEN:\n            drop k 2\n          change k by 1\n    check win for 2\n    render\n    IF win = 1 THEN:\n      set over to 1\n      say \"Computer wins!\" for 3 seconds\n      stop all\n    IF not (board contains 0) THEN:\n      set over to 1\n      say \"Draw!\" for 3 seconds\n      stop all\n    set turn to 1\n\n  WHEN flag clicked:\n    hide\n    set size to 100\n    reset\n    render\n    FOREVER:\n      IF mouse down? and turn = 1 and over = 0 THEN:\n        set col to floor of ((mouse x + 175) / 50)\n        IF col > -1 and col < 7 THEN:\n          drop col 1\n          IF placed = 1 THEN:\n            check win for 1\n            render\n            IF win = 1 THEN:\n              set over to 1\n              say \"You win!\" for 3 seconds\n              stop all\n            IF not (board contains 0) THEN:\n              set over to 1\n              say \"Draw!\" for 3 seconds\n              stop all\n            set turn to 2\n            ai move\n        wait until not mouse down?\n      wait 0.02 seconds",
+  minesweeper: "// Minesweeper \u2014 click to reveal a cell; press F to flag/unflag the cell under the\n// mouse. Clicking a mine ends the game; an empty (0-neighbour) cell flood-fills the\n// connected region via a worklist queue. 9x9 grid, 10 mines. Revealed cells show their\n// neighbour count (1-8, classic colours); hidden = grey, flagged = F, mine = red.\nGLOBAL over\nGLOBAL i\nGLOBAL r\nGLOBAL c\nGLOBAL cnt\nGLOBAL ci\nGLOBAL qi\nGLOBAL fr\nGLOBAL fc\nGLOBAL nidx\nGLOBAL placed\nGLOBAL col\nGLOBAL row\n\nSPRITE Game:\n  LIST mine\n  LIST revealed\n  LIST adj\n  LIST queue\n  COSTUME covered tile \"\" #9aa7b8\n  COSTUME empty tile \"\" #d7dde6\n  COSTUME flag tile \"F\" #9aa7b8 #d32f2f\n  COSTUME mine tile \"*\" #e84855 #ffffff\n  COSTUME n1 tile \"1\" #d7dde6 #1976d2\n  COSTUME n2 tile \"2\" #d7dde6 #388e3c\n  COSTUME n3 tile \"3\" #d7dde6 #d32f2f\n  COSTUME n4 tile \"4\" #d7dde6 #512da8\n  COSTUME n5 tile \"5\" #d7dde6 #b71c1c\n  COSTUME n6 tile \"6\" #d7dde6 #00838f\n  COSTUME n7 tile \"7\" #d7dde6 #212121\n  COSTUME n8 tile \"8\" #d7dde6 #616161\n\n  DEFINE countmine (nr) (nc):\n    IF nr > -1 and nr < 9 and nc > -1 and nc < 9 THEN:\n      IF item ((nr * 9) + nc) + 1 of mine = 1 THEN:\n        change cnt by 1\n\n  DEFINE FAST reset:\n    delete all of mine\n    delete all of revealed\n    delete all of adj\n    delete all of queue\n    REPEAT 81:\n      add 0 to mine\n      add 0 to revealed\n      add 0 to adj\n    set placed to 0\n    REPEAT UNTIL placed = 10:\n      set ci to pick random 1 to 81\n      IF item ci of mine = 0 THEN:\n        replace item ci of mine with 1\n        change placed by 1\n    set i to 0\n    REPEAT 81:\n      set r to floor of (i / 9)\n      set c to i mod 9\n      set cnt to 0\n      countmine (r - 1) (c - 1)\n      countmine (r - 1) c\n      countmine (r - 1) (c + 1)\n      countmine r (c - 1)\n      countmine r (c + 1)\n      countmine (r + 1) (c - 1)\n      countmine (r + 1) c\n      countmine (r + 1) (c + 1)\n      replace item (i + 1) of adj with cnt\n      change i by 1\n    set over to 0\n\n  DEFINE pushn (nr) (nc):\n    IF nr > -1 and nr < 9 and nc > -1 and nc < 9 THEN:\n      set nidx to ((nr * 9) + nc) + 1\n      IF item nidx of revealed = 0 and item nidx of mine = 0 THEN:\n        add nidx to queue\n\n  DEFINE flood (start):\n    delete all of queue\n    add start to queue\n    REPEAT UNTIL length of queue = 0:\n      set qi to item 1 of queue\n      delete 1 of queue\n      IF item qi of revealed = 0 THEN:\n        replace item qi of revealed with 1\n        IF item qi of adj = 0 THEN:\n          set fr to floor of ((qi - 1) / 9)\n          set fc to (qi - 1) mod 9\n          pushn (fr - 1) (fc - 1)\n          pushn (fr - 1) fc\n          pushn (fr - 1) (fc + 1)\n          pushn fr (fc - 1)\n          pushn fr (fc + 1)\n          pushn (fr + 1) (fc - 1)\n          pushn (fr + 1) fc\n          pushn (fr + 1) (fc + 1)\n\n  DEFINE reveal (cell):\n    IF item cell of revealed = 0 and over = 0 THEN:\n      IF item cell of mine = 1 THEN:\n        replace item cell of revealed with 1\n        set over to 1\n        render\n        say \"Boom!\" for 2 seconds\n        stop all\n      IF item cell of mine = 0 THEN:\n        IF item cell of adj = 0 THEN:\n          flood cell\n        IF item cell of adj > 0 THEN:\n          replace item cell of revealed with 1\n        render\n        check win\n\n  DEFINE check win:\n    set cnt to 0\n    set i to 1\n    REPEAT 81:\n      IF item i of mine = 0 and item i of revealed = 1 THEN:\n        change cnt by 1\n      change i by 1\n    IF cnt = 71 THEN:\n      set over to 1\n      say \"You cleared it!\" for 3 seconds\n      stop all\n\n  DEFINE FAST render:\n    clear\n    set size to 42\n    set i to 0\n    REPEAT 81:\n      set r to floor of (i / 9)\n      set c to i mod 9\n      IF item (i + 1) of revealed = 2 THEN:\n        switch costume to flag\n      IF item (i + 1) of revealed = 0 THEN:\n        switch costume to covered\n      IF item (i + 1) of revealed = 1 THEN:\n        IF item (i + 1) of mine = 1 THEN:\n          switch costume to mine\n        ELSE:\n          IF item (i + 1) of adj = 0 THEN:\n            switch costume to empty\n          ELSE:\n            switch costume to (\"n\" join (item (i + 1) of adj))\n      go to x: (-136) + (c * 34) y: (136) - (r * 34)\n      stamp\n      change i by 1\n\n  DEFINE toggle flag (cell):\n    IF over = 0 THEN:\n      IF item cell of revealed = 0 THEN:\n        replace item cell of revealed with 2\n        render\n      ELSE:\n        IF item cell of revealed = 2 THEN:\n          replace item cell of revealed with 0\n          render\n\n  WHEN flag clicked:\n    say \"Click a cell to reveal. Press F to flag a bomb.\" for 3 seconds\n\n  WHEN flag clicked:\n    set size to 42\n    hide\n    reset\n    render\n    FOREVER:\n      IF mouse down? and over = 0 THEN:\n        set col to floor of ((mouse x + 153) / 34)\n        set row to floor of ((153 - mouse y) / 34)\n        IF col > -1 and col < 9 and row > -1 and row < 9 THEN:\n          reveal (((row * 9) + col) + 1)\n        wait until not mouse down?\n      wait 0.02 seconds\n\n  WHEN f key pressed:\n    set col to floor of ((mouse x + 153) / 34)\n    set row to floor of ((153 - mouse y) / 34)\n    IF col > -1 and col < 9 and row > -1 and row < 9 THEN:\n      toggle flag (((row * 9) + col) + 1)",
+  // Uses the Planète Maths extension (auto-declared on compile). These phrases map to
+  // planetemaths_* blocks and transpile to real Python/JS.
+  planetemaths: "SPRITE Mathbot:\n  GLOBAL n\n  WHEN flag clicked:\n    say (\"factorial of 5 = \" join factorial of 5) for 2 seconds\n    say (\"min of 3 and 7 = \" join min of 3 and 7) for 1 seconds\n    say (\"2 to the power of 8 = \" join 2 to the power of 8) for 1 seconds\n    say (\"digits of 1234 sum to \" join sum of digits of 1234) for 2 seconds\n    say (\"pi is about \" join pi) for 2 seconds\n    set n to pick random 1 to 20\n    IF n is multiple of 2 THEN:\n      say (n join \" is even\") for 2 seconds\n    ELSE:\n      say (n join \" is odd\") for 2 seconds",
+  // Uses the Arrays & Vectors extension (auto-declared). Named arrays, 0-based.
+  arrays: "SPRITE Arraybot:\n  SHAPE square 46 #6b8e23\n  WHEN flag clicked:\n    new array \"nums\" = [5, 3, 8, 1]\n    push 12 to array \"nums\"\n    say (\"sum = \" join sum of array \"nums\") for 2 seconds\n    say (\"largest = \" join largest of array \"nums\") for 2 seconds\n    say (\"first item = \" join item 0 of array \"nums\") for 2 seconds\n    set item 1 of array \"nums\" to 99\n    say (\"after set: \" join array \"nums\" as text) for 2 seconds\n    IF array \"nums\" contains 8 THEN:\n      say \"the array has an 8\" for 2 seconds\n    new array \"counts\" = range 1 to 5\n    say (\"range 1..5 sums to \" join sum of array \"counts\") for 2 seconds",
+  // ---- Hardware: STC12 / 8051 -------------------------------------------------
+  // These are the examples for the C target. Everything above is a Scratch program and
+  // compiles to C only as a wall of "no equivalent" warnings — reasonably, since a
+  // sprite has no meaning on a microcontroller. These do the opposite: they declare
+  // real pins and compile to C that SDCC builds and a chip runs.
+  //
+  // They are excluded from the Python/JS transparency matrix on purpose: a pin block
+  // emits `_stc12.setPin(...)` against the driver, and the JS front end has no way to
+  // read that back. They round-trip pseudocode <-> blocks <-> C, which is the pair that
+  // matters for hardware.
+
+  stc_blink: "DEVICE STC12C5A60S2\nCLOCK 11059200\n\nPIN led1 = P1.0 OUTPUT ACTIVE LOW\nPIN led2 = P1.1 OUTPUT ACTIVE LOW\n\n# The smoke test for a fresh chip: alternate two LEDs, then flash them together.\n# ACTIVE LOW is the whole story of this pin \u2014 the chip sinks 20 mA but sources only\n# ~230 uA, so the LED is wired to +5V through a resistor and \"turn on\" writes a 0.\nWHEN flag clicked:\n  FOREVER:\n    REPEAT 6:\n      turn on led1\n      turn off led2\n      wait 0.15 seconds\n      turn off led1\n      turn on led2\n      wait 0.15 seconds\n    turn on led1\n    turn on led2\n    wait 1 seconds\n    turn off led1\n    turn off led2\n    wait 1 seconds",
+  stc_potentiometer: "DEVICE STC12C5A60S2\nCLOCK 11059200\n\nPIN led = P1.0 OUTPUT ACTIVE LOW\nPIN pot = P1.3 ANALOG\n\n# A potentiometer on P1.3 sets the blink rate. ANALOG pins live on P1 only \u2014\n# ADC channel n is physically P1.n, there is no mux to anywhere else.\nWHEN flag clicked:\n  FOREVER:\n    set reading to read pot\n    turn on led\n    wait (reading / 1000) seconds\n    turn off led\n    wait (reading / 1000) seconds",
+  stc_button: "DEVICE STC12C5A60S2\nCLOCK 11059200\n\nPIN led = P1.0 OUTPUT ACTIVE LOW\nPIN button = P3.2 INPUT ACTIVE LOW\n\n# A button between P3.2 and ground, so pressing it pulls the pin LOW \u2014\n# hence ACTIVE LOW, which lets the pseudocode read \"read button\" as pressed.\nWHEN flag clicked:\n  set count to 0\n  FOREVER:\n    wait until read button\n    change count by 1\n    turn on led\n    wait 0.25 seconds\n    turn off led\n    wait 0.25 seconds",
+  stc_two_scripts: "DEVICE STC12C5A60S2\nCLOCK 11059200\n\nPIN heartbeat = P1.0 OUTPUT ACTIVE LOW\nPIN signal = P1.1 OUTPUT ACTIVE LOW\n\n# Two scripts running at once. On a chip with no operating system this compiles to a\n# cooperative scheduler: a Timer-0 interrupt counts milliseconds and nothing else, and\n# each script becomes a state machine that yields at every wait AND at every loop\n# back-edge \u2014 which is Scratch's own rule, and what stops one busy loop starving the other.\nWHEN flag clicked:\n  FOREVER:\n    turn on heartbeat\n    wait 0.05 seconds\n    turn off heartbeat\n    wait 0.95 seconds\n\nWHEN flag clicked:\n  FOREVER:\n    REPEAT 3:\n      turn on signal\n      wait 0.1 seconds\n      turn off signal\n      wait 0.1 seconds\n    wait 2 seconds",
+  stc_pwm_fade: "DEVICE STC12C5A60S2\nCLOCK 11059200\n\nPIN led = P1.0 OUTPUT ACTIVE LOW\n\n# Brightness by hand: switch the pin faster than the eye can follow and vary how long\n# it stays on. The eye integrates over roughly 20 ms, so this reads as a fade rather\n# than as flicker. \"set led to <expression>\" writes a computed LEVEL \u2014 unlike\n# \"turn on\", a level is not inverted by ACTIVE LOW.\nWHEN flag clicked:\n  FOREVER:\n    REPEAT 20:\n      change duty by 1\n      REPEAT 12:\n        set led to 0\n        wait 0.0004 seconds\n        set led to 1\n        wait 0.0004 seconds\n    set duty to 0"
+};
+/* harmony default export */ __webpack_exports__["default"] = (examples);
+
+/***/ }),
+
 /***/ "./src/lib/screen-utils.js":
 /*!*********************************!*\
   !*** ./src/lib/screen-utils.js ***!
@@ -66339,22 +67665,22 @@ const stageSizeToTransform = _ref => {
   window.__potentiaShareInstalled = true;
   const SHARE_OPTIONS = [{
     name: 'Scratch',
-    description: 'Share your projects with the Scratch community! Connect with creators and explore amazing projects. Keep in mind that Scratch has some limitations on what your creations can do.',
+    description: 'Reach the official Scratch community. Note: Only works with standard Scratch blocks—projects using PotentiaMod or TurboWarp extensions will not load.',
     icon: 'https://cattymod.app/assets/scratch.svg',
     url: 'https://scratch.mit.edu'
   }, {
     name: 'PenguinMod',
-    description: 'Share your project with a PeguinMod community! Great for better Scratchers!',
+    description: 'Publish to PenguinMod with a better support. Note: Only supports Scratch, PenguinMod and TurboWarp extensions.',
     icon: 'https://cattymod.app/assets/penguinmod.svg',
     url: 'https://penguinmod.com/'
   }, {
     name: 'CattyMod',
-    description: 'Your creative space, your community! Share your projects, showcase your creations, and discover what others are making with CattyMod.',
+    description: 'Publish directly to the CattyMod community with full support for all CattyMod extensions, custom stage sizes, and advanced features.',
     icon: 'https://cattymod.app/assets/cattymod.svg',
     url: 'https://cattymod.app/explore'
   }, {
     name: 'TurboWarp',
-    description: 'Share your project with a temporary link! Perfect for quick previews, demos, and showing your creations to others.',
+    description: 'Generate a temporary link for quick previews and demos. Note: Supports standard Scratch and TurboWarp extensions only.',
     icon: 'https://cattymod.app/assets/turbowarp.svg',
     url: 'https://share.turbowarp.org'
   }];
@@ -66496,7 +67822,7 @@ const stageSizeToTransform = _ref => {
     (_button = button) === null || _button === void 0 ? void 0 : _button.remove();
     button = null;
   }
-  function checkEditor() {
+  function checkMenu() {
     var _button2;
     const isEditor = location.pathname === '/editor' || location.pathname === '/editor/';
     const communityEnabled = localStorage.getItem('potentiamod:communityEnabled') !== 'false';
@@ -66506,10 +67832,10 @@ const stageSizeToTransform = _ref => {
       return;
     }
     if ((_button2 = button) !== null && _button2 !== void 0 && _button2.isConnected) return;
-    const target = document.querySelector('.menu-bar_menu-bar-item_oLDa-:has(span.community-button_community-button_2Lo_g)');
+    const target = document.querySelector('.menu-bar_menu-bar-item_264qQ-:has(span.community-button_community-button_20Q0O)');
     if (!target) return;
     button = document.createElement('button');
-    button.textContent = 'Share';
+    button.textContent = 'Upload';
     Object.assign(button.style, {
       background: ORANGE,
       color: 'white',
@@ -66535,7 +67861,7 @@ const stageSizeToTransform = _ref => {
   }
 
   // Watch for editor changes
-  observer = new MutationObserver(checkEditor);
+  observer = new MutationObserver(checkMenu);
   observer.observe(document.documentElement, {
     childList: true,
     subtree: true
@@ -66549,7 +67875,7 @@ const stageSizeToTransform = _ref => {
       args[_key] = arguments[_key];
     }
     const result = originalPushState.apply(this, args);
-    checkEditor();
+    checkMenu();
     return result;
   };
   history.replaceState = function () {
@@ -66557,13 +67883,13 @@ const stageSizeToTransform = _ref => {
       args[_key2] = arguments[_key2];
     }
     const result = originalReplaceState.apply(this, args);
-    checkEditor();
+    checkMenu();
     return result;
   };
-  window.addEventListener('popstate', checkEditor);
+  window.addEventListener('popstate', checkMenu);
 
   // Initial check
-  checkEditor();
+  checkMenu();
 
   // Cleanup function
   window.potentiaShareCleanup = () => {
@@ -66573,7 +67899,7 @@ const stageSizeToTransform = _ref => {
     style.remove();
     history.pushState = originalPushState;
     history.replaceState = originalReplaceState;
-    window.removeEventListener('popstate', checkEditor);
+    window.removeEventListener('popstate', checkMenu);
     delete window.__potentiaShareInstalled;
     delete window.potentiaShareCleanup;
   };
