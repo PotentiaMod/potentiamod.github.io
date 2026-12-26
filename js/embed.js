@@ -22817,7 +22817,7 @@ const BufferedInput = Object(_forms_buffered_input_hoc_jsx__WEBPACK_IMPORTED_MOD
 const messages = Object(react_intl__WEBPACK_IMPORTED_MODULE_4__["defineMessages"])({
   projectTitlePlaceholder: {
     "id": "gui.gui.projectTitlePlaceholder",
-    "defaultMessage": "Project title here"
+    "defaultMessage": "Project name here..."
   }
 });
 const ProjectTitleInput = _ref => {
@@ -22827,7 +22827,7 @@ const ProjectTitleInput = _ref => {
     projectTitle = _ref.projectTitle;
   return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_3___default.a.createElement(BufferedInput, {
     className: classnames__WEBPACK_IMPORTED_MODULE_0___default()(_project_title_input_css__WEBPACK_IMPORTED_MODULE_8___default.a.titleField, className),
-    maxLength: "100",
+    maxLength: "500",
     placeholder: intl.formatMessage(messages.projectTitlePlaceholder),
     tabIndex: "0",
     type: "text",
@@ -55261,6 +55261,8 @@ const DECEMBER_DEFAULT_PROJECT_ID = '1446255290';
 const OCTOBER_DEFAULT_PROJECT_ID = '1446253779';
 const APRIL_FIRST_DEFAULT_PROJECT_ID = '1446252655';
 const EASTER_DEFAULT_PROJECT_ID = '1453039998';
+const NEW_YEARS_DAY_DEFAULT_PROJECT_ID = '1454338917';
+const POKEMON_DAY_DEFAULT_PROJECT_ID = '1454339325';
 const SCRATCH_PROJECTS_API = 'https://projects.scratch.mit.edu/';
 const isFileProtocol = () => {
   try {
@@ -55491,6 +55493,16 @@ const getSeasonalDefaultProject = () => {
   // Easter weekend (Good Friday through Easter Monday).
   if (isEasterWeekend(now)) {
     return EASTER_DEFAULT_PROJECT_ID;
+  }
+
+  // New Years Day (January 1).
+  if (month === 0 && day === 1) {
+    return NEW_YEARS_DAY_DEFAULT_PROJECT_ID;
+  }
+
+  // Pokémon Day (February 27).
+  if (month === 1 && day === 27) {
+    return POKEMON_DAY_DEFAULT_PROJECT_ID;
   }
   return null;
 };
@@ -56460,9 +56472,9 @@ function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t =
 function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-const STORAGE_KEY = 'nb:extension-packs';
-const EXTENSIONS_STORAGE_KEY = 'nb:individual-extensions';
-const PACK_CACHE_STORAGE_KEY = 'nb:extension-pack-cache';
+const STORAGE_KEY = 'potentiamod:extension-packs';
+const EXTENSIONS_STORAGE_KEY = 'potentiamod:individual-extensions';
+const PACK_CACHE_STORAGE_KEY = 'potentiamod:extension-pack-cache';
 const isHTTPURL = value => {
   try {
     const url = new URL(value);
@@ -64000,14 +64012,9 @@ const stageSizeToTransform = _ref => {
 
 (() => {
   // Prevent duplicate installations
-  if (window.__potentiaShareInstalled) return;
-  window.__potentiaShareInstalled = true;
+  if (window.__cattyShareInstalled) return;
+  window.__cattyShareInstalled = true;
   const SHARE_OPTIONS = [{
-    name: 'Scratch',
-    description: 'Reach the official Scratch community. Note: Only works with standard Scratch blocks—projects using PotentiaMod or TurboWarp extensions will not load.',
-    icon: 'https://cattymod.app/assets/scratch.svg',
-    url: 'https://scratch.mit.edu'
-  }, {
     name: 'PenguinMod',
     description: 'Publish to PenguinMod with a better support. Note: Only supports Scratch, PenguinMod and TurboWarp extensions.',
     icon: 'https://cattymod.app/assets/penguinmod.svg',
@@ -64016,7 +64023,12 @@ const stageSizeToTransform = _ref => {
     name: 'CattyMod',
     description: 'Publish directly to the CattyMod community with full support for all CattyMod extensions, custom stage sizes, and advanced features.',
     icon: 'https://cattymod.app/assets/cattymod.svg',
-    url: 'https://cattymod.app/explore'
+    url: 'https://cattymod.app/explore/upload'
+  }, {
+    name: 'Scratch',
+    description: 'Reach the official Scratch community. Note: Only works with standard Scratch blocks—projects using CattyMod or TurboWarp extensions will not load.',
+    icon: 'https://cattymod.app/assets/scratch.svg',
+    url: 'https://scratch.mit.edu'
   }, {
     name: 'TurboWarp',
     description: 'Generate a temporary link for quick previews and demos. Note: Supports standard Scratch and TurboWarp extensions only.',
@@ -64024,8 +64036,6 @@ const stageSizeToTransform = _ref => {
     url: 'https://share.turbowarp.org'
   }];
   const INDIGO = '#4800cc';
-  const BLUE = '#4C97FF';
-  const CYAN = '#00c3ff';
   const ORANGE = '#FF8C1A';
   let button;
   let overlay;
@@ -64033,7 +64043,7 @@ const stageSizeToTransform = _ref => {
   let selected = null;
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const style = document.createElement('style');
-  style.textContent = "\n        @keyframes potentiaOverlayIn {\n            from { opacity: 0; }\n            to { opacity: 1; }\n        }\n\n        @keyframes potentiaOverlayOut {\n            from { opacity: 1; }\n            to { opacity: 0; }\n        }\n\n        @keyframes potentiaModalIn {\n            from {\n                opacity: 0;\n                transform: translateY(18px) scale(.96);\n            }\n            to {\n                opacity: 1;\n                transform: translateY(0) scale(1);\n            }\n        }\n\n        @keyframes potentiaModalOut {\n            from {\n                opacity: 1;\n                transform: translateY(0) scale(1);\n            }\n            to {\n                opacity: 0;\n                transform: translateY(12px) scale(.97);\n            }\n        }\n\n        @keyframes potentiaCardIn {\n            from {\n                opacity: 0;\n                transform: translateY(12px);\n            }\n            to {\n                opacity: 1;\n                transform: translateY(0);\n            }\n        }\n\n        .potentia-share-card {\n            display: flex;\n            align-items: center;\n            gap: 14px;\n            padding: 14px;\n            border: 2px solid #ddd;\n            border-radius: 12px;\n            cursor: pointer;\n            transition:\n                transform .2s ease,\n                border-color .2s ease,\n                background .2s ease,\n                box-shadow .2s ease;\n            text-align: left;\n            background: white;\n            color: #333;\n            width: 100%;\n            box-sizing: border-box;\n        }\n\n        .potentia-share-card:hover {\n            transform: translateY(-3px);\n            border-color: ".concat(INDIGO, ";\n            box-shadow: 0 4px 12px rgba(0,0,0,.08);\n        }\n\n        .potentia-share-card:active {\n            transform: scale(.98);\n        }\n\n        .potentia-share-card.selected {\n            border-color: ").concat(INDIGO, ";\n            background: #edf5ff;\n            box-shadow: 0 0 0 2px rgba(76,151,255,.12);\n        }\n\n        .potentia-share-card img {\n            width: 42px;\n            height: 42px;\n            object-fit: contain;\n            flex-shrink: 0;\n        }\n\n        .potentia-share-card strong {\n            display: block;\n            margin-bottom: 4px;\n        }\n\n        .potentia-share-card small {\n            display: block;\n            color: #666;\n            line-height: 1.4;\n        }\n\n        .potentia-share-action {\n            border: 0;\n            border-radius: 8px;\n            padding: 10px 20px;\n            font-weight: bold;\n            cursor: pointer;\n            transition: transform .18s ease, filter .18s ease;\n        }\n\n        .potentia-share-action:not(:disabled):hover {\n            transform: translateY(-2px);\n            filter: brightness(1.08);\n        }\n\n        .potentia-share-action:not(:disabled):active {\n            transform: scale(.96);\n        }\n\n        .potentia-share-action:disabled {\n            opacity: .45;\n            cursor: not-allowed;\n        }\n\n        @media (prefers-reduced-motion: reduce) {\n            .potentia-share-card,\n            .potentia-share-action {\n                transition: none !important;\n                animation: none !important;\n            }\n        }\n    ");
+  style.textContent = "\n        @keyframes cattyOverlayIn {\n            from { opacity: 0; }\n            to { opacity: 1; }\n        }\n\n        @keyframes cattyOverlayOut {\n            from { opacity: 1; }\n            to { opacity: 0; }\n        }\n\n        @keyframes cattyModalIn {\n            from {\n                opacity: 0;\n                transform: translateY(18px) scale(.96);\n            }\n            to {\n                opacity: 1;\n                transform: translateY(0) scale(1);\n            }\n        }\n\n        @keyframes cattyModalOut {\n            from {\n                opacity: 1;\n                transform: translateY(0) scale(1);\n            }\n            to {\n                opacity: 0;\n                transform: translateY(12px) scale(.97);\n            }\n        }\n\n        @keyframes cattyCardIn {\n            from {\n                opacity: 0;\n                transform: translateY(12px);\n            }\n            to {\n                opacity: 1;\n                transform: translateY(0);\n            }\n        }\n\n        .catty-share-card {\n            display: flex;\n            align-items: center;\n            gap: 14px;\n            padding: 14px;\n            border: 2px solid #ddd;\n            border-radius: 12px;\n            cursor: pointer;\n            transition:\n                transform .2s ease,\n                border-color .2s ease,\n                background .2s ease,\n                box-shadow .2s ease;\n            text-align: left;\n            background: white;\n            color: #333;\n            width: 100%;\n            box-sizing: border-box;\n        }\n\n        .catty-share-card:hover {\n            transform: translateY(-3px);\n            border-color: ".concat(INDIGO, ";\n            box-shadow: 0 4px 12px rgba(0,0,0,.08);\n        }\n\n        .catty-share-card:active {\n            transform: scale(.98);\n        }\n\n        .catty-share-card.selected {\n            border-color: ").concat(INDIGO, ";\n            background: #edf5ff;\n            box-shadow: 0 0 0 2px rgba(76,151,255,.12);\n        }\n\n        .catty-share-card img {\n            width: 42px;\n            height: 42px;\n            object-fit: contain;\n            flex-shrink: 0;\n        }\n\n        .catty-share-card strong {\n            display: block;\n            margin-bottom: 4px;\n        }\n\n        .catty-share-card small {\n            display: block;\n            color: #666;\n            line-height: 1.4;\n        }\n\n        .catty-share-action {\n            border: 0;\n            border-radius: 8px;\n            padding: 10px 20px;\n            font-weight: bold;\n            cursor: pointer;\n            transition: transform .18s ease, filter .18s ease;\n        }\n\n        .catty-share-action:not(:disabled):hover {\n            transform: translateY(-2px);\n            filter: brightness(1.08);\n        }\n\n        .catty-share-action:not(:disabled):active {\n            transform: scale(.96);\n        }\n\n        .catty-share-action:disabled {\n            opacity: .45;\n            cursor: not-allowed;\n        }\n\n        @media (prefers-reduced-motion: reduce) {\n            .catty-share-card,\n            .catty-share-action {\n                transition: none !important;\n                animation: none !important;\n            }\n        }\n    ");
   document.head.appendChild(style);
   function closeModal() {
     if (!overlay) return;
@@ -64045,9 +64055,9 @@ const stageSizeToTransform = _ref => {
       currentOverlay.remove();
       return;
     }
-    currentOverlay.style.animation = 'potentiaOverlayOut .18s ease both';
+    currentOverlay.style.animation = 'cattyOverlayOut .18s ease both';
     if (modal) {
-      modal.style.animation = 'potentiaModalOut .18s ease both';
+      modal.style.animation = 'cattyModalOut .18s ease both';
     }
     setTimeout(() => {
       currentOverlay.remove();
@@ -64068,7 +64078,7 @@ const stageSizeToTransform = _ref => {
       padding: '16px'
     });
     if (!reducedMotion.matches) {
-      overlay.style.animation = 'potentiaOverlayIn .2s ease both';
+      overlay.style.animation = 'cattyOverlayIn .2s ease both';
     }
     const modal = document.createElement('div');
     Object.assign(modal.style, {
@@ -64083,7 +64093,7 @@ const stageSizeToTransform = _ref => {
       boxShadow: '0 12px 50px rgba(0,0,0,.25)'
     });
     if (!reducedMotion.matches) {
-      modal.style.animation = 'potentiaModalIn .28s cubic-bezier(.2,.8,.2,1) both';
+      modal.style.animation = 'cattyModalIn .28s cubic-bezier(.2,.8,.2,1) both';
     }
     const header = document.createElement('div');
     header.style.cssText = 'display:flex;align-items:center;justify-content:space-between;margin-bottom:18px;';
@@ -64102,16 +64112,16 @@ const stageSizeToTransform = _ref => {
     const cards = document.createElement('div');
     cards.style.cssText = 'display:grid;gap:10px;';
     const ok = document.createElement('button');
-    ok.className = 'potentia-share-action';
+    ok.className = 'catty-share-action';
     ok.textContent = 'OK';
     ok.disabled = true;
     ok.style.cssText = "background:".concat(INDIGO, ";color:white;");
     SHARE_OPTIONS.forEach((option, index) => {
       const card = document.createElement('button');
       card.type = 'button';
-      card.className = 'potentia-share-card';
+      card.className = 'catty-share-card';
       if (!reducedMotion.matches) {
-        card.style.animation = "potentiaCardIn .3s ease ".concat(index * 0.08, "s both");
+        card.style.animation = "cattyCardIn .3s ease ".concat(index * 0.08, "s both");
       }
       const img = document.createElement('img');
       img.src = option.icon;
@@ -64125,7 +64135,7 @@ const stageSizeToTransform = _ref => {
       card.append(img, text);
       card.onclick = () => {
         selected = selected === option ? null : option;
-        cards.querySelectorAll('.potentia-share-card').forEach(item => {
+        cards.querySelectorAll('.catty-share-card').forEach(item => {
           item.classList.toggle('selected', item === card && selected === option);
         });
         ok.disabled = !selected;
@@ -64135,7 +64145,7 @@ const stageSizeToTransform = _ref => {
     const actions = document.createElement('div');
     actions.style.cssText = 'display:flex;justify-content:flex-end;gap:10px;margin-top:22px;';
     const cancel = document.createElement('button');
-    cancel.className = 'potentia-share-action';
+    cancel.className = 'catty-share-action';
     cancel.textContent = 'Cancel';
     cancel.style.cssText = 'background:#eee;color:#333;';
     cancel.onclick = closeModal;
@@ -64161,9 +64171,9 @@ const stageSizeToTransform = _ref => {
     (_button = button) === null || _button === void 0 ? void 0 : _button.remove();
     button = null;
   }
-  function checkMenu() {
+  function checkEditor() {
     var _button2;
-    const isEditor = location.pathname === '/editor' || location.pathname === '/editor/';
+    const isEditor = location.pathname === '/editor.html';
     const communityEnabled = localStorage.getItem('potentiamod:communityEnabled') !== 'false';
     if (!isEditor || !communityEnabled) {
       removeButton();
@@ -64200,7 +64210,7 @@ const stageSizeToTransform = _ref => {
   }
 
   // Watch for editor changes
-  observer = new MutationObserver(checkMenu);
+  observer = new MutationObserver(checkEditor);
   observer.observe(document.documentElement, {
     childList: true,
     subtree: true
@@ -64214,7 +64224,7 @@ const stageSizeToTransform = _ref => {
       args[_key] = arguments[_key];
     }
     const result = originalPushState.apply(this, args);
-    checkMenu();
+    checkEditor();
     return result;
   };
   history.replaceState = function () {
@@ -64222,25 +64232,25 @@ const stageSizeToTransform = _ref => {
       args[_key2] = arguments[_key2];
     }
     const result = originalReplaceState.apply(this, args);
-    checkMenu();
+    checkEditor();
     return result;
   };
-  window.addEventListener('popstate', checkMenu);
+  window.addEventListener('popstate', checkEditor);
 
   // Initial check
-  checkMenu();
+  checkEditor();
 
   // Cleanup function
-  window.potentiaShareCleanup = () => {
+  window.cattyShareCleanup = () => {
     observer.disconnect();
     removeButton();
     closeModal();
     style.remove();
     history.pushState = originalPushState;
     history.replaceState = originalReplaceState;
-    window.removeEventListener('popstate', checkMenu);
-    delete window.__potentiaShareInstalled;
-    delete window.potentiaShareCleanup;
+    window.removeEventListener('popstate', checkEditor);
+    delete window.__cattyShareInstalled;
+    delete window.cattyShareCleanup;
   };
 })();
 
@@ -70470,7 +70480,7 @@ const getStoredStageSize = () => {
   };
 };
 const defaultStageSize = getStoredStageSize() || {
-  width: 640,
+  width: 480,
   height: 360
 };
 const getDimensions = () => {
